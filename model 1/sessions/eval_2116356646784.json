@@ -1,0 +1,23 @@
+{
+    "session_id": "eval_2116356646784",
+    "turns": [
+        {
+            "role": "user",
+            "content": "শ্রমিকদের মজুরি কত?",
+            "timestamp": "2026-08-21T17:31:25.602510+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:31:25.603592+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:31:24.054425+00:00",
+    "updated_at": "2026-08-21T17:31:25.603612+00:00"
+}

@@ -1,0 +1,25 @@
+{
+    "session_id": "eval_2116496033424",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What constitutes theft?",
+            "timestamp": "2026-08-21T17:30:36.226011+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "Theft is constituted when a person, intending to take dishonestly any moveable property out of the possession of another person without that person's consent, moves that property in order to effect such taking.\n\nThis is defined in Section 378/ধারা ৩৭৮, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০.\n\nKey elements of theft include:\n*   **Dishonest intention**: The intent to take property dishonestly.\n*   **Moveable property**: The property must be moveable. A thing attached to the earth is not moveable property until it is severed.\n*   **Out of possession of another person**: The property must be taken from the possession of someone else.\n*   **Without consent**: The taking must be without the consent of the person in possession or someone authorized to give consent.\n*   **Moving the property**: The property must be moved to effect the taking.\n\nFor example, if A cuts down a tree on Z's ground with the intention of dishonestly taking it without Z's consent, A commits theft as soon as the tree is severed. Similarly, if A, being Z's servant, dishonestly runs away with Z's plate entrusted to him, A has committed theft (Illustrations (a) and (d) of Section 378/ধারা ৩৭৮, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০).",
+            "timestamp": "2026-08-21T17:30:36.227209+00:00",
+            "metadata": {
+                "citations": [
+                    "378"
+                ],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:30:29.912812+00:00",
+    "updated_at": "2026-08-21T17:30:36.227227+00:00"
+}

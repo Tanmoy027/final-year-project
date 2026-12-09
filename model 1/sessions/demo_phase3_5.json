@@ -1,0 +1,98 @@
+{
+    "session_id": "demo_phase3_5",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What is the recipe for chicken curry?",
+            "timestamp": "2026-08-21T05:19:27.324205+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T05:19:27.325830+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "What is the recipe for chicken curry?",
+            "timestamp": "2026-08-21T05:20:21.685507+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T05:20:24.064312+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "What is the recipe for chicken curry?",
+            "timestamp": "2026-08-21T09:22:31.176398+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T09:22:32.841069+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "What is the recipe for chicken curry?",
+            "timestamp": "2026-08-21T17:19:02.863170+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:19:02.864521+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "What is the recipe for chicken curry?",
+            "timestamp": "2026-08-21T17:24:31.926335+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I'm sorry, your question falls outside the scope of Bangladeshi law. I can assist with questions about the Penal Code, Criminal Procedure Code, Labour Act, ICT Act, Companies Act, and Civil Procedure Code of Bangladesh.",
+            "timestamp": "2026-08-21T17:24:31.928540+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "out_of_scope"
+            }
+        },
+        {
+            "role": "user",
+            "content": "What is the recipe for chicken curry?",
+            "timestamp": "2026-08-21T17:25:26.266122+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:25:26.273599+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": "User asked: What is the recipe for chicken curry? | Assistant replied: I encountered an error while generating the legal ... | User asked: What is the recipe for chicken curry? | Assistant replied: I encountered an error while generating the legal ... | User asked: What is the recipe for chicken curry? | Assistant replied: I encountered an error while generating the legal ...",
+    "created_at": "2026-08-21T05:19:26.537362+00:00",
+    "updated_at": "2026-08-21T17:25:26.273646+00:00"
+}

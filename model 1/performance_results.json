@@ -1,0 +1,918 @@
+{
+  "summary": {
+    "timestamp": "2026-10-01 21:05:11",
+    "total_test_queries": 20,
+    "mean_reciprocal_rank (MRR)": 0.3076,
+    "average_latency_ms": 2700.42,
+    "precision": {
+      "P@1": 0.2,
+      "P@3": 0.15,
+      "P@5": 0.11,
+      "P@10": 0.085
+    },
+    "recall": {
+      "R@1": 0.1333,
+      "R@3": 0.2583,
+      "R@5": 0.3333,
+      "R@10": 0.5
+    },
+    "hit_rate": {
+      "Hit@1": 0.2,
+      "Hit@3": 0.4,
+      "Hit@5": 0.45,
+      "Hit@10": 0.55
+    },
+    "performance_by_language": {
+      "en": {
+        "count": 14,
+        "recall_at_10": 8.0,
+        "hit_at_10": 9,
+        "mean_recall_at_10": 0.5714,
+        "hit_rate_at_10": 0.6429
+      },
+      "bn": {
+        "count": 6,
+        "recall_at_10": 2.0,
+        "hit_at_10": 2,
+        "mean_recall_at_10": 0.3333,
+        "hit_rate_at_10": 0.3333
+      }
+    },
+    "performance_by_act": {
+      "The Penal Code, 1860": {
+        "count": 6,
+        "recall_at_10": 5.0,
+        "hit_at_10": 5,
+        "mean_recall_at_10": 0.8333,
+        "hit_rate_at_10": 0.8333
+      },
+      "The Code of Criminal Procedure, 1898": {
+        "count": 4,
+        "recall_at_10": 2.0,
+        "hit_at_10": 2,
+        "mean_recall_at_10": 0.5,
+        "hit_rate_at_10": 0.5
+      },
+      "Information and Communication Technology Act, 2006": {
+        "count": 3,
+        "recall_at_10": 0.0,
+        "hit_at_10": 0,
+        "mean_recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      },
+      "Bangladesh Labour Act, 2006": {
+        "count": 3,
+        "recall_at_10": 1.6667,
+        "hit_at_10": 2,
+        "mean_recall_at_10": 0.5556,
+        "hit_rate_at_10": 0.6667
+      },
+      "The Companies Act, 1994": {
+        "count": 3,
+        "recall_at_10": 1.3333,
+        "hit_at_10": 2,
+        "mean_recall_at_10": 0.4444,
+        "hit_rate_at_10": 0.6667
+      },
+      "The Code of Civil Procedure, 1908": {
+        "count": 1,
+        "recall_at_10": 0.0,
+        "hit_at_10": 0,
+        "mean_recall_at_10": 0.0,
+        "hit_rate_at_10": 0.0
+      }
+    }
+  },
+  "detailed_queries": [
+    {
+      "query_no": 1,
+      "description": "Murder definition",
+      "question": "What is the definition of murder?",
+      "language": "en",
+      "act": "The Penal Code, 1860",
+      "query_type": "definitional",
+      "expected_sections": [
+        "300"
+      ],
+      "retrieved_sections": [
+        "300",
+        "300",
+        "79",
+        "38",
+        "36",
+        "4",
+        "6",
+        "302"
+      ],
+      "mrr": 1.0,
+      "precision": {
+        "P@1": 1.0,
+        "P@3": 0.3333,
+        "P@5": 0.2,
+        "P@10": 0.1
+      },
+      "recall": {
+        "R@1": 1.0,
+        "R@3": 1.0,
+        "R@5": 1.0,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 1,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 37051.67
+    },
+    {
+      "query_no": 2,
+      "description": "Murder punishment",
+      "question": "What is the punishment for murder?",
+      "language": "en",
+      "act": "The Penal Code, 1860",
+      "query_type": "penalty",
+      "expected_sections": [
+        "302"
+      ],
+      "retrieved_sections": [
+        "115",
+        "304",
+        "314",
+        "109",
+        "302",
+        "108",
+        "303",
+        "396",
+        "307"
+      ],
+      "mrr": 0.2,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.2,
+        "P@10": 0.1
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 1.0,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 833.98
+    },
+    {
+      "query_no": 3,
+      "description": "Theft definition",
+      "question": "What constitutes theft?",
+      "language": "en",
+      "act": "The Penal Code, 1860",
+      "query_type": "definitional",
+      "expected_sections": [
+        "378"
+      ],
+      "retrieved_sections": [
+        "390",
+        "378",
+        "379",
+        "390",
+        "380",
+        "381",
+        "97"
+      ],
+      "mrr": 0.5,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.3333,
+        "P@5": 0.2,
+        "P@10": 0.1
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 1.0,
+        "R@5": 1.0,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 847.87
+    },
+    {
+      "query_no": 4,
+      "description": "Robbery punishment",
+      "question": "What is the punishment for robbery?",
+      "language": "en",
+      "act": "The Penal Code, 1860",
+      "query_type": "penalty",
+      "expected_sections": [
+        "392",
+        "393",
+        "394"
+      ],
+      "retrieved_sections": [
+        "216A",
+        "392",
+        "390",
+        "390",
+        "53",
+        "116",
+        "393",
+        "119",
+        "72",
+        "394"
+      ],
+      "mrr": 0.5,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.3333,
+        "P@5": 0.2,
+        "P@10": 0.3
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.3333,
+        "R@5": 0.3333,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 865.67
+    },
+    {
+      "query_no": 5,
+      "description": "Bail procedure",
+      "question": "How is bail granted in non-bailable offences?",
+      "language": "en",
+      "act": "The Code of Criminal Procedure, 1898",
+      "query_type": "procedural",
+      "expected_sections": [
+        "497"
+      ],
+      "retrieved_sections": [
+        "497",
+        "496",
+        "59",
+        "86",
+        "78",
+        "51",
+        "466",
+        "499",
+        "426"
+      ],
+      "mrr": 1.0,
+      "precision": {
+        "P@1": 1.0,
+        "P@3": 0.3333,
+        "P@5": 0.2,
+        "P@10": 0.1
+      },
+      "recall": {
+        "R@1": 1.0,
+        "R@3": 1.0,
+        "R@5": 1.0,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 1,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 906.7
+    },
+    {
+      "query_no": 6,
+      "description": "Arrest without warrant",
+      "question": "What is the procedure for arrest without warrant?",
+      "language": "en",
+      "act": "The Code of Criminal Procedure, 1898",
+      "query_type": "procedural",
+      "expected_sections": [
+        "54",
+        "55"
+      ],
+      "retrieved_sections": [
+        "56",
+        "51",
+        "58",
+        "75",
+        "114",
+        "61",
+        "81",
+        "60",
+        "151",
+        "78"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 965.96
+    },
+    {
+      "query_no": 7,
+      "description": "FIR definition",
+      "question": "What is FIR?",
+      "language": "en",
+      "act": "The Code of Criminal Procedure, 1898",
+      "query_type": "definitional",
+      "expected_sections": [
+        "154"
+      ],
+      "retrieved_sections": [
+        "265B"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 954.27
+    },
+    {
+      "query_no": 8,
+      "description": "Hacking definition",
+      "question": "What constitutes hacking under ICT Act?",
+      "language": "en",
+      "act": "Information and Communication Technology Act, 2006",
+      "query_type": "definitional",
+      "expected_sections": [
+        "56"
+      ],
+      "retrieved_sections": [
+        "1",
+        "61",
+        "63",
+        "4"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 859.46
+    },
+    {
+      "query_no": 9,
+      "description": "Cybercrime punishment",
+      "question": "What is the punishment for cybercrime?",
+      "language": "en",
+      "act": "Information and Communication Technology Act, 2006",
+      "query_type": "penalty",
+      "expected_sections": [
+        "56",
+        "57"
+      ],
+      "retrieved_sections": [
+        "71",
+        "61",
+        "60",
+        "65"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 964.67
+    },
+    {
+      "query_no": 10,
+      "description": "Working hours",
+      "question": "What are the working hours for workers?",
+      "language": "en",
+      "act": "Bangladesh Labour Act, 2006",
+      "query_type": "definitional",
+      "expected_sections": [
+        "100",
+        "101",
+        "102"
+      ],
+      "retrieved_sections": [
+        "102",
+        "105",
+        "66",
+        "41",
+        "111",
+        "89",
+        "9",
+        "58",
+        "101",
+        "106"
+      ],
+      "mrr": 1.0,
+      "precision": {
+        "P@1": 1.0,
+        "P@3": 0.3333,
+        "P@5": 0.2,
+        "P@10": 0.2
+      },
+      "recall": {
+        "R@1": 0.3333,
+        "R@3": 0.3333,
+        "R@5": 0.3333,
+        "R@10": 0.6667
+      },
+      "hit_rate": {
+        "Hit@1": 1,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 1009.97
+    },
+    {
+      "query_no": 11,
+      "description": "Maternity benefit",
+      "question": "What are the rules about maternity benefit?",
+      "language": "en",
+      "act": "Bangladesh Labour Act, 2006",
+      "query_type": "procedural",
+      "expected_sections": [
+        "45",
+        "46",
+        "47"
+      ],
+      "retrieved_sections": [
+        "47",
+        "49",
+        "46",
+        "48",
+        "286",
+        "29",
+        "50",
+        "45"
+      ],
+      "mrr": 1.0,
+      "precision": {
+        "P@1": 1.0,
+        "P@3": 0.6667,
+        "P@5": 0.4,
+        "P@10": 0.3
+      },
+      "recall": {
+        "R@1": 0.3333,
+        "R@3": 0.6667,
+        "R@5": 0.6667,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 1,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 805.98
+    },
+    {
+      "query_no": 12,
+      "description": "Company incorporation",
+      "question": "How is a company incorporated?",
+      "language": "en",
+      "act": "The Companies Act, 1994",
+      "query_type": "procedural",
+      "expected_sections": [
+        "5",
+        "6",
+        "7"
+      ],
+      "retrieved_sections": [
+        "363",
+        "24",
+        "5",
+        "25",
+        "364",
+        "354",
+        "392",
+        "355",
+        "381",
+        "378"
+      ],
+      "mrr": 0.3333,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.3333,
+        "P@5": 0.2,
+        "P@10": 0.1
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.3333,
+        "R@5": 0.3333,
+        "R@10": 0.3333
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 835.39
+    },
+    {
+      "query_no": 13,
+      "description": "Prospectus definition",
+      "question": "What is the definition of a prospectus?",
+      "language": "en",
+      "act": "The Companies Act, 1994",
+      "query_type": "definitional",
+      "expected_sections": [
+        "135"
+      ],
+      "retrieved_sections": [
+        "143",
+        "137",
+        "134",
+        "138",
+        "145",
+        "388",
+        "135",
+        "231",
+        "142",
+        "146"
+      ],
+      "mrr": 0.1429,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.1
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 1
+      },
+      "latency_ms": 933.81
+    },
+    {
+      "query_no": 14,
+      "description": "Filing civil suit",
+      "question": "What is the procedure for filing a civil suit?",
+      "language": "en",
+      "act": "The Code of Civil Procedure, 1908",
+      "query_type": "procedural",
+      "expected_sections": [
+        "26"
+      ],
+      "retrieved_sections": [
+        "78",
+        "9",
+        "89E",
+        "29",
+        "23",
+        "17",
+        "27",
+        "128"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 1020.39
+    },
+    {
+      "query_no": 15,
+      "description": "Murder definition (BN)",
+      "question": "খুনের সংজ্ঞা কী?",
+      "language": "bn",
+      "act": "The Penal Code, 1860",
+      "query_type": "definitional",
+      "expected_sections": [
+        "300"
+      ],
+      "retrieved_sections": [
+        "307",
+        "108",
+        "364",
+        "382",
+        "308",
+        "109",
+        "300",
+        "300"
+      ],
+      "mrr": 0.1429,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.1
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 1
+      },
+      "latency_ms": 878.24
+    },
+    {
+      "query_no": 16,
+      "description": "Theft punishment (BN)",
+      "question": "চুরির শাস্তি কত?",
+      "language": "bn",
+      "act": "The Penal Code, 1860",
+      "query_type": "penalty",
+      "expected_sections": [
+        "379"
+      ],
+      "retrieved_sections": [
+        "378",
+        "382",
+        "381",
+        "390",
+        "98",
+        "380"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 961.89
+    },
+    {
+      "query_no": 17,
+      "description": "Bail procedure (BN)",
+      "question": "জামিন কিভাবে পাওয়া যায়?",
+      "language": "bn",
+      "act": "The Code of Criminal Procedure, 1898",
+      "query_type": "procedural",
+      "expected_sections": [
+        "496",
+        "497"
+      ],
+      "retrieved_sections": [
+        "499",
+        "123",
+        "497",
+        "496",
+        "170",
+        "426",
+        "124",
+        "502"
+      ],
+      "mrr": 0.3333,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.3333,
+        "P@5": 0.4,
+        "P@10": 0.2
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.5,
+        "R@5": 1.0,
+        "R@10": 1.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 1,
+        "Hit@5": 1,
+        "Hit@10": 1
+      },
+      "latency_ms": 811.43
+    },
+    {
+      "query_no": 18,
+      "description": "Worker wages (BN)",
+      "question": "শ্রমিকদের মজুরি কত?",
+      "language": "bn",
+      "act": "Bangladesh Labour Act, 2006",
+      "query_type": "definitional",
+      "expected_sections": [
+        "120",
+        "121"
+      ],
+      "retrieved_sections": [
+        "139",
+        "123",
+        "152",
+        "289",
+        "14",
+        "26",
+        "144",
+        "119",
+        "135",
+        "27"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 804.99
+    },
+    {
+      "query_no": 19,
+      "description": "Cybercrime punishment (BN)",
+      "question": "সাইবার অপরাধের শাস্তি কত?",
+      "language": "bn",
+      "act": "Information and Communication Technology Act, 2006",
+      "query_type": "penalty",
+      "expected_sections": [
+        "56",
+        "57"
+      ],
+      "retrieved_sections": [
+        "68",
+        "71",
+        "61",
+        "60",
+        "65",
+        "76"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 803.7
+    },
+    {
+      "query_no": 20,
+      "description": "Company registration (BN)",
+      "question": "কোম্পানি কিভাবে নিবন্ধন করতে হয়?",
+      "language": "bn",
+      "act": "The Companies Act, 1994",
+      "query_type": "procedural",
+      "expected_sections": [
+        "5",
+        "6"
+      ],
+      "retrieved_sections": [
+        "167",
+        "354",
+        "72",
+        "361",
+        "65",
+        "346",
+        "173",
+        "356",
+        "32",
+        "171"
+      ],
+      "mrr": 0.0,
+      "precision": {
+        "P@1": 0.0,
+        "P@3": 0.0,
+        "P@5": 0.0,
+        "P@10": 0.0
+      },
+      "recall": {
+        "R@1": 0.0,
+        "R@3": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "hit_rate": {
+        "Hit@1": 0,
+        "Hit@3": 0,
+        "Hit@5": 0,
+        "Hit@10": 0
+      },
+      "latency_ms": 892.26
+    }
+  ]
+}

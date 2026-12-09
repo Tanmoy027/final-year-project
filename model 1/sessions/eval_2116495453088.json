@@ -1,0 +1,25 @@
+{
+    "session_id": "eval_2116495453088",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What is the definition of murder?",
+            "timestamp": "2026-08-21T17:29:58.183837+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "Culpable homicide is murder if the act causing death is done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows to be likely to cause death, or with the intention of causing bodily injury sufficient in the ordinary course of nature to cause death, or if the person committing the act knows it is imminently dangerous and likely to cause death or such bodily injury without any excuse for incurring the risk.\n\nThis definition is provided in Section 300/ধারা ৩০০, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০.",
+            "timestamp": "2026-08-21T17:29:58.185157+00:00",
+            "metadata": {
+                "citations": [
+                    "300"
+                ],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:29:50.220443+00:00",
+    "updated_at": "2026-08-21T17:29:58.185181+00:00"
+}

@@ -1,0 +1,23 @@
+{
+    "session_id": "eval_2116495936656",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What is the definition of a prospectus?",
+            "timestamp": "2026-08-21T17:31:13.242097+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:31:13.243233+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:31:11.846450+00:00",
+    "updated_at": "2026-08-21T17:31:13.243252+00:00"
+}

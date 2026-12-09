@@ -1,0 +1,54 @@
+acts:
+  CONST:
+    law_name_en: "The Constitution of the People's Republic of Bangladesh"
+    source_file: "bd-constitution.json"
+    definitions_patterns:
+      - "Article 152"
+    aliases:
+      - "Constitution"
+      - "The Constitution"
+  CPC:
+    law_name_en: "The Code of Civil Procedure, 1908"
+    source_file: "code_of_civil_procedure_bilingual.json"
+    definitions_patterns:
+      - "Section 2"
+    aliases:
+      - "Civil Procedure Code"
+      - "CPC"
+  CRPC:
+    law_name_en: "The Code of Criminal Procedure, 1898"
+    source_file: "code_of_criminal_procedure_bilingual.json"
+    definitions_patterns:
+      - "Section 4"
+    aliases:
+      - "Criminal Procedure Code"
+      - "CrPC"
+  COMPANIES:
+    law_name_en: "The Companies Act, 1994"
+    source_file: "companies_act_bilingual.json"
+    definitions_patterns:
+      - "Section 2"
+    aliases:
+      - "Companies Act"
+  ICT:
+    law_name_en: "Information and Communication Technology Act, 2006"
+    source_file: "ict_act_bilingual.json"
+    definitions_patterns:
+      - "Section 2"
+    aliases:
+      - "ICT Act"
+  LABOUR:
+    law_name_en: "Bangladesh Labour Act, 2006"
+    source_file: "labour_act_bilingual.json"
+    definitions_patterns:
+      - "Section 2"
+    aliases:
+      - "Labour Act"
+  PENAL:
+    law_name_en: "The Penal Code, 1860"
+    source_file: "penal_code_bilingual.json"
+    definitions_patterns:
+      - "Section 8 to 52A"
+    aliases:
+      - "Penal Code"
+      - "PC"

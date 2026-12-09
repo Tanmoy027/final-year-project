@@ -1,0 +1,33 @@
+@startuml fig3_3_system_a_workflow
+' Figure 3.3 - Workflow of System A (BDLegalRAG)
+skinparam defaultFontName Times New Roman
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 300
+skinparam ActivityBackgroundColor #F5F5F5
+skinparam ActivityBorderColor #333333
+
+start
+:User question\n(Bangla / English / mixed);
+:Query analyst\n(language, sub-questions, Act routing);
+if (Out of scope?) then (yes)
+  :Abstain with reason;
+  stop
+else (no)
+endif
+:Act retrievers in parallel\n(BM25 + BGE-M3, RRF fusion);
+:Cross-reference walker\n(RefersTo / DefinesFor edges);
+repeat
+  :Evidence curator\n(ledger E1-E8);
+repeat while (Evidence sufficient?\nmax 2 retries) is (no) not (yes)
+repeat
+  :Reasoner\n(answer only from ledger);
+  :Verifier\n(deterministic, entailment, provenance);
+repeat while (Trust gate: revise?\nmax 2 revisions) is (yes) not (no)
+if (Trust gate decision) then (accept)
+  :Cited answer\n+ translation warnings;
+else (abstain)
+  :Withhold answer\n+ legal notice;
+endif
+stop
+@enduml

@@ -1,0 +1,56 @@
+{
+    "session_id": "demo_session",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What is murder under Bangladeshi law?",
+            "timestamp": "2026-08-20T21:35:53.414157+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "Under Section 300 of the Penal Code 1860, culpable homicide is murder if the act by which the death is caused is done with the intention of causing death, etc.",
+            "timestamp": "2026-08-20T21:35:53.415288+00:00",
+            "metadata": null
+        },
+        {
+            "role": "user",
+            "content": "What about the punishment for that?",
+            "timestamp": "2026-08-20T21:35:53.421370+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "Section 302 prescribes the punishment for murder, which is death or imprisonment for life, and also fine.",
+            "timestamp": "2026-08-20T21:35:53.423912+00:00",
+            "metadata": null
+        },
+        {
+            "role": "user",
+            "content": "Is there any exception?",
+            "timestamp": "2026-08-20T21:35:53.430785+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "Yes, there are several exceptions, such as grave and sudden provocation, right of private defense, etc., which reduce murder to culpable homicide not amounting to murder.",
+            "timestamp": "2026-08-20T21:35:53.432003+00:00",
+            "metadata": null
+        },
+        {
+            "role": "user",
+            "content": "What about attempt to murder?",
+            "timestamp": "2026-08-20T21:35:53.433693+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "Section 307 covers attempt to murder, prescribing imprisonment which may extend to 10 years, and fine; and if hurt is caused, life imprisonment.",
+            "timestamp": "2026-08-20T21:35:53.434944+00:00",
+            "metadata": null
+        }
+    ],
+    "long_term_summary": "User asked: What is murder under Bangladeshi law? | Assistant replied: Under Section 300 of the Penal Code 1860, culpable...",
+    "created_at": "2026-08-20T21:35:17.452917+00:00",
+    "updated_at": "2026-08-20T21:35:53.434968+00:00"
+}

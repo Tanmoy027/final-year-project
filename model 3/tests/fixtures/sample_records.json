@@ -1,0 +1,42 @@
+[
+    {
+        "record_id": "rec_001",
+        "law_id": 1,
+        "law_name": "Penal Code",
+        "chapter_no": "XVII",
+        "chapter_name": "Of Offences Against Property",
+        "part_no": null,
+        "part_name": null,
+        "section_no": "378",
+        "section_name": "Theft",
+        "text": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.",
+        "text_bn": "যে ব্যক্তি, কোন ব্যক্তির সম্মতি ব্যতীত তাহার দখল হইতে কোন অস্থাবর সম্পত্তি অসাধুভাবে গ্রহণ করিবার উদ্দেশ্যে, উক্তরূপ গ্রহণের জন্য উক্ত সম্পত্তি স্থানান্তর করে, সেই ব্যক্তি চুরি করে বলিয়া গণ্য হইবে।",
+        "proviso": null,
+        "proviso_bn": null,
+        "explanation": null,
+        "explanation_bn": null,
+        "exception": null,
+        "exception_bn": null,
+        "illustration": null
+    },
+    {
+        "record_id": "rec_002",
+        "law_id": 1,
+        "law_name": "Penal Code",
+        "chapter_no": "XVII",
+        "chapter_name": "Of Offences Against Property",
+        "part_no": null,
+        "part_name": null,
+        "section_no": "379",
+        "section_name": "Punishment for theft",
+        "text": "Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+        "text_bn": "যে ব্যক্তি চুরি করে, সেই ব্যক্তি যে কোন বর্ণনার কারাদণ্ডে-যাহার মেয়াদ তিন বৎসর পর্যন্ত হইতে পারে, বা অর্থদণ্ডে, বা উভয়বিধ দণ্ডে দণ্ডিত হইবে।",
+        "proviso": null,
+        "proviso_bn": null,
+        "explanation": null,
+        "explanation_bn": null,
+        "exception": null,
+        "exception_bn": null,
+        "illustration": null
+    }
+]

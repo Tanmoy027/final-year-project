@@ -1,0 +1,23 @@
+{
+    "session_id": "eval_2116495506352",
+    "turns": [
+        {
+            "role": "user",
+            "content": "How is bail granted in non-bailable offences?",
+            "timestamp": "2026-08-21T17:30:53.977421+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:30:53.978422+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:30:52.621735+00:00",
+    "updated_at": "2026-08-21T17:30:53.978438+00:00"
+}

@@ -1,0 +1,23 @@
+{
+    "session_id": "eval_2116495505136",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What is the punishment for robbery?",
+            "timestamp": "2026-08-21T17:30:51.343873+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:30:51.347869+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:30:49.856744+00:00",
+    "updated_at": "2026-08-21T17:30:51.347900+00:00"
+}

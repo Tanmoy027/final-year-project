@@ -1,0 +1,23 @@
+{
+    "session_id": "eval_2116486878736",
+    "turns": [
+        {
+            "role": "user",
+            "content": "চুরির শাস্তি কত?",
+            "timestamp": "2026-08-21T17:31:20.496104+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:31:20.497137+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:31:19.264677+00:00",
+    "updated_at": "2026-08-21T17:31:20.497154+00:00"
+}

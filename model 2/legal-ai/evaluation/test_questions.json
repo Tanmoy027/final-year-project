@@ -1,0 +1,242 @@
+[
+  {
+    "id": "q001",
+    "question_en": "What is the punishment for murder under Bangladeshi law?",
+    "question_bn": "বাংলাদেশের আইনে হত্যার শাস্তি কী?",
+    "expected_sections": ["PC_302", "PC_303"],
+    "expected_act": "The Penal Code, 1860",
+    "type": "single_act"
+  },
+  {
+    "id": "q002",
+    "question_en": "What is the definition and punishment for theft?",
+    "question_bn": "চুরির সংজ্ঞা ও শাস্তি কী?",
+    "expected_sections": ["PC_378", "PC_379"],
+    "expected_act": "The Penal Code, 1860",
+    "type": "single_act"
+  },
+  {
+    "id": "q003",
+    "question_en": "When may a police officer arrest a person without a warrant?",
+    "question_bn": "কখন পুলিশ বিনা পরোয়ানায় গ্রেপ্তার করতে পারে?",
+    "expected_sections": ["CrPC_54"],
+    "expected_act": "The Code of Criminal Procedure, 1898",
+    "type": "single_act"
+  },
+  {
+    "id": "q004",
+    "question_en": "What does the Constitution say about equality before the law?",
+    "question_bn": "আইনের দৃষ্টিতে সমতা সম্পর্কে সংবিধানে কী বলা হয়েছে?",
+    "expected_sections": ["CONST_27"],
+    "expected_act": "The Constitution of the People's Republic of Bangladesh",
+    "type": "single_act"
+  },
+  {
+    "id": "q005",
+    "question_en": "What are the rules regarding granting bail in non-bailable offenses?",
+    "question_bn": "অজামিনযোগ্য অপরাধে জামিন মঞ্জুরের নিয়ম কী?",
+    "expected_sections": ["CrPC_497"],
+    "expected_act": "The Code of Criminal Procedure, 1898",
+    "type": "single_act"
+  },
+  {
+    "id": "q006",
+    "question_en": "Under what circumstances can a court grant a temporary injunction?",
+    "question_bn": "কোন পরিস্থিতিতে আদালত অস্থায়ী নিষেধাজ্ঞা জারি করতে পারে?",
+    "expected_sections": ["CPC_O39_R1", "CPC_O39_R2"],
+    "expected_act": "The Code of Civil Procedure, 1908",
+    "type": "single_act"
+  },
+  {
+    "id": "q007",
+    "question_en": "What are the requirements to form a private company?",
+    "question_bn": "একটি প্রাইভেট কোম্পানি গঠনের শর্তগুলো কী কী?",
+    "expected_sections": ["CA_2", "CA_5"],
+    "expected_act": "The Companies Act, 1994",
+    "type": "single_act"
+  },
+  {
+    "id": "q008",
+    "question_en": "How are digital signatures authenticated according to the law?",
+    "question_bn": "আইন অনুযায়ী ডিজিটাল স্বাক্ষর কীভাবে যাচাই করা হয়?",
+    "expected_sections": ["ICT_7", "ICT_8"],
+    "expected_act": "The Information and Communication Technology Act, 2006",
+    "type": "single_act"
+  },
+  {
+    "id": "q009",
+    "question_en": "What are the maximum daily and weekly working hours for an adult worker?",
+    "question_bn": "প্রাপ্তবয়স্ক শ্রমিকের দৈনিক ও সাপ্তাহিক সর্বোচ্চ কাজের ঘণ্টা কত?",
+    "expected_sections": ["BLA_100", "BLA_102"],
+    "expected_act": "The Bangladesh Labour Act, 2006",
+    "type": "single_act"
+  },
+  {
+    "id": "q010",
+    "question_en": "In what circumstances may a company be wound up by the Court?",
+    "question_bn": "কোন পরিস্থিতিতে আদালত কর্তৃক কোম্পানি অবলুপ্ত হতে পারে?",
+    "expected_sections": ["CA_241"],
+    "expected_act": "The Companies Act, 1994",
+    "type": "single_act"
+  },
+  {
+    "id": "q011",
+    "question_en": "What are the legal consequences of committing cyber fraud that results in stealing money?",
+    "question_bn": "আর্থিক চুরি ঘটাতে সাইবার জালিয়াতি করার আইনগত পরিণতি কী?",
+    "expected_sections": ["ICT_54", "PC_420"],
+    "expected_act": "ICT Act and Penal Code",
+    "type": "cross_act"
+  },
+  {
+    "id": "q012",
+    "question_en": "Can police arrest a company director without warrant for major corporate fraud?",
+    "question_bn": "কর্পোরেট জালিয়াতির জন্য পুলিশ কি বিনা পরোয়ানায় কোম্পানির পরিচালককে গ্রেপ্তার করতে পারে?",
+    "expected_sections": ["CA_332", "CrPC_54"],
+    "expected_act": "Companies Act and CrPC",
+    "type": "cross_act"
+  },
+  {
+    "id": "q013",
+    "question_en": "What is the procedure for seeking bail for someone accused of murder?",
+    "question_bn": "হত্যার দায়ে অভিযুক্ত ব্যক্তির জামিন চাওয়ার প্রক্রিয়া কী?",
+    "expected_sections": ["PC_302", "CrPC_497"],
+    "expected_act": "Penal Code and CrPC",
+    "type": "cross_act"
+  },
+  {
+    "id": "q014",
+    "question_en": "If workers on strike forcibly occupy the factory premises, what offenses are committed?",
+    "question_bn": "ধর্মঘটী শ্রমিকরা জোরপূর্বক কারখানা দখল করলে কী অপরাধ হয়?",
+    "expected_sections": ["BLA_211", "PC_441", "PC_442"],
+    "expected_act": "Labour Act and Penal Code",
+    "type": "cross_act"
+  },
+  {
+    "id": "q015",
+    "question_en": "What laws apply to publishing defamatory statements on a social media website?",
+    "question_bn": "সামাজিক যোগাযোগ মাধ্যমে মানহানিকর বক্তব্য প্রকাশের ক্ষেত্রে কোন আইন প্রযোজ্য?",
+    "expected_sections": ["PC_499", "ICT_57"],
+    "expected_act": "Penal Code and ICT Act",
+    "type": "cross_act"
+  },
+  {
+    "id": "q016",
+    "question_en": "Does a foreigner arrested without a warrant have the right to consult a legal practitioner?",
+    "question_bn": "বিনা পরোয়ানায় গ্রেপ্তারকৃত বিদেশির কি আইনজীবীর পরামর্শ নেওয়ার অধিকার আছে?",
+    "expected_sections": ["CONST_33", "CrPC_54", "CrPC_61"],
+    "expected_act": "Constitution and CrPC",
+    "type": "cross_act"
+  },
+  {
+    "id": "q017",
+    "question_en": "How can a company appeal a civil court decree regarding a property dispute?",
+    "question_bn": "সম্পত্তি নিয়ে দেওয়ানি আদালতের ডিক্রির বিরুদ্ধে একটি কোম্পানি কীভাবে আপিল করতে পারে?",
+    "expected_sections": ["CPC_96", "CA_3"],
+    "expected_act": "CPC and Companies Act",
+    "type": "cross_act"
+  },
+  {
+    "id": "q018",
+    "question_en": "What happens if an employer hires a child and physically assaults them?",
+    "question_bn": "কোনো নিয়োগকর্তা শিশুকে নিয়োগ দিয়ে শারীরিক নির্যাতন করলে কী হবে?",
+    "expected_sections": ["BLA_34", "PC_351", "PC_352"],
+    "expected_act": "Labour Act and Penal Code",
+    "type": "cross_act"
+  },
+  {
+    "id": "q019",
+    "question_en": "What is the penalty for forging a company's articles of association?",
+    "question_bn": "কোম্পানির সংঘবিধি জাল করার শাস্তি কী?",
+    "expected_sections": ["PC_463", "PC_465", "CA_397"],
+    "expected_act": "Penal Code and Companies Act",
+    "type": "cross_act"
+  },
+  {
+    "id": "q020",
+    "question_en": "Can a person be arrested for violating a temporary injunction order of a civil court?",
+    "question_bn": "দেওয়ানি আদালতের অস্থায়ী নিষেধাজ্ঞার আদেশ লঙ্ঘনের জন্য কাউকে গ্রেপ্তার করা যায় কি?",
+    "expected_sections": ["CPC_O39_R2", "CrPC_480"],
+    "expected_act": "CPC and CrPC",
+    "type": "cross_act"
+  },
+  {
+    "id": "q021",
+    "question_en": "What are the fundamental rights of a citizen regarding freedom of movement?",
+    "question_bn": "চলাফেরার স্বাধীনতা বিষয়ে নাগরিকের মৌলিক অধিকারগুলো কী?",
+    "expected_sections": ["CONST_36"],
+    "expected_act": "Constitution of Bangladesh",
+    "type": "bangla"
+  },
+  {
+    "id": "q022",
+    "question_en": "What is the legal provision for maternity benefit for female workers?",
+    "question_bn": "নারী শ্রমিকদের মাতৃত্বকালীন সুবিধার আইনি বিধান কী?",
+    "expected_sections": ["BLA_45", "BLA_46"],
+    "expected_act": "Labour Act",
+    "type": "bangla"
+  },
+  {
+    "id": "q023",
+    "question_en": "What happens when a cyber attack damages critical national infrastructure?",
+    "question_bn": "কোনো সাইবার আক্রমণ জাতীয় গুরুত্বপূর্ণ পরিকাঠামোর ক্ষতি করলে কী হয়?",
+    "expected_sections": ["ICT_54"],
+    "expected_act": "ICT Act",
+    "type": "bangla"
+  },
+  {
+    "id": "q024",
+    "question_en": "Who can file an appeal against an acquittal order?",
+    "question_bn": "খালাসের আদেশের বিরুদ্ধে কে আপিল করতে পারে?",
+    "expected_sections": ["CrPC_417"],
+    "expected_act": "CrPC",
+    "type": "bangla"
+  },
+  {
+    "id": "q025",
+    "question_en": "What is the punishment for voluntarily causing grievous hurt?",
+    "question_bn": "স্বেচ্ছায় গুরুতর আঘাত করার শাস্তি কী?",
+    "expected_sections": ["PC_322", "PC_325"],
+    "expected_act": "Penal Code",
+    "type": "bangla"
+  },
+  {
+    "id": "q026",
+    "question_en": "Can a man be punished for drinking tea in a public space?",
+    "question_bn": "পাবলিক প্লেসে চা পান করার জন্য কি কোনো ব্যক্তিকে শাস্তি দেওয়া যেতে পারে?",
+    "expected_sections": [],
+    "expected_act": "Unknown",
+    "type": "ambiguous"
+  },
+  {
+    "id": "q027",
+    "question_en": "What is the statutory requirement for painting an office building yellow?",
+    "question_bn": "অফিস ভবন হলুদ রঙ করার সংবিধিবদ্ধ বাধ্যবাধকতা কী?",
+    "expected_sections": [],
+    "expected_act": "Unknown",
+    "type": "ambiguous"
+  },
+  {
+    "id": "q028",
+    "question_en": "Is it illegal to wear a red shirt on Tuesdays?",
+    "question_bn": "মঙ্গলবার লাল শার্ট পরা কি বেআইনি?",
+    "expected_sections": [],
+    "expected_act": "Unknown",
+    "type": "ambiguous"
+  },
+  {
+    "id": "q029",
+    "question_en": "What is the penalty if a CEO forgets their own birthday?",
+    "question_bn": "সিইও নিজের জন্মদিন ভুলে গেলে শাস্তি কী?",
+    "expected_sections": [],
+    "expected_act": "Unknown",
+    "type": "ambiguous"
+  },
+  {
+    "id": "q030",
+    "question_en": "Which section covers the legal rights of martians in Bangladesh?",
+    "question_bn": "কোন ধারা বাংলাদেশে মঙ্গল গ্রহবাসীদের আইনি অধিকার কভার করে?",
+    "expected_sections": [],
+    "expected_act": "Unknown",
+    "type": "ambiguous"
+  }
+]

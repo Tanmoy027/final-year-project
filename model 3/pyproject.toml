@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bd-legal-agentic-rag"
+version = "0.1.0"
+description = "BD Legal Agentic RAG using LangGraph and Ollama"
+authors = [{name = "Developer"}]
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "langgraph",
+    "rank-bm25",
+    "faiss-cpu",
+    "sentence-transformers",
+    "networkx",
+    "fastapi",
+    "uvicorn",
+    "python-dotenv",
+    "pyyaml",
+    "httpx",
+    "gradio",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "tiktoken"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff"
+]
+
+[project.scripts]
+bdlegal = "bdlegal.app.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+# Always test the code in this folder's src/, even if the venv points elsewhere.
+pythonpath = ["src"]
+testpaths = ["tests"]

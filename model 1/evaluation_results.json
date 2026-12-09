@@ -1,0 +1,532 @@
+[
+  {
+    "description": "Murder definition",
+    "question": "What is the definition of murder?",
+    "language": "en",
+    "expected_act": "The Penal Code, 1860",
+    "expected_sections": [
+      "300"
+    ],
+    "retrieved_sections": [
+      "300",
+      "300",
+      "79",
+      "38",
+      "36",
+      "4",
+      "6",
+      "302"
+    ],
+    "precision_at_k": 0.125,
+    "recall_at_k": 1.0,
+    "citation_correct": true,
+    "hallucination_detected": false,
+    "rag_answer": "Culpable homicide is murder if the act causing death is done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows to be likely to cause death, or with the intention of causing bodily injury sufficient in the ordinary course of nature to cause death, or if the person committing the act knows it is imminently dangerous and likely to cause death or such bodily injury without any excuse for incurring the risk.\n\nThis definition is provided in ",
+    "baseline_answer": "In Bangladeshi law, the definition of murder is primarily found in the **Penal Code, 1860**. It's crucial to understand that murder is considered a species of **culpable homicide**.\n\n**Section 299 of the Penal Code defines \"Culpable Homicide\"** as:\n\"Whoever causes death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that he is likely by such act to cause death, commits the offence of culp",
+    "notes": ""
+  },
+  {
+    "description": "Murder punishment",
+    "question": "What is the punishment for murder?",
+    "language": "en",
+    "expected_act": "The Penal Code, 1860",
+    "expected_sections": [
+      "302"
+    ],
+    "retrieved_sections": [
+      "115",
+      "304",
+      "314",
+      "109",
+      "302",
+      "108",
+      "303",
+      "396",
+      "307"
+    ],
+    "precision_at_k": 0.1111111111111111,
+    "recall_at_k": 1.0,
+    "citation_correct": true,
+    "hallucination_detected": false,
+    "rag_answer": "The punishment for murder is death or imprisonment for life, and the offender shall also be liable to a fine.\n\n**Citation:** Section 302/ধারা ৩০২, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০",
+    "baseline_answer": "In Bangladeshi law, the punishment for murder is primarily governed by the **Penal Code, 1860**.\n\nSpecifically:\n\n1.  **Definition of Murder:** Section 300 of the Penal Code defines what constitutes murder.\n2.  **Punishment for Murder:** Section 302 of the Penal Code prescribes the punishment for murder, which states:\n\n    *   **Death Penalty:** The offender shall be punished with death.\n    *   **Imprisonment for Life:** OR, imprisonment for life.\n    *   **Fine:** In either case, the offender s",
+    "notes": ""
+  },
+  {
+    "description": "Theft definition",
+    "question": "What constitutes theft?",
+    "language": "en",
+    "expected_act": "The Penal Code, 1860",
+    "expected_sections": [
+      "378"
+    ],
+    "retrieved_sections": [
+      "390",
+      "378",
+      "379",
+      "390",
+      "380",
+      "381",
+      "97"
+    ],
+    "precision_at_k": 0.14285714285714285,
+    "recall_at_k": 1.0,
+    "citation_correct": true,
+    "hallucination_detected": false,
+    "rag_answer": "Theft is constituted when a person, intending to take dishonestly any moveable property out of the possession of another person without that person's consent, moves that property in order to effect such taking.\n\nThis is defined in Section 378/ধারা ৩৭৮, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০.\n\nKey elements of theft include:\n*   **Dishonest intention**: The intent to take property dishonestly.\n*   **Moveable property**: The property must be moveable. A thing attached to the earth is not moveable prop",
+    "baseline_answer": "In Bangladeshi law, the crime of theft is primarily defined under the **Penal Code, 1860**.\n\n**Section 378 of the Penal Code, 1860** defines theft as follows:\n\n\"Whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.\"\n\nLet's break down the key elements that constitute theft under Bangladeshi law:\n\n1.  **Movable Property:**\n    *   The property involved must",
+    "notes": ""
+  },
+  {
+    "description": "Robbery punishment",
+    "question": "What is the punishment for robbery?",
+    "language": "en",
+    "expected_act": "The Penal Code, 1860",
+    "expected_sections": [
+      "392",
+      "393",
+      "394"
+    ],
+    "retrieved_sections": [
+      "216A",
+      "392",
+      "390",
+      "390",
+      "53",
+      "116",
+      "393",
+      "119",
+      "72",
+      "394"
+    ],
+    "precision_at_k": 0.3,
+    "recall_at_k": 1.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 11.239953152s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '11s'}]}}"
+  },
+  {
+    "description": "Bail procedure",
+    "question": "How is bail granted in non-bailable offences?",
+    "language": "en",
+    "expected_act": "The Code of Criminal Procedure, 1898",
+    "expected_sections": [
+      "497"
+    ],
+    "retrieved_sections": [
+      "497",
+      "496",
+      "59",
+      "86",
+      "78",
+      "51",
+      "466",
+      "499",
+      "426"
+    ],
+    "precision_at_k": 0.1111111111111111,
+    "recall_at_k": 1.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 8.610905134s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '8s'}]}}"
+  },
+  {
+    "description": "Arrest without warrant",
+    "question": "What is the procedure for arrest without warrant?",
+    "language": "en",
+    "expected_act": "The Code of Criminal Procedure, 1898",
+    "expected_sections": [
+      "54",
+      "55"
+    ],
+    "retrieved_sections": [
+      "56",
+      "51",
+      "58",
+      "75",
+      "114",
+      "61",
+      "81",
+      "60",
+      "151",
+      "78"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 6.280605466s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '6s'}]}}"
+  },
+  {
+    "description": "FIR definition",
+    "question": "What is FIR?",
+    "language": "en",
+    "expected_act": "The Code of Criminal Procedure, 1898",
+    "expected_sections": [
+      "154"
+    ],
+    "retrieved_sections": [
+      "265B"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 4.03005553s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '4s'}]}}"
+  },
+  {
+    "description": "Hacking definition",
+    "question": "What constitutes hacking under ICT Act?",
+    "language": "en",
+    "expected_act": "Information and Communication Technology Act, 2006",
+    "expected_sections": [
+      "56"
+    ],
+    "retrieved_sections": [
+      "1",
+      "61",
+      "63",
+      "4"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 1.672413278s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '1s'}]}}"
+  },
+  {
+    "description": "Cybercrime punishment",
+    "question": "What is the punishment for cybercrime?",
+    "language": "en",
+    "expected_act": "Information and Communication Technology Act, 2006",
+    "expected_sections": [
+      "56",
+      "57"
+    ],
+    "retrieved_sections": [
+      "71",
+      "61",
+      "60",
+      "65"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 59.146055842s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '59s'}]}}"
+  },
+  {
+    "description": "Working hours",
+    "question": "What are the working hours for workers?",
+    "language": "en",
+    "expected_act": "Bangladesh Labour Act, 2006",
+    "expected_sections": [
+      "100",
+      "101",
+      "102"
+    ],
+    "retrieved_sections": [
+      "102",
+      "105",
+      "66",
+      "41",
+      "111",
+      "89",
+      "9",
+      "58",
+      "101",
+      "106"
+    ],
+    "precision_at_k": 0.2,
+    "recall_at_k": 0.6666666666666666,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 56.760046122s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '56s'}]}}"
+  },
+  {
+    "description": "Maternity benefit",
+    "question": "What are the rules about maternity benefit?",
+    "language": "en",
+    "expected_act": "Bangladesh Labour Act, 2006",
+    "expected_sections": [
+      "45",
+      "46",
+      "47"
+    ],
+    "retrieved_sections": [
+      "47",
+      "49",
+      "46",
+      "48",
+      "286",
+      "29",
+      "50",
+      "45"
+    ],
+    "precision_at_k": 0.375,
+    "recall_at_k": 1.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 54.25477357s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '54s'}]}}"
+  },
+  {
+    "description": "Company incorporation",
+    "question": "How is a company incorporated?",
+    "language": "en",
+    "expected_act": "The Companies Act, 1994",
+    "expected_sections": [
+      "5",
+      "6",
+      "7"
+    ],
+    "retrieved_sections": [
+      "363",
+      "24",
+      "5",
+      "25",
+      "364",
+      "354",
+      "392",
+      "355",
+      "381",
+      "378"
+    ],
+    "precision_at_k": 0.1,
+    "recall_at_k": 0.3333333333333333,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 51.844299966s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '51s'}]}}"
+  },
+  {
+    "description": "Prospectus definition",
+    "question": "What is the definition of a prospectus?",
+    "language": "en",
+    "expected_act": "The Companies Act, 1994",
+    "expected_sections": [
+      "135"
+    ],
+    "retrieved_sections": [
+      "143",
+      "137",
+      "134",
+      "138",
+      "145",
+      "388",
+      "135",
+      "231",
+      "142",
+      "146"
+    ],
+    "precision_at_k": 0.1,
+    "recall_at_k": 1.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 49.377584638s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '49s'}]}}"
+  },
+  {
+    "description": "Filing civil suit",
+    "question": "What is the procedure for filing a civil suit?",
+    "language": "en",
+    "expected_act": "The Code of Civil Procedure, 1908",
+    "expected_sections": [
+      "26"
+    ],
+    "retrieved_sections": [
+      "78",
+      "9",
+      "89E",
+      "29",
+      "23",
+      "17",
+      "27",
+      "128"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 46.957511131s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '46s'}]}}"
+  },
+  {
+    "description": "Murder definition (BN)",
+    "question": "খুনের সংজ্ঞা কী?",
+    "language": "bn",
+    "expected_act": "The Penal Code, 1860",
+    "expected_sections": [
+      "300"
+    ],
+    "retrieved_sections": [
+      "307",
+      "108",
+      "364",
+      "382",
+      "308",
+      "109",
+      "300",
+      "300"
+    ],
+    "precision_at_k": 0.125,
+    "recall_at_k": 1.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 44.492478903s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '44s'}]}}"
+  },
+  {
+    "description": "Theft punishment (BN)",
+    "question": "চুরির শাস্তি কত?",
+    "language": "bn",
+    "expected_act": "The Penal Code, 1860",
+    "expected_sections": [
+      "379"
+    ],
+    "retrieved_sections": [
+      "378",
+      "382",
+      "381",
+      "390",
+      "98",
+      "380"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 42.11682199s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '42s'}]}}"
+  },
+  {
+    "description": "Bail procedure (BN)",
+    "question": "জামিন কিভাবে পাওয়া যায়?",
+    "language": "bn",
+    "expected_act": "The Code of Criminal Procedure, 1898",
+    "expected_sections": [
+      "496",
+      "497"
+    ],
+    "retrieved_sections": [
+      "499",
+      "123",
+      "497",
+      "496",
+      "170",
+      "426",
+      "124",
+      "502"
+    ],
+    "precision_at_k": 0.25,
+    "recall_at_k": 1.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 39.699659915s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '39s'}]}}"
+  },
+  {
+    "description": "Worker wages (BN)",
+    "question": "শ্রমিকদের মজুরি কত?",
+    "language": "bn",
+    "expected_act": "Bangladesh Labour Act, 2006",
+    "expected_sections": [
+      "120",
+      "121"
+    ],
+    "retrieved_sections": [
+      "139",
+      "123",
+      "152",
+      "289",
+      "14",
+      "26",
+      "144",
+      "119",
+      "135",
+      "27"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 37.007313321s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '37s'}]}}"
+  },
+  {
+    "description": "Cybercrime punishment (BN)",
+    "question": "সাইবার অপরাধের শাস্তি কত?",
+    "language": "bn",
+    "expected_act": "Information and Communication Technology Act, 2006",
+    "expected_sections": [
+      "56",
+      "57"
+    ],
+    "retrieved_sections": [
+      "68",
+      "71",
+      "61",
+      "60",
+      "65",
+      "76"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 34.502997213s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '34s'}]}}"
+  },
+  {
+    "description": "Company registration (BN)",
+    "question": "কোম্পানি কিভাবে নিবন্ধন করতে হয়?",
+    "language": "bn",
+    "expected_act": "The Companies Act, 1994",
+    "expected_sections": [
+      "5",
+      "6"
+    ],
+    "retrieved_sections": [
+      "167",
+      "354",
+      "72",
+      "361",
+      "65",
+      "346",
+      "173",
+      "356",
+      "32",
+      "171"
+    ],
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "citation_correct": false,
+    "hallucination_detected": false,
+    "rag_answer": "I encountered an error while generating the legal analysis. Please try again.",
+    "baseline_answer": "",
+    "notes": "LLM evaluation failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash\\nPlease retry in 31.95118902s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '31s'}]}}"
+  }
+]

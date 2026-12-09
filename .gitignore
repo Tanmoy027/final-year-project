@@ -1,0 +1,86 @@
+# ===========================================================================
+# Repository-wide ignore rules (thesis: Bilingual legal RAG for Bangladeshi law)
+# ===========================================================================
+
+# ── Secrets and personal data (never commit) ───────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+# Web app accounts, chats and memories
+**/data/app/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+ENV/
+
+# ── Node / frontend ────────────────────────────────────────────────────────
+node_modules/
+**/web/dist/
+npm-debug.log*
+
+# ── Generated search indexes and processed data (rebuildable from the dataset)
+model 1/indexes/
+model 2/legal-ai/indexes/
+model 3/indexes/
+model 3/data/processed/
+*.faiss
+*.index
+
+# ── Runtime output ─────────────────────────────────────────────────────────
+model 3/traces/
+model 3/reports/eval_cache.json
+*.log
+logs/
+
+# ── AI coding-agent tooling (not part of the project) ──────────────────────
+.claude/
+model 2/.agents/
+model 2/.github/modernize/
+model 2/skills-lock.json
+# Old standalone git repo of model 3, kept locally as a backup
+model 3/.git-model3-backup/
+
+# ── LaTeX build files and non-project PDFs ─────────────────────────────────
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.toc
+*.synctex.gz
+*.synctex(busy)
+latex book/*_backup_*.tex
+# Another student's thesis, used only as a formatting example
+latex book/Thesis_ Report example .pdf
+
+# ── OS / editor ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

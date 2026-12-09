@@ -1,0 +1,22 @@
+@startuml fig3_2_data_collection
+' Figure 3.2 - Data collection and corpus construction pipeline
+skinparam defaultFontName Times New Roman
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam ActivityBackgroundColor #F5F5F5
+skinparam ActivityBorderColor #333333
+
+start
+:Laws of Bangladesh portal\n(bdlaws.minlaw.gov.bd);
+:Download section pages\nfor 7 legal instruments;
+:Extract fields\n(title, part, chapter, section, content);
+:Build 18-field JSON records\n(one file per Act);
+if (Both languages available?) then (no)
+  :Machine translation\n(Google Cloud Translation API);
+  :Set source_language flag;
+else (yes)
+endif
+:Quality audit\n(missing values, token length, duplicates);
+:Merged corpus\n(2,389 records);
+stop
+@enduml

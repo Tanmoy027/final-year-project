@@ -1,0 +1,24 @@
+@startuml fig3_4_system_b_workflow
+' Figure 3.4 - Workflow of System B (Adversarial Legal AI)
+skinparam defaultFontName Times New Roman
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 300
+skinparam ActivityBackgroundColor #F5F5F5
+skinparam ActivityBorderColor #333333
+
+start
+:User question;
+:Language detection;
+:Hybrid retrieval\n(BM25 + MiniLM FAISS, RRF);
+:Evidence ledger\n(top 8 sections);
+fork
+  :Advocate A\nStrict textualist\n(LLaMA 3.3 70B);
+fork again
+  :Advocate B\nPurposive interpreter\n(Gemini Flash);
+end fork
+:Judge agent\n(weighs both briefs, writes ruling);
+:Citation auditor\n(remove citations not in ledger/corpus);
+:Final ruling\n+ verified citations;
+stop
+@enduml

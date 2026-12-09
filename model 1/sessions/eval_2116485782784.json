@@ -1,0 +1,23 @@
+{
+    "session_id": "eval_2116485782784",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What is FIR?",
+            "timestamp": "2026-08-21T17:30:58.564149+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:30:58.565408+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:30:57.424999+00:00",
+    "updated_at": "2026-08-21T17:30:58.565426+00:00"
+}

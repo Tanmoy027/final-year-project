@@ -1,0 +1,25 @@
+{
+    "session_id": "eval_2116496033104",
+    "turns": [
+        {
+            "role": "user",
+            "content": "What is the punishment for murder?",
+            "timestamp": "2026-08-21T17:30:17.151835+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "The punishment for murder is death or imprisonment for life, and the offender shall also be liable to a fine.\n\n**Citation:** Section 302/ধারা ৩০২, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০",
+            "timestamp": "2026-08-21T17:30:17.156399+00:00",
+            "metadata": {
+                "citations": [
+                    "302"
+                ],
+                "query_type": "penalty"
+            }
+        }
+    ],
+    "long_term_summary": null,
+    "created_at": "2026-08-21T17:30:11.117294+00:00",
+    "updated_at": "2026-08-21T17:30:17.156431+00:00"
+}

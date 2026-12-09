@@ -1,0 +1,79 @@
+seed: 42
+data:
+  raw: dataset/all_laws.json
+  glossary: data/glossary/legal_terms.csv
+  processed: data/processed
+  eval: data/eval
+
+chunking:
+  max_chunk_tokens: 512
+
+embedding:
+  model: BAAI/bge-m3
+  batch_size: 16
+
+reranker:
+  model: BAAI/bge-reranker-v2-m3
+  top_in: 50
+  top_out: 10
+
+retrieval:
+  rrf_k: 60
+  retrieval_side: both  # orig | trans | both
+
+walker:
+  seed_k: 5
+  max_depth: 2
+  max_added: 8
+  min_score: 0.30
+
+curator:
+  max_ledger_items: 8
+  max_rewrites: 2
+
+reasoner:
+  max_regenerations: 2
+
+gate:
+  alpha: 0.10
+  min_support_rate: 0.8
+
+llm:
+  # ── Default provider (Tokens.bd unified gateway) ──
+  provider: tokens                          # tokens | groq | nvidia | ollama | gemini | claude
+  query_analyst_model: z-ai/glm-5.3-flash
+  reasoner_model: deepseek-ai/deepseek-v4.1-flash-1017
+  judge_model: minimax-m3.1-flash
+  temperature: 0.0
+
+  # ── Alternative provider configs (change 'provider' above to switch) ──
+  # provider: nvidia
+  # reasoner_model: meta/llama-3.1-8b-instruct
+  # judge_model: meta/llama-3.1-70b-instruct
+  #
+  # provider: ollama           # Ollama cloud API (Claude-based)
+  # reasoner_model: claude-3.5-sonnet
+  # judge_model: claude-3-haiku
+  #
+  # provider: gemini           # Optional (needs GOOGLE_API_KEY)
+  # reasoner_model: gemini-1.5-flash
+  # judge_model: gemini-1.5-flash
+  #
+  # provider: claude           # Optional (needs ANTHROPIC_API_KEY)
+  # reasoner_model: claude-3-5-sonnet-20241022
+  # judge_model: claude-3-haiku-20240307
+
+memory:
+  short_term_turns: 6
+  long_term: false
+
+translation_risk:
+  w_xling_sim: 0.4
+  w_num_mismatch: 0.2
+  w_len_outlier: 0.2
+  w_glossary_violation: 0.2
+
+paths:
+  indexes: indexes
+  reports: reports
+  traces: traces

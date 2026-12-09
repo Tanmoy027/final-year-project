@@ -1,0 +1,104 @@
+{
+    "session_id": "demo_phase3_2",
+    "turns": [
+        {
+            "role": "user",
+            "content": "খুনের শাস্তি কত?",
+            "timestamp": "2026-08-21T05:19:21.844603+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T05:19:21.845867+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "খুনের শাস্তি কত?",
+            "timestamp": "2026-08-21T05:20:19.203577+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T05:20:19.207188+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "খুনের শাস্তি কত?",
+            "timestamp": "2026-08-21T09:22:28.459632+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T09:22:28.463018+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "খুনের শাস্তি কত?",
+            "timestamp": "2026-08-21T17:18:53.848518+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:18:53.849884+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "definitional"
+            }
+        },
+        {
+            "role": "user",
+            "content": "খুনের শাস্তি কত?",
+            "timestamp": "2026-08-21T17:24:16.011091+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "আপনার প্রশ্নের উত্তর প্রদত্ত নথিগুলোতে সরাসরি পাওয়া যায়নি। প্রদত্ত নথিগুলোতে 'খুন' (Murder) এর সংজ্ঞা (Section 300/ধারা ৩০০, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০) দেওয়া আছে, কিন্তু এর নির্দিষ্ট শাস্তির বিধান উল্লেখ করা হয়নি।\n\nতবে, কিছু সম্পর্কিত অপরাধের শাস্তির বিধান নিচে উল্লেখ করা হলো:\n\n*   হত্যার উদ্দেশ্যে অপহরণ বা অপনয়ন (Kidnapping or abducting in order to murder)-এর শাস্তি: যাবজ্জীবন কারাদণ্ড অথবা দশ বছর পর্যন্ত সশ্রম কারাদণ্ড এবং অর্থদণ্ড (Section 364/ধারা ৩৬৪, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০)।\n*   দণ্ডনীয় নরহত্যার সমতুল্য কৃতকর্মের দ্বারা জীবন্ত অজাত শিশুর মৃত্যু ঘটানোর (Causing death of quick unborn child by act amounting to culpable homicide) শাস্তি: দশ বছর পর্যন্ত মেয়াদের যেকোনো ধরনের কারাদণ্ড এবং অর্থদণ্ড (Section 316/ধারা ৩১৬, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০)।\n*   হত্যার চেষ্টার (Attempt to murder) শাস্তি: দশ বছর পর্যন্ত মেয়াদের যেকোনো ধরনের কারাদণ্ড এবং অর্থদণ্ড; যদি উক্ত কাজের দ্বারা কোনো ব্যক্তির ক্ষতি হয়, তবে অপরাধী হয় যাবজ্জীবন কারাদণ্ডে, অথবা পূর্বে উল্লিখিত দণ্ডে দণ্ডিত হবে। যখন এই ধারার অধীনে অপরাধী কোনো ব্যক্তি যাবজ্জীবন কারাদণ্ডে দণ্ডিত থাকে, তখন যদি ক্ষতি সাধিত হয়, তবে তাকে মৃত্যুদণ্ড দেওয়া যেতে পারে (Section 307/ধারা ৩০৭, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০)।\n\nদণ্ডবিধিতে উল্লিখিত শাস্তিগুলো হলো: মৃত্যুদণ্ড, আজীবন কারাদণ্ড, কারাদণ্ড (সশ্রম বা সাধারণ), সম্পত্তি বাজেয়াপ্তকরণ এবং জরিমানা (Section 53/ধারা ৫৩, The Penal Code, 1860/দণ্ডবিধি, ১৮৬০)।",
+            "timestamp": "2026-08-21T17:24:16.012687+00:00",
+            "metadata": {
+                "citations": [
+                    "300",
+                    "307",
+                    "316",
+                    "364",
+                    "53"
+                ],
+                "query_type": "penalty"
+            }
+        },
+        {
+            "role": "user",
+            "content": "খুনের শাস্তি কত?",
+            "timestamp": "2026-08-21T17:25:17.812658+00:00",
+            "metadata": null
+        },
+        {
+            "role": "assistant",
+            "content": "I encountered an error while generating the legal analysis. Please try again.",
+            "timestamp": "2026-08-21T17:25:17.815466+00:00",
+            "metadata": {
+                "citations": [],
+                "query_type": "penalty"
+            }
+        }
+    ],
+    "long_term_summary": "User asked: খুনের শাস্তি কত? | Assistant replied: I encountered an error while generating the legal ... | User asked: খুনের শাস্তি কত? | Assistant replied: I encountered an error while generating the legal ... | User asked: খুনের শাস্তি কত? | Assistant replied: I encountered an error while generating the legal ...",
+    "created_at": "2026-08-21T05:19:21.085877+00:00",
+    "updated_at": "2026-08-21T17:25:17.815505+00:00"
+}
