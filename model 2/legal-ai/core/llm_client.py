@@ -14,7 +14,7 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-load_dotenv(os.path.join(_ROOT, ".env"))
+load_dotenv(os.path.join(_ROOT, ".env"), override=True)  # .env wins over old OS variables
 
 # Fallbacks if a model is not set in .env
 DEFAULT_MODELS = {

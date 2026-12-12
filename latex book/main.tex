@@ -11,7 +11,7 @@
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage[hidelinks]{hyperref} % keep last
 
-\graphicspath{{figures/}{./}}
+\graphicspath{{figures/}{figures/screenshots/}{./}}
 \newcolumntype{L}{>{\raggedright\arraybackslash}X}
 \captionsetup{font=small,labelfont=bf}
 
@@ -28,8 +28,9 @@
 \newcommand{\SupDesig}{Assistant Professor}
 \newcommand{\CoSupName}{Sayma Akter Rupa}
 \newcommand{\CoSupDesig}{Lecturer}
-\newcommand{\HODName}{HEAD OF DEPARTMENT NAME}
-\newcommand{\HODDesig}{Designation}
+% The supervisor is also the Head of the Department.
+\newcommand{\HODName}{\SupName}
+\newcommand{\HODDesig}{\SupDesig}
 \newcommand{\DeptName}{Department of Computer Science and Engineering}
 \newcommand{\UnivName}{R. P. Shaha University}
 \newcommand{\UnivCity}{Narayanganj}
@@ -165,13 +166,13 @@ This is to certify that the work presented in this project is an outcome of the 
 \raggedright
 \textbf{Supervised by}\\[1cm]
 \makebox[5cm]{\hrulefill}\\
-\SupName\\ \SupDesig\\ Department of CSE\\ \UnivName
+\SupName\\ \SupDesig\\ Department of Computer Science and Engineering\\ \UnivName
 \end{minipage}\hfill
 \begin{minipage}[t]{0.48\textwidth}
 \raggedright
 \textbf{Co-Supervised by}\\[1cm]
 \makebox[5cm]{\hrulefill}\\
-\CoSupName\\ \CoSupDesig\\ Department of CSE\\ \UnivName
+\CoSupName\\ \CoSupDesig\\ Department of Computer Science and Engineering\\ \UnivName
 \end{minipage}
 \newpage
 
@@ -185,17 +186,17 @@ The project titled ``\textbf{\ProjTitle}'' submitted by \textbf{\StudentName} (I
 \begin{minipage}[t]{0.48\textwidth}
 \raggedright
 \makebox[5.5cm]{\hrulefill}\\
-Supervisor\\ \SupName\\ \SupDesig\\ Department of CSE\\ \UnivName
+Supervisor\\ \SupName\\ \SupDesig\\ Department of Computer Science and Engineering\\ \UnivName
 \end{minipage}\hfill
 \begin{minipage}[t]{0.48\textwidth}
 \raggedright
 \makebox[5.5cm]{\hrulefill}\\
-Co-Supervisor\\ \CoSupName\\ \CoSupDesig\\ Department of CSE\\ \UnivName
+Co-Supervisor\\ \CoSupName\\ \CoSupDesig\\ Department of Computer Science and Engineering\\ \UnivName
 \end{minipage}
 
 \vspace{1.8cm}
 \noindent\makebox[5.5cm]{\hrulefill}\\
-Head of the Dept.\\ \HODName\\ \HODDesig\\ \DeptName\\ \UnivName
+Head of the Department\\ \HODName\\ \HODDesig\\ \DeptName\\ \UnivName
 \newpage
 
 %------------------ ACKNOWLEDGEMENT --------------------
@@ -211,7 +212,7 @@ Lastly, I express my heartfelt thanks to my parents, whose love, patience and sa
 
 %---------------------- ABSTRACT ---------------------
 \frontchapter{ABSTRACT}
-\textbf{BDLegalRAG} is a bilingual Bangla--English statutory question-answering framework that answers legal questions from the laws of Bangladesh, cites the exact provision it relies on, and withholds an answer when the available evidence is insufficient. The project addresses common weaknesses of existing legal assistants: unsupported or hallucinated citations, loss of meaning across languages, inability to follow cross-references between provisions, and no mechanism to refuse out-of-scope questions. We build a corpus of 2,389 section and article records from six Acts and the Constitution of Bangladesh, preserving the legal hierarchy and marking whether each record was collected from the government portal or machine-translated. On this corpus two systems are developed. System~A (BDLegalRAG) combines act-specific routing, lexical (BM25) and dense (BGE-M3) retrieval in both languages, a statutory reference graph, an evidence ledger and a three-layer verifier whose trust gate accepts, revises or withholds each draft answer. System~B (Adversarial Legal AI) lets a textualist and a purposive advocate argue opposing readings before a judge agent rules and a deterministic auditor removes unverified citations. On 50 bilingual questions, System~A reaches 82.0\% decision accuracy, 94.3\% precision, an F1 of 0.880 and a Matthews correlation of 0.546, with no out-of-corpus citations; accuracy is 92.0\% for English and 72.0\% for Bangla queries. On 30 questions, System~B reduces the citation hallucination rate from 40.0\% for a plain language model to 0.0\%. These measures concern answerability decisions and citation existence rather than expert-verified answer correctness. Both systems are implemented in Python with LangGraph, FAISS and FastAPI and are delivered through web interfaces for English and Bangla queries.
+\textbf{BDLegalRAG} is a bilingual Bangla--English statutory question-answering framework that answers legal questions from the laws of Bangladesh, cites the exact provision it relies on, and withholds an answer when the available evidence is insufficient. The project addresses common weaknesses of existing legal assistants: unsupported or hallucinated citations, loss of meaning across languages, inability to follow cross-references between provisions, and no mechanism to refuse out-of-scope questions. We build a corpus of 2,389 section and article records from six Acts and the Constitution of Bangladesh, preserving the legal hierarchy and marking whether each record was collected from the government portal or machine-translated. On this corpus two systems are developed. System~A (BDLegalRAG) combines act-specific routing, lexical (BM25) and dense (BGE-M3) retrieval in both languages, a statutory reference graph, an evidence ledger and a three-layer verifier whose trust gate accepts, revises or withholds each draft answer. System~B (Adversarial Legal AI) lets a textualist and a purposive advocate argue opposing readings before a judge agent rules and a deterministic auditor removes unverified citations. On 50 bilingual questions, System~A reaches 82.0\% decision accuracy, 94.3\% precision, an F1 of 0.880 and a Matthews correlation of 0.546, with no out-of-corpus citations; accuracy is 92.0\% for English and 72.0\% for Bangla queries. On 30 questions, System~B reduces the citation hallucination rate from 40.0\% for a plain language model to 0.0\%. These measures concern answerability decisions and citation existence rather than expert-verified answer correctness. Both systems are implemented in Python with LangGraph, FAISS and FastAPI and use the GLM-5.3 Flash, DeepSeek-V4.1 Flash and MiniMax-M3.1 Flash language models. System~A is delivered as a web application with user accounts, saved chat history and a three-layer memory that helps the system understand follow-up questions without ever being used as legal evidence.
 
 \vspace{0.5cm}
 \noindent\textbf{Keywords:} Bangla Legal NLP, Bilingual Corpus, Retrieval-Augmented Generation, Statutory Retrieval, Citation Verification, Abstention.
@@ -270,7 +271,7 @@ UI & User Interface\\
 
 \chapter{Introduction}
 
-\section{Background}
+\section{Background and Motivation}
 Most people never read a statute. When something goes wrong at work, in a business
 dispute or online, they ask a friend, search the web or, increasingly, ask a chatbot.
 The chatbot answers quickly and confidently. In law, however, a confident answer is
@@ -300,48 +301,6 @@ real legal problem also rarely stays inside one Act: company fraud, for example,
 involve the Companies Act, the Penal Code and the Code of Criminal Procedure at the same
 time, and a system that searches each section in isolation will miss these links.
 
-\textbf{Why this study is necessary.} Three facts make the work urgent rather than merely
-interesting. First, the demand already exists: most citizens of Bangladesh read and ask
-questions in Bangla, professional legal help is costly and unevenly available, and many
-people therefore turn to free AI tools first, even though recent expert evaluations
-show that such tools are unreliable on Bengali legal questions \cite{aftahee}. Second, the
-tools they can reach are built mainly for English and for other legal systems, and they
-give no signal when an answer is unsupported or rests on translated text. Third, Bangla
-legal NLP has very few open resources: there is no widely available section-level
-bilingual corpus of Bangladeshi statutes, and the closest existing systems cover a single
-Act, examination tasks or administrative gazettes \cite{mina,labour,legalrag}. Without a
-dedicated corpus and a verification-first design, an AI legal assistant for Bangladesh
-is likely to be fluent but unverifiable, and an unverifiable legal answer can cause real
-harm. This study addresses that gap by building a bilingual statutory corpus and a
-question-answering framework whose every answer can be traced to a real provision, whose
-translated evidence is clearly marked, and which withholds an answer when the evidence is
-insufficient.
-
-\section{Problem Statement}
-This thesis starts from one practical question: \emph{how can an AI assistant answer
-questions about Bangladeshi statutes in a way a reader can check?} Four difficulties make
-this hard.
-\begin{enumerate}[leftmargin=*]
-  \item \textbf{Unsupported citations.} A model can name a section that does not exist,
-  or credit a provision to the wrong Act. Even a real citation may not support the claim
-  attached to it.
-  \item \textbf{Two languages, uneven sources.} In our corpus, 2,374 of 2,389 records
-  (99.37\%) were available only in Bangla at collection time, and the English side was
-  machine-generated. Generated text can drift in meaning, so it must stay distinguishable
-  from the official text.
-  \item \textbf{Questions that cross Acts.} A relevant provision often sits in a different
-  Act from the one the user mentions, or in a definition clause far from the operative
-  section. Plain similarity search tends to miss these links.
-  \item \textbf{No way to say ``I don't know.''} A typical assistant answers anyway. A
-  legal assistant should decline when the law it has does not support an answer, or when
-  the question is outside its scope.
-\end{enumerate}
-Existing work on Bangladeshi law mostly covers one of these pieces: a corpus
-\cite{blad,ukil}, a single area of law \cite{labour}, or examination-style tasks
-\cite{mina}. We found no system that combines a section-level bilingual corpus, multi-Act
-retrieval, citation checking and the ability to decline.
-
-\section{Motivation}
 We built this project because access to the law should not depend on being able to read
 it like a lawyer. A student, a factory worker or a small business owner should be able to
 ask a question in Bangla or English and get an answer that points to the exact section,
@@ -361,6 +320,48 @@ evaluation set and the method. \emph{Developers of legal assistants} for languag
 little tooling can adopt the verification and abstention design, which does not depend on
 training a new model.
 
+\section{Problem Statement}
+This thesis starts from one practical question: \emph{how can an AI assistant answer
+questions about Bangladeshi statutes in a way a reader can check?} Four difficulties make
+this hard.
+\begin{itemize}[leftmargin=*]
+  \item A model can name a section that does not exist,
+  or credit a provision to the wrong Act. Even a real citation may not support the claim
+  attached to it.
+  \item In our corpus, 2,374 of 2,389 records
+  (99.37\%) were available only in Bangla at collection time, and the English side was
+  machine-generated. Generated text can drift in meaning, so it must stay distinguishable
+  from the official text.
+  \item A relevant provision often sits in a different
+  Act from the one the user mentions, or in a definition clause far from the operative
+  section. Plain similarity search tends to miss these links.
+  \item A typical assistant answers even when it does not know. A
+  legal assistant should decline when the law it has does not support an answer, or when
+  the question is outside its scope.
+\end{itemize}
+Existing work on Bangladeshi law mostly covers one of these pieces: a corpus
+\cite{blad,ukil}, a single area of law \cite{labour}, or examination-style tasks
+\cite{mina}. We found no system that combines a section-level bilingual corpus, multi-Act
+retrieval, citation checking and the ability to decline.
+
+\section{Necessity of the Study}
+Three facts make the work urgent rather than merely
+interesting. First, the demand already exists: most citizens of Bangladesh read and ask
+questions in Bangla, professional legal help is costly and unevenly available, and many
+people therefore turn to free AI tools first, even though recent expert evaluations
+show that such tools are unreliable on Bengali legal questions \cite{aftahee}. Second, the
+tools they can reach are built mainly for English and for other legal systems, and they
+give no signal when an answer is unsupported or rests on translated text. Third, Bangla
+legal NLP has very few open resources: there is no widely available section-level
+bilingual corpus of Bangladeshi statutes, and the closest existing systems cover a single
+Act, examination tasks or administrative gazettes \cite{mina,labour,legalrag}. Without a
+dedicated corpus and a verification-first design, an AI legal assistant for Bangladesh
+is likely to be fluent but unverifiable, and an unverifiable legal answer can cause real
+harm. This study addresses that gap by building a bilingual statutory corpus and a
+question-answering framework whose every answer can be traced to a real provision, whose
+translated evidence is clearly marked, and which withholds an answer when the evidence is
+insufficient.
+
 \section{Research Questions}
 The work is organised around the following questions.
 \begin{enumerate}[label=\textbf{RQ\arabic*:}, leftmargin=3.2em, labelwidth=2.8em, labelsep=0.4em, align=left]
@@ -378,7 +379,7 @@ The work is organised around the following questions.
 \section{Objectives}
 The aim is to design, build and honestly evaluate a bilingual, evidence-based
 question-answering framework for Bangladeshi statutory law. The specific objectives are:
-\begin{enumerate}[leftmargin=*]
+\begin{itemize}[leftmargin=*]
   \item To build a section-level bilingual corpus of 2,389 records with a common 18-field
   schema, preserved legal hierarchy and a flag showing which language was the original
   source.
@@ -390,75 +391,80 @@ question-answering framework for Bangladeshi statutory law. The specific objecti
   \emph{evidence ledger}, and to verify every citation after generation.
   \item To add a mechanism that accepts, revises or withholds an answer, and to test an
   adversarial two-advocate-and-judge design as a second approach.
+  \item To deliver System~A as a web application with user accounts, saved chat history and
+  a memory that lets follow-up questions be understood in context.
   \item To evaluate both systems on held-out questions and to report their weaknesses as
   openly as their strengths.
-\end{enumerate}
+\end{itemize}
 
-\section{Summary of Contributions}
+\section{Contributions}
 This study makes six major contributions, spanning a new bilingual legal dataset, two
 question-answering systems built on it, the retrieval and language models used in each,
-the evaluation framework and metrics, and a working web application. They are summarised
-below.
+the evaluation framework and metrics, and a working web application.
 \begin{itemize}[leftmargin=*]
-  \item \textbf{Bilingual statutory corpus.} A corpus of 2,389 section and article records
-  across six Acts and the Constitution of Bangladesh, with preserved legal hierarchy,
-  source-language flags and translation-risk scores.
-  \item \textbf{System A (BDLegalRAG).} A bilingual multi-agent RAG pipeline built with
-  LangGraph. It combines a multi-label Act router, four-list hybrid retrieval (BM25 and
-  BGE-M3 dense search in Bangla and English, fused with reciprocal rank fusion), a
-  statutory reference graph that follows cross-references and attaches definition clauses,
-  an evidence ledger of at most eight provisions, and a three-layer verifier
-  (deterministic, entailment and provenance checks) with a trust gate that accepts, revises
-  or withholds each answer.
-  \item \textbf{System B (Adversarial Legal AI).} An evidence-ledger design in which a
-  strict textualist advocate and a purposive advocate argue opposing readings of the law,
-  a judge agent weighs both briefs and writes a plain-language ruling, and a deterministic
-  citation auditor removes any citation not found in the ledger and the corpus.
-  \item \textbf{Models used and evaluated.} BM25 (Rank-BM25) for lexical retrieval in both
-  systems; BAAI BGE-M3 embeddings (System A) and
-  \emph{paraphrase-multilingual-MiniLM-L12-v2} (System B) for dense retrieval, indexed with
-  FAISS; Gemini as the language model of System A; and, for System B, LLaMA~3.3~70B served
-  by Groq (Advocate A), Gemini Flash or an NVIDIA NIM model (Advocate B) and a Gemini Pro
-  class model (Judge). Machine translation of the corpus used the Google Cloud Translation
-  API. System B was compared with two measured baselines: a direct LLM with no retrieval
-  (Baseline A) and single-agent RAG over the same top eight sections (Baseline B).
-  \item \textbf{Evaluation framework and metrics.} Two held-out evaluation sets (50
-  bilingual questions for System A and 30 questions for System B), assessed with decision
-  metrics (accuracy, precision, recall, specificity, F1 and the Matthews correlation
-  coefficient), retrieval metrics (Recall@$k$, Precision@$k$ and MRR), citation metrics
-  (hallucinated citation rate, citation accuracy, precision and recall), text-quality
-  metrics (ROUGE-1/2/L, BERTScore and SQuAD-style F1) and the Bangla--English performance
-  gap. The evaluation explicitly separates \emph{answerability decisions} and
-  \emph{citation existence} from \emph{answer correctness}.
-  \item \textbf{Web application.} A FastAPI backend with a web interface that accepts
-  English and Bangla questions and shows the answer, its supporting provisions, translation
-  warnings or an abstention message. System B adds a dashboard that displays the detected
-  language, both advocates' arguments side by side, the judge's ruling and the full text of
-  each verified citation.
+  \item A corpus of 2,389 section and article records across six Acts and the Constitution
+  of Bangladesh, collected from the official Laws of Bangladesh portal, with preserved legal
+  hierarchy, source-language flags and translation-risk scores.
+  \item System~A (BDLegalRAG), a bilingual multi-agent RAG pipeline built with LangGraph. It
+  combines a multi-label Act router, four-list hybrid retrieval (BM25 and BGE-M3 dense search
+  in Bangla and English, fused with reciprocal rank fusion), a statutory reference graph that
+  follows cross-references and attaches definition clauses, an evidence ledger of at most
+  eight provisions, and a three-layer verifier (deterministic, entailment and provenance
+  checks) with a trust gate that accepts, revises or withholds each answer.
+  \item System~B (Adversarial Legal AI), an evidence-ledger design in which a strict
+  textualist advocate and a purposive advocate argue opposing readings of the law, a judge
+  agent weighs both briefs and writes a plain-language ruling, and a deterministic citation
+  auditor removes any citation not found in the ledger and the corpus.
+  \item A set of retrieval and language models selected for the task. BM25 (Rank-BM25) is
+  used for lexical retrieval in both systems; BAAI BGE-M3 (System~A) and
+  \emph{paraphrase-multilingual-MiniLM-L12-v2} (System~B) are used for dense retrieval,
+  indexed with FAISS. Both systems use three language models served through the Tokens.bd
+  gateway: GLM-5.3 Flash, DeepSeek-V4.1 Flash and MiniMax-M3.1 Flash. In System~A they
+  analyse the question, write the answer and verify its claims; in System~B they act as
+  Advocate~A, the Judge and Advocate~B. Missing translations in the corpus were produced with
+  Google Translate. System~B was compared with two measured baselines: a direct LLM with no
+  retrieval (Baseline A) and single-agent RAG over the same top eight sections (Baseline B).
+  \item An evaluation framework with two held-out evaluation sets (50 bilingual questions for
+  System~A and 30 questions for System~B), assessed with decision metrics (accuracy,
+  precision, recall, specificity, F1 and the Matthews correlation coefficient), retrieval
+  metrics (Recall@$k$, Precision@$k$ and MRR), citation metrics (hallucinated citation rate,
+  citation accuracy, precision and recall) and text-quality metrics (ROUGE-1/2/L, BERTScore
+  and SQuAD-style F1), reported separately for Bangla and English. The evaluation explicitly
+  separates \emph{answerability decisions} and \emph{citation existence} from \emph{answer
+  correctness}.
+  \item A web application for System~A, built with React and FastAPI, in which users sign
+  in, keep a saved and searchable chat history, and are helped by a three-layer memory
+  (recent conversation, lasting facts about the user, and recall of earlier chats) that never
+  enters the legal evidence. It shows each pipeline step while an answer is prepared, a
+  verification badge with the trust score, and clickable citations that open the official
+  and translated text of each provision. System~B has a separate dashboard that displays both
+  advocates' arguments side by side, the judge's ruling and each verified citation.
 \end{itemize}
 
 \section{Scope of the Study}
 The study is defined by the following boundaries.
 \begin{itemize}[leftmargin=*]
-  \item \textbf{Legal coverage.} The corpus covers seven codified instruments of
+  \item The corpus covers seven codified instruments of
   Bangladesh: the Penal Code, 1860; the Code of Criminal Procedure, 1898; the Code of Civil
   Procedure, 1908; the Companies Act, 1994; the Bangladesh Labour Act, 2006; the
   Information and Communication Technology Act, 2006; and the Constitution of the People's
   Republic of Bangladesh, 1972. Questions about these instruments, including questions
   that combine several of them, are in scope.
-  \item \textbf{Type of legal source.} The study works with statutory text at the level of
+  \item The study works with statutory text at the level of
   sections and articles, together with their headings, provisos, explanations and
   illustrations, as published on the official Laws of Bangladesh portal.
-  \item \textbf{Languages.} Questions may be asked in Bangla, in English or in a mixture of
+  \item Questions may be asked in Bangla, in English or in a mixture of
   the two, and answers are returned in the language of the question.
-  \item \textbf{Task.} The task is statutory question answering: retrieving the relevant
+  \item The task is statutory question answering: retrieving the relevant
   provisions, writing a cited answer, verifying the citations and deciding whether to
   answer or abstain. Two system designs, a verify-then-gate pipeline and an adversarial
   debate pipeline, are built and compared on the same corpus.
-  \item \textbf{Users and purpose.} The system is designed to give citizens, students and
+  \item The system is designed to give citizens, students and
   researchers legal \emph{information} with traceable sources. Every answer carries a
-  notice recommending consultation with a qualified lawyer.
-  \item \textbf{Evaluation.} Performance is measured on two held-out question sets with
+  notice recommending consultation with a qualified lawyer. System~A is delivered as a web
+  application with personal accounts, chat history and memory; the memory only helps the
+  system understand a question and is never used as legal evidence.
+  \item Performance is measured on two held-out question sets with
   decision, retrieval, citation and text-quality metrics, reported separately for Bangla
   and English.
 \end{itemize}
@@ -469,8 +475,9 @@ studies on legal hallucination, legal RAG, legal corpora, Bangladeshi legal AI, 
 reasoning and verification, and identifies the research gaps. Chapter~\ref{ch:method}
 describes the methodology: data collection, preprocessing, the reference graph, retrieval,
 both system pipelines, the experimental setup and the evaluation metrics.
-Chapter~\ref{ch:results} presents and discusses the results, together with screenshots of
-the web application and example responses. Chapter~\ref{ch:conclusion} concludes the
+Chapter~\ref{ch:results} presents the results of both systems, compares them, shows
+screenshots of the web application and example responses, and closes with a discussion of
+the findings. Chapter~\ref{ch:conclusion} concludes the
 thesis, states the limitations of the study and gives recommendations for future work.
 
 % =====================================================================
@@ -480,8 +487,7 @@ This chapter reviews existing research related to trustworthy legal question ans
 The studies are organised into six themes: the reliability of LLMs on legal tasks;
 retrieval-augmented generation for law; legal corpora and benchmarks; legal AI for
 Bangladesh and the Bangla language; multi-agent, debate and graph-based reasoning; and
-verification, citation and abstention. Each theme ends with what the studies leave
-unresolved. A comparison table, the research gaps and the way this study addresses them
+verification, citation and abstention. A comparison table, the research gaps and the way this study addresses them
 close the chapter.
 
 \section{Reliability of Large Language Models in Law}
@@ -498,10 +504,6 @@ three licensed Bangladeshi lawyers and from an LLM judge. The lawyers judged one
 significantly better than the others while the LLM judge found no difference, which
 warns that automatic evaluation of Bangla legal answers can disagree with experts.
 
-\emph{Critical view.} These studies diagnose the problem well but propose no remedy for a
-low-resource jurisdiction. The first two concern English and United States law, and the
-Bengali study measures answer quality without offering a system that grounds, verifies or
-withholds answers.
 
 \section{Retrieval-Augmented Generation for Legal Question Answering}
 Lewis et al.\ \cite{lewis} introduced RAG, which conditions a generator on passages
@@ -517,11 +519,6 @@ to our setting, Kabir et al.\ \cite{legalrag} proposed LegalRAG, a bilingual Ban
 RAG pipeline over Bangladesh Police Gazettes in which an additional LLM checks the
 relevance of retrieved fragments and refines the results.
 
-\emph{Critical view.} Legal RAG systems consistently improve over closed-book models, but
-most treat retrieval quality as the end goal. They do not check whether each sentence of
-the final answer is supported by the retrieved text, and none of them tracks whether the
-evidence was officially published or machine-translated. LegalRAG is bilingual but works
-on administrative gazettes rather than codified statutes, and it has no abstention step.
 
 \section{Legal Corpora and Benchmarks}
 LexGLUE \cite{lexglue} groups seven English legal understanding tasks, and LEXTREME
@@ -537,11 +534,6 @@ corpus (UKIL-DB-EN) and fine-tuned GPT-2 on it, and Sakhawat \cite{blad} release
 a dataset of 1,484 Bangladeshi legislative Acts with 35,633 sections and historical
 metadata in English, Bangla and mixed form.
 
-\emph{Critical view.} The benchmarks are valuable but are dominated by English and
-European law. The Bangladeshi resources are large at the level of Acts, but they do not
-provide section-aligned Bangla--English pairs with flags that separate original text from
-translated text, which is the representation needed to warn users about translated
-evidence.
 
 \section{Legal AI for Bangladesh and the Bangla Language}
 Bangla remains a low-resource language for NLP, although models such as BanglaBERT
@@ -553,11 +545,6 @@ Bangladesh Labour Act, 2006, and combines a statute graph, role-restricted advoc
 a citation checker and a trust gate calibrated with conformal risk control \cite{crc}.
 LegalRAG \cite{legalrag}, discussed above, handles bilingual police gazettes.
 
-\emph{Critical view.} These systems are the most relevant prior work and show that
-agent-based RAG is feasible for Bangladeshi law. However, Mina is evaluated on examination
-tasks rather than on statutory grounding and abstention, LabourCrew covers a single Act,
-and none of the three follows cross-references across several Acts or records translation
-provenance for each provision.
 
 \section{Multi-Agent, Debate and Graph-Based Reasoning}
 Du et al.\ \cite{du} showed that several LLM instances debating over multiple rounds can
@@ -571,11 +558,6 @@ issues, legal elements and evidence, and stops searching when coverage stops imp
 Graph-based retrieval such as GraphRAG \cite{graphrag} builds a graph over a corpus so that
 related passages can be reached even when they are not textually similar to the query.
 
-\emph{Critical view.} Debate improves reasoning on general benchmarks, but whether it helps
-statutory QA, where the source text is fixed and authoritative, has not been tested.
-Existing legal agent systems are English-centred and rely on web search or case law, and
-graph methods have not been applied to the explicit cross-references and definition clauses
-of Bangladeshi statutes.
 
 \section{Verification, Citation and Abstention}
 ALCE \cite{alce} evaluates whether LLM answers are supported by the citations they give and
@@ -586,10 +568,6 @@ relevance of RAG output. On abstention, Kamath et al.\ \cite{kamath} trained a c
 that lets a QA model refuse questions it is likely to get wrong, and conformal risk control
 \cite{crc} gives distribution-free bounds on the error rate of accepted predictions.
 
-\emph{Critical view.} These methods are mostly evaluated on English open-domain data. Model-based
-checks are themselves fallible, so a legal system also needs deterministic checks of
-identifiers. Few legal systems combine citation verification with an explicit decision to
-withhold, and none we found does so bilingually for Bangladeshi law.
 
 \section{Summary of Existing Studies}
 Table~\ref{tab:litsummary} compares the most relevant studies with the present work.
@@ -620,28 +598,24 @@ Du et al.\ \cite{du} & General reasoning & Multi-agent debate improves factualit
 \end{table}
 
 \section{Research Gaps}
-The review reveals five gaps.
-\begin{enumerate}[leftmargin=*]
-  \item \textbf{No translation provenance.} Existing bilingual legal systems seldom separate
-  official text from machine translation or estimate translation risk.
-  \item \textbf{Weak cross-Act retrieval.} Flat retrieval does not reliably follow
-  references and definition clauses between Bangladeshi Acts.
-  \item \textbf{Verification stops at citation existence.} Real but irrelevant citations
-  need claim-level checks, and model-based checks need deterministic backstops.
-  \item \textbf{Little attention to abstention.} Except for a single-Act system, Bangladeshi
-  legal assistants do not decide explicitly when not to answer.
-  \item \textbf{Untested value of debate.} Whether opposing interpretive agents improve
-  statutory answers over a single RAG pass has not been measured for Bangladeshi law.
-\end{enumerate}
-
-\section{How This Study Addresses the Gaps}
-This study responds to each gap directly. It builds a section-level bilingual corpus that
-records the source language and a translation-risk score for every provision (gap~1). It
-adds a statutory reference graph with \textsc{RefersTo} and \textsc{DefinesFor} edges on top
-of four-list hybrid retrieval (gap~2). It verifies answers with deterministic, entailment
-and provenance layers (gap~3) and uses a trust gate that can accept, revise or withhold
-(gap~4). Finally, it builds an adversarial two-advocate-and-judge system on the same corpus
-and compares it with single-agent RAG and a closed-book baseline (gap~5).
+The reviewed studies leave several problems open, and this study is designed around them.
+Existing bilingual legal systems seldom separate official text from machine translation or
+estimate how reliable a translation is, so a user cannot tell whether the evidence behind an
+answer is the published law or a generated version of it. This study therefore builds a
+section-level bilingual corpus that records the source language and a translation-risk score
+for every provision. Flat retrieval also does not reliably follow the references and
+definition clauses that connect Bangladeshi Acts, so we add a statutory reference graph with
+\textsc{RefersTo} and \textsc{DefinesFor} edges on top of four-list hybrid retrieval in both
+languages. Verification in current systems usually stops at checking that a cited source
+exists, yet a real citation can still be irrelevant to the claim it supports, and checks
+performed by a language model can themselves be wrong; our verifier therefore combines
+deterministic identifier checks with claim-level entailment and provenance checks. Apart from
+a system limited to a single Act, Bangladeshi legal assistants do not decide explicitly when
+not to answer, which we address with a trust gate that can accept, revise or withhold an
+answer. Finally, whether two agents arguing opposing interpretations improve statutory answers
+over a single retrieval pass has not been measured for Bangladeshi law, so we build an
+adversarial two-advocate-and-judge system on the same corpus and compare it with single-agent
+RAG and a closed-book baseline.
 
 % =====================================================================
 \chapter{Methodology}\label{ch:method}
@@ -666,36 +640,37 @@ evaluated on held-out questions.
  box/.style={draw=black!65,rounded corners=2pt,align=center,text width=2.9cm,minimum height=1.2cm,inner sep=3pt,fill=blue!5},
  data/.style={box,fill=green!8},
  eval/.style={box,fill=orange!12},
- arr/.style={->,semithick}]
+ arr/.style={->,semithick},
+ syslabel/.style={font=\footnotesize\bfseries,anchor=north west,inner sep=2pt}]
 
 % ---------- Phase 1: data and knowledge base ----------
-\node[data] (d1) at (0,0) {Legal Data Acquisition\\7 instruments,\\bdlaws portal};
-\node[data] (d2) at (3.9,0) {Extraction and\\Machine Translation\\source-language flag};
-\node[data] (d3) at (7.8,0) {Bilingual Corpus\\2,389 records,\\18-field schema};
+\node[data] (d1) at (0,0)    {Legal Data Acquisition\\7 instruments,\\bdlaws portal};
+\node[data] (d2) at (3.9,0)  {Extraction and\\Machine Translation\\source-language flag};
+\node[data] (d3) at (7.8,0)  {Bilingual Corpus\\2,389 records,\\18-field schema};
 \node[data] (d4) at (11.7,0) {Chunking, Indexing\\and Graph Building\\BM25, FAISS, $G(V,E)$};
 
 % ---------- Phase 2: shared retrieval ----------
-\node[box] (q1) at (0,-2.3) {Query Analysis\\language detection,\\Act routing};
-\node[box] (q2) at (3.9,-2.3) {Hybrid Retrieval\\BM25 + Dense, RRF};
-\node[box] (q3) at (7.8,-2.3) {Graph Expansion\\references and\\definitions};
+\node[box] (q1) at (0,-2.3)    {Query Analysis\\language detection,\\Act routing};
+\node[box] (q2) at (3.9,-2.3)  {Hybrid Retrieval\\BM25 + Dense, RRF};
+\node[box] (q3) at (7.8,-2.3)  {Graph Expansion\\references and\\definitions};
 \node[box] (q4) at (11.7,-2.3) {Evidence Ledger\\top 8 provisions};
 
-% ---------- Phase 3a: System A ----------
-\draw[black!50,rounded corners=4pt,dashed,fill=blue!2] (2.0,-3.4) rectangle (13.45,-5.6);
-\node[font=\footnotesize\bfseries,anchor=north east] at (13.4,-3.45) {System A: BDLegalRAG};
-\node[box] (a1) at (11.7,-4.65) {Reasoner\\answer from ledger,\\{[E\#]} citations};
-\node[box] (a2) at (7.8,-4.65) {Three-Layer Verifier\\IDs, entailment,\\provenance};
-\node[eval] (a3) at (3.9,-4.65) {Trust Gate\\accept / revise /\\abstain};
+% ---------- Phase 3a: System A (title on its own row, top-left) ----------
+\draw[black!50,rounded corners=4pt,dashed,fill=blue!2] (2.0,-3.4) rectangle (13.45,-6.1);
+\node[syslabel] at (2.1,-3.45) {System A: BDLegalRAG};
+\node[box]  (a1) at (11.7,-4.9) {Reasoner\\answer from ledger,\\{[E\#]} citations};
+\node[box]  (a2) at (7.8,-4.9)  {Three-Layer Verifier\\IDs, entailment,\\provenance};
+\node[eval] (a3) at (3.9,-4.9)  {Trust Gate\\accept / revise /\\abstain};
 
-% ---------- Phase 3b: System B ----------
-\draw[black!50,rounded corners=4pt,dashed,fill=blue!2] (2.0,-5.9) rectangle (13.45,-8.1);
-\node[font=\footnotesize\bfseries,anchor=north east] at (13.4,-5.95) {System B: Adversarial Legal AI};
-\node[box] (b1) at (11.7,-7.15) {Advocate A (textual)\\and Advocate B\\(purposive)};
-\node[box] (b2) at (7.8,-7.15) {Judge Agent\\weighs both briefs};
-\node[eval] (b3) at (3.9,-7.15) {Citation Auditor\\removes unverified\\citations};
+% ---------- Phase 3b: System B (title on its own row, top-left) ----------
+\draw[black!50,rounded corners=4pt,dashed,fill=blue!2] (2.0,-6.4) rectangle (13.45,-9.1);
+\node[syslabel] at (2.1,-6.45) {System B: Adversarial Legal AI};
+\node[box]  (b1) at (11.7,-7.9) {Advocate A (textual)\\and Advocate B\\(purposive)};
+\node[box]  (b2) at (7.8,-7.9)  {Judge Agent\\weighs both briefs};
+\node[eval] (b3) at (3.9,-7.9)  {Citation Auditor\\removes unverified\\citations};
 
 % ---------- Phase 4: evaluation ----------
-\node[eval,text width=2.6cm] (e1) at (0,-5.9) {Performance\\Evaluation\\LegalQA-BD (50)\\Benchmark (30)\\decision, retrieval,\\citation metrics};
+\node[eval] (e1) at (0,-6.4) {Performance\\Evaluation\\LegalQA-BD (50)\\Benchmark (30)\\decision, retrieval,\\citation metrics};
 
 % ---------- Arrows ----------
 \draw[arr] (d1) -- (d2);
@@ -711,8 +686,8 @@ evaluated on held-out questions.
 \draw[arr] (a2) -- (a3);
 \draw[arr] (b1) -- (b2);
 \draw[arr] (b2) -- (b3);
-\draw[arr] (a3) -- (e1);
-\draw[arr] (b3) -- (e1);
+\draw[arr] (a3.west) -- (e1.east |- a3.west);
+\draw[arr] (b3.west) -- (e1.east |- b3.west);
 \end{tikzpicture}
 \caption{Overall research workflow: bilingual knowledge-base construction, shared hybrid
 retrieval, the two answering systems, and benchmark-based evaluation}
@@ -778,22 +753,44 @@ ICT Act, 2006 & 90 & Hacking, cyber fraud, digital evidence\\ \midrule
 \end{table}
 
 \subsection{Collection Procedure}
-The collection followed five steps, summarised in Figure~\ref{fig:datacollection}.
-\begin{enumerate}[leftmargin=*]
-  \item \textbf{Download.} For each instrument, the section index page and every section page
-  on the portal were downloaded in the language in which the portal publishes them.
-  \item \textbf{Extraction.} From each page we extracted the law title, Part and Chapter
-  numbers and names where they exist, the section or article number, its heading and its full
-  content, including provisos, explanations and illustrations.
-  \item \textbf{Structuring.} Each provision became one record in a common 18-field JSON
-  schema (Section~\ref{sec:schema}). One file was produced per Act and the files were merged
-  into a single corpus file.
-  \item \textbf{Translation.} Where only one language was available, the missing side was
-  generated with the Google Cloud Translation API, and the \texttt{source\_language} field
-  recorded which side is original.
-  \item \textbf{Audit.} Missing values, token lengths and duplicates were checked, as
+The statutes were collected with Python scraping scripts written for this project, one per
+Act. The procedure is summarised in Figure~\ref{fig:datacollection} and consisted of the
+following steps.
+\begin{itemize}[leftmargin=*]
+  \item Every Act on the portal has a numeric identifier and a
+  page that shows the whole Act, for example \texttt{act-details-11.html} for the Penal Code,
+  \texttt{act-details-75.html} for the Code of Criminal Procedure, \texttt{act-details-86.html}
+  for the Code of Civil Procedure and \texttt{act-details-950.html} for the ICT Act. Where the
+  normal page was hard to parse, the printer-friendly version (\texttt{act-print-}$n$\texttt{.html})
+  was used instead. The default page shows the Bangla text and the parameter
+  \texttt{?lang=en} selects the English text.
+  \item Pages were downloaded with the Python
+  \texttt{requests} library using an ordinary browser \texttt{User-Agent} header and a
+  30-second time-out, with a pause of about one second between requests so that the
+  government server was not overloaded.
+  \item Each page was parsed with BeautifulSoup, using the
+  \texttt{html.parser} or \texttt{lxml} parser. On the portal each section is a
+  \texttt{div} with the class \texttt{row lineremoves}; inside it, the classes
+  \texttt{act-part-group} and \texttt{act-chapter-group} hold the Part and Chapter number
+  and name, \texttt{txt-head} holds the section number and heading, and
+  \texttt{txt-details} holds the full text. Hidden duplicate elements used only for mobile
+  layouts were removed before parsing.
+  \item From each section we extracted the law title, the
+  Part and Chapter numbers and names where they exist, the section or article number, its
+  heading and its full content, including provisos, explanations and illustrations.
+  Regular expressions split the number from the heading and cleaned extra white space.
+  \item Each provision became one record in a common 18-field JSON
+  schema (Section~\ref{sec:schema}), saved with UTF-8 encoding so that Bangla text is kept
+  exactly. One file was produced per Act, and the seven files were merged into a single
+  corpus file with pandas.
+  \item Where the portal provided only one language,
+  the other side was generated with Google Translate. Texts were sent in batches, every
+  translation was stored in a local cache so that no text was translated twice, and section
+  numbers were converted between Bengali and ASCII digits directly instead of
+  being translated. The \texttt{source\_language} field records which side is original.
+  \item Missing values, token lengths and duplicates were checked, as
   described below, before indexing.
-\end{enumerate}
+\end{itemize}
 
 \begin{figure}[H]
 \centering
@@ -806,12 +803,12 @@ The collection followed five steps, summarised in Figure~\ref{fig:datacollection
 % ---------- Row 1: collection (left to right) ----------
 \node[box] (p1) at (0,0) {Laws of Bangladesh\\Portal\\{\scriptsize bdlaws.minlaw.gov.bd}};
 \node[box] (p2) at (3.9,0) {Selection of\\Instruments\\6 Acts + Constitution};
-\node[box] (p3) at (7.8,0) {Page Download\\section and\\article pages};
-\node[box] (p4) at (11.7,0) {Field Extraction\\title, part, chapter,\\section, content};
+\node[box] (p3) at (7.8,0) {Page Download\\requests,\\act-details pages};
+\node[box] (p4) at (11.7,0) {HTML Parsing\\BeautifulSoup:\\part, chapter,\\section, content};
 
 % ---------- Row 2: construction (right to left) ----------
 \node[data] (p5) at (11.7,-2.3) {Record Structuring\\18-field JSON,\\one file per Act};
-\node[data] (p6) at (7.8,-2.3) {Translation of\\Missing Side\\Google Cloud API,\\source-language flag};
+\node[data] (p6) at (7.8,-2.3) {Translation of\\Missing Side\\Google Translate,\\source-language flag};
 \node[data] (p7) at (3.9,-2.3) {Quality Audit\\missing values,\\token lengths};
 \node[eval] (p8) at (0,-2.3) {Merged Bilingual\\Corpus\\2,389 records};
 
@@ -856,11 +853,8 @@ chunking strategy below.
 One section is the basic unit. When a section exceeds $\tau_{chunk}=512$ tokens, it is split
 only at structural boundaries such as (1), (2), (a), (b), and provisos, explanations and
 illustrations remain attached to their parent clause. Each chunk begins with a breadcrumb in
-both languages,
-\begin{equation}
-H(c)=\text{Act}\succ\text{Part}\succ\text{Chapter}\succ\text{Section Title},
-\end{equation}
-omitting levels that do not exist. The breadcrumb is indexed with the text, so a question
+both languages that lists its place in the hierarchy, in the order Act, Part, Chapter and
+section title, omitting levels that do not exist. The breadcrumb is indexed with the text, so a question
 that describes a topic can match a heading even when it gives no section number. The
 512-token budget includes the breadcrumb, so long clauses are not silently truncated.
 
@@ -873,20 +867,25 @@ with a language-detection library as a fallback for mixed text.
 
 \subsection{Translation-Risk Score (System A)}
 To flag machine-translated records that may be unreliable, a composite score is computed for
-each record $r$:
+each record $r$. Following work on estimating the quality of a machine translation without a
+reference translation, which combines several simple indicators of a bad translation into
+one score \cite{specia}, it is a weighted sum of four indicators:
 \begin{equation}
 R(r)=\operatorname{clip}\Big(w_1(1-\mathrm{sim}_{xling})+w_2\Delta_{num}
 +w_3\tilde z_{len}+w_4V_{gloss},\,0,\,1\Big),
 \end{equation}
 with weights $w=(0.40,0.30,0.15,0.15)$. Here $\mathrm{sim}_{xling}$ is the cosine similarity
-of the BGE-M3 embeddings of the Bangla and English text \cite{bge}; $V_{gloss}$ is the
-fraction of matched glossary terms whose expected counterpart is missing from the
-translation; the numeric disagreement is
+\cite{salton} of the BGE-M3 embeddings of the Bangla and English text \cite{bge}, and
+$V_{gloss}$ is the fraction of matched glossary terms whose expected counterpart is missing
+from the translation. The numeric disagreement is one minus the Dice coefficient
+\cite{dice} of the two sets of numbers,
 \begin{equation}
 \Delta_{num}=1-\frac{2\,|N_{bn}\cap N_{en}|}{|N_{bn}|+|N_{en}|+\epsilon},
 \end{equation}
-where $N_{bn}$ and $N_{en}$ are the sets of normalised integers in the two versions; and the
-length anomaly is
+where $N_{bn}$ and $N_{en}$ are the sets of normalised integers in the two versions. The
+length anomaly uses the observation of Gale and Church \cite{galechurch} that the lengths of
+a text and its translation are closely related, so an unusual length ratio signals a
+problem; it is a clipped $z$-score of that ratio,
 \begin{equation}
 \tilde z_{len}=\operatorname{clip}\Big(\frac{|\rho-\mu_{act}|}{3\sigma_{act}},0,1\Big),
 \end{equation}
@@ -915,7 +914,7 @@ on the quality of reference extraction.
 \section{Retrieval Models}
 \subsection{Lexical Retrieval: BM25}
 BM25 ranks documents by term overlap, weighting rare terms more and correcting for document
-length \cite{bm25}. For a query $q$ and document $d$,
+length. Following Robertson and Zaragoza \cite{bm25}, for a query $q$ and document $d$,
 \begin{equation}
 \mathrm{score}_{BM25}(q,d)=\sum_{t\in q}\mathrm{IDF}(t)\cdot
 \frac{f(t,d)\,(k_1+1)}{f(t,d)+k_1\Big(1-b+b\,\frac{|d|}{\mathrm{avgdl}}\Big)},
@@ -925,8 +924,8 @@ $\mathrm{avgdl}$ the average length. Separate BM25 indexes are built over the Ba
 English text.
 
 \subsection{Dense Retrieval}
-Dense retrieval encodes the query and each chunk into vectors $\mathbf{q}$ and $\mathbf{d}$ and
-ranks by cosine similarity,
+Dense retrieval encodes the query and each chunk into vectors $\mathbf{q}$ and $\mathbf{d}$
+\cite{dpr} and ranks them by the cosine similarity of the vector space model \cite{salton},
 \begin{equation}
 \mathrm{sim}(\mathbf{q},\mathbf{d})=\frac{\mathbf{q}\cdot\mathbf{d}}{\|\mathbf{q}\|\,\|\mathbf{d}\|}.
 \end{equation}
@@ -937,17 +936,19 @@ inner-product index over L2-normalised vectors \cite{faiss}. System B uses
 
 \subsection{Rank Fusion}
 Because lexical and dense search fail in different ways, their ranked lists are combined
-with reciprocal rank fusion \cite{rrf}. System A fuses four lists
+with reciprocal rank fusion as defined by Cormack et al.\ \cite{rrf}, including their
+constant $k=60$. System A fuses four lists
 $L_m$, $m\in\{\mathrm{BM25}_{bn},\mathrm{BM25}_{en},\mathrm{Dense}_{bn},\mathrm{Dense}_{en}\}$:
 \begin{equation}
 \mathrm{RRF}(c)=\sum_{m=1}^{4}\mathbb{I}(c\in L_m)\,\frac{1}{k_{rrf}+\mathrm{rank}_m(c)},
 \qquad k_{rrf}=60 .
 \end{equation}
-Chunks are then collapsed to sections by max-pooling,
+Chunks are then collapsed to sections by taking the best chunk score, as in the
+passage-level ``MaxP'' aggregation of Dai and Callan \cite{maxp},
 $\mathrm{Score}(R_i)=\max_{c\in\mathrm{Chunks}(R_i)}\mathrm{RRF}(c)$, and a section named
 directly in the query (for example ``Section 302'') receives a priority seed score. System B
 takes the top 15 candidates from the BM25 index of the detected language and from FAISS and
-fuses them as
+fuses them with the same formula \cite{rrf} over two lists,
 \begin{equation}
 \mathrm{RRF}(d)=\frac{1}{k+\mathrm{rank}_{BM25}(d)}+\frac{1}{k+\mathrm{rank}_{FAISS}(d)},
 \qquad k=60,
@@ -963,7 +964,7 @@ shows the workflow and Table~\ref{tab:rolesA} describes each role.
 
 \begin{figure}[H]
 \centering
-\includegraphics[height=0.62\textheight,width=0.95\textwidth,keepaspectratio]{system_a_workflow.png}
+\includegraphics[height=0.85\textheight,width=\textwidth,keepaspectratio]{system_a_workflow.png}
 \caption{Workflow of System A (BDLegalRAG)}
 \label{fig:sysA}
 \end{figure}
@@ -986,30 +987,41 @@ Trust gate & Accepts, asks for a revision (at most twice) or withholds the answe
 \end{tabularx}
 \end{table}
 
+The three language-model roles use different models, all called through the
+OpenAI-compatible Tokens.bd gateway at temperature 0 so that runs are repeatable: the query
+analyst uses GLM-5.3 Flash, the reasoner uses DeepSeek-V4.1 Flash, and the verifier's
+entailment judge uses MiniMax-M3.1 Flash. Using a different model family for the judge than
+for the reasoner reduces the chance that both make the same mistake. All other roles are
+ordinary Python code.
+
 \subsection{Three-Layer Verifier}
 Let the draft answer $A$ contain claims $c_1,\dots,c_n$ and let $E$ be the ledger.
-\begin{enumerate}[leftmargin=*]
-  \item \textbf{Layer 1, deterministic.} $I_{id}=1$ when every cited evidence identifier
+\begin{itemize}[leftmargin=*]
+  \item The first layer is deterministic: $I_{id}=1$ when every cited evidence identifier
   exists in $E$, and $I_{ref}=1$ when every section number mentioned in $A$ appears in $E$.
-  \item \textbf{Layer 2, entailment.} A judge model labels each claim as \textsc{Supported},
+  \item The second layer checks entailment. A judge model labels each claim as \textsc{Supported},
   \textsc{Partial}, \textsc{Unsupported} or \textsc{Contradicted} against the cited
-  bilingual text. The support score is
+  bilingual text. Following FActScore \cite{factscore}, which scores an answer by the
+  fraction of its atomic claims supported by a knowledge source, the support score is
   \begin{equation}
   S=\frac{1}{n}\sum_{i=1}^{n}s_i,\qquad s_i=\begin{cases}1,&\text{supported}\\0.5,&\text{partial}\\0,&\text{otherwise.}\end{cases}
   \end{equation}
-  \item \textbf{Layer 3, provenance.} The mean translation risk $\bar R_{cited}$ of the cited
+  \item The third layer checks provenance. The mean translation risk $\bar R_{cited}$ of the cited
   records is computed, and statements that depend on a record with $R(e)>0.50$ are flagged
   for the user.
-\end{enumerate}
+\end{itemize}
 
 \subsection{Trust Gate}
-The gate combines the verifier outputs into one score,
+The gate follows the idea of selective prediction, in which a model answers only when its
+confidence passes a threshold and abstains otherwise \cite{geifman,kamath}. It combines the
+verifier outputs into one confidence score,
 \begin{equation}
 T(x)=\frac{S+I_{id}+I_{ref}+U+(1-\bar R_{cited})+C}{6},
 \end{equation}
 where $U$ is evidence sufficiency estimated by the curator and $C$ is cross-lingual
 consistency. Let $h$ mean that a hard check failed (invalid identifier, invalid section
-reference or a contradicted claim) and $j$ be the number of revisions so far. The decision is
+reference or a contradicted claim) and $j$ be the number of revisions so far. As in selective
+classification \cite{geifman}, the score is compared with fixed thresholds, and the decision is
 \begin{equation}
 d=\begin{cases}
 \text{accept}, & \neg h\ \wedge\ T(x)\ge 0.60,\\
@@ -1020,6 +1032,43 @@ d=\begin{cases}
 Hard failures block acceptance regardless of the score, so a high average cannot hide an
 invented citation.
 
+\subsection{Web Application, Chat History and Memory}\label{sec:webapp}
+System~A is delivered as a full web application rather than a single page. The frontend is
+written in React and TypeScript, styled with Tailwind CSS and built with Vite; the backend is
+the FastAPI service that runs the pipeline. Accounts, conversations, messages and memories
+are stored in an SQLite database. Passwords are stored only as salted PBKDF2-SHA256 hashes,
+signed tokens keep a user signed in, and every request is checked so that users can see only
+their own chats. The whole application starts with one command, which builds the frontend
+if needed and then starts the server.
+
+While the pipeline runs, the server streams a progress event after each step (understanding
+the question, searching the statutes, following cross-references, selecting evidence,
+writing the answer and checking every citation) using server-sent events, so the user sees
+what the system is doing. The answer itself is shown only after the verifier and the trust
+gate have checked it, so an unverified draft is never displayed.
+
+Like modern chat assistants, the application keeps a history of conversations that can be
+searched, renamed and deleted, and each new chat receives a short title written by the
+language model. A memory with three layers lets the system understand questions in context:
+\begin{itemize}[leftmargin=*]
+  \item In conversation memory, the last six turns of the current chat, together with a
+  running summary of older turns, are given to the query analyst, so a follow-up such as
+  ``can police arrest someone for it without a warrant?'' is rewritten into a complete
+  question that names the offence discussed earlier.
+  \item In user memory, lasting facts are learned from the user's own messages, for
+  example that the user is a law student or prefers answers in Bangla, and are used only to
+  adjust the wording and level of detail. Sensitive facts, such as accusations, health,
+  religion, income or identity numbers, are never saved, and users can view, edit, add or
+  delete every memory or switch the feature off.
+  \item With past-chat recall, when the user refers to an earlier conversation (for
+  example ``last time you told me\ldots''), the most similar earlier chats are found by
+  comparing BGE-M3 embeddings \cite{bge} and are given to the query analyst as background.
+\end{itemize}
+Memory is clearly labelled to the language models as background that is \emph{not} legal
+evidence. It never enters the evidence ledger and is never cited, and the models are
+instructed not to use it when deciding whether a question is in scope, so the verification
+described above is unchanged.
+
 \section{System B: Adversarial Legal AI}
 System B asks whether a legal answer improves when two opposing interpretations are made
 explicit. The design mirrors a courtroom: two advocates present competing readings and a
@@ -1027,33 +1076,34 @@ neutral judge decides (Figure~\ref{fig:sysB}).
 
 \begin{figure}[H]
 \centering
-\includegraphics[height=0.55\textheight,width=0.95\textwidth,keepaspectratio]{system_b_workflow.png}
+\includegraphics[height=0.80\textheight,width=\textwidth,keepaspectratio]{system_b_workflow.png}
 \caption{Workflow of System B (Adversarial Legal AI)}
 \label{fig:sysB}
 \end{figure}
 
 \begin{itemize}[leftmargin=*]
-  \item \textbf{Evidence ledger.} A read-only container for the top eight retrieved sections.
+  \item The evidence ledger is a read-only container for the top eight retrieved sections.
   The agents never see the raw database or the web; the ledger formats each item with its
   identifier, law, section, official language and text, and checks in constant time whether
   an identifier is valid.
-  \item \textbf{Advocate A (strict textualist).} Argues from the literal wording and rejects
-  implied extensions or exceptions not written in the text. It runs on LLaMA~3.3~70B via
-  Groq at temperature 0.3.
-  \item \textbf{Advocate B (purposive interpreter).} Argues from legislative purpose and the
+  \item Advocate A, the strict textualist, argues from the literal wording and rejects
+  implied extensions or exceptions not written in the text. It runs on GLM-5.3 Flash at
+  temperature 0.3.
+  \item Advocate B, the purposive interpreter, argues from legislative purpose and the
   way statutes fit together, for example balancing arrest powers in the CrPC against
-  fundamental rights in the Constitution. It runs on Gemini Flash (or an NVIDIA NIM model) at
-  temperature 0.3. Both advocates output an interpretation, arguments, cited sections and a
-  confidence level.
-  \item \textbf{Judge.} Reads both briefs against the ledger, identifies supported claims,
+  fundamental rights in the Constitution. It runs on MiniMax-M3.1 Flash at temperature 0.3.
+  The two advocates run in parallel, and each outputs an interpretation, arguments, cited
+  sections and a confidence level.
+  \item The judge reads both briefs against the ledger, identifies supported claims,
   resolves contradictions, selects a doctrine (\textsc{Strict}, \textsc{Purposive} or
-  \textsc{Combined}) and writes a plain-language ruling. It runs on a Gemini Pro class model
-  at temperature 0.3.
-  \item \textbf{Citation auditor.} A plain Python function extracts identifiers from the
+  \textsc{Combined}) and writes a plain-language ruling. It runs on DeepSeek-V4.1 Flash at
+  temperature 0.2. All three models are called through the same Tokens.bd gateway as
+  System~A.
+  \item The citation auditor is a plain Python function that extracts identifiers from the
   ruling with the pattern \verb|\b([A-Z]+_[\w]+)\b|, keeps those present in both the ledger
   and the 2,389-record database, replaces any other identifier with a removal marker, and
   warns the user when a cited record comes from translated text.
-  \item \textbf{Memory.} Short-term memory is a queue of the last five turns; long-term
+  \item Short-term memory is a queue of the last five turns; long-term
   memory is an SQLite table of past sessions searched by keyword.
 \end{itemize}
 
@@ -1073,10 +1123,13 @@ Dense retrieval (B) & MiniLM-L12 multilingual & Small (384-d) and fast on CPU, u
 Vector index & FAISS flat index & Exact nearest-neighbour search; corpus is small enough that approximation is unnecessary \cite{faiss}.\\
 Fusion & RRF, $k=60$ & Combines lists by rank only, so BM25 and cosine scores need no calibration \cite{rrf}.\\
 Orchestration (A) & LangGraph & Typed shared state, conditional edges for retry and revision, inspectable traces.\\
-LLM (A) & Gemini & Good Bangla generation and long context for an eight-item bilingual ledger.\\
-LLMs (B) & LLaMA~3.3~70B, Gemini Flash, Gemini Pro & Different model families for the two advocates reduce correlated errors; a stronger model is used for judging.\\
+LLMs (A) & GLM-5.3 Flash, DeepSeek-V4.1 Flash, MiniMax-M3.1 Flash & A fast model for query analysis, a strong reasoning model for writing the answer, and a different model family as the verifier's judge so that it does not share the reasoner's errors; all handle Bangla and long contexts.\\
+LLMs (B) & GLM-5.3 Flash, MiniMax-M3.1 Flash, DeepSeek-V4.1 Flash & Different model families for the two advocates reduce correlated errors; the strongest reasoning model is used for judging.\\
+LLM gateway & Tokens.bd & One OpenAI-compatible endpoint for all models, so a model can be changed in the configuration without code changes.\\
 Graph & NetworkX & Lightweight; adequate for about 2,400 nodes.\\
-Backend & FastAPI + Uvicorn & Asynchronous Python API with worker threads for heavy retrieval.\\
+Backend & FastAPI + Uvicorn & Asynchronous Python API with worker threads for heavy retrieval and server-sent events for live progress.\\
+Frontend (A) & React, TypeScript, Vite & Component-based interface for chat history, memory and citation views; builds to static files served by FastAPI.\\
+Storage (A) & SQLite & Single-file database for accounts, chats and memories; needs no separate server.\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -1120,8 +1173,11 @@ Graph walk (A) & 5 seeds, depth 2, budget 8 nodes\\
 Retries / revisions (A) & at most 2 each\\
 Trust-gate thresholds (A) & $\tau_{acc}=0.60$, $\tau_{abs}=0.30$\\
 Translation-risk flag (A) & $R(e)>0.50$\\
+LLM temperature (A) & 0.0\\
+Conversation memory (A) & last 6 turns plus a running summary\\
+Saved user memories (A) & at most 40 per user\\
 Candidates per list (B) & 15\\
-LLM temperature (B) & 0.3\\
+LLM temperature (B) & 0.3 (advocates), 0.2 (judge)\\
 Short-term memory (B) & last 5 turns\\
 \bottomrule
 \end{tabularx}
@@ -1131,7 +1187,8 @@ Short-term memory (B) & last 5 turns\\
 \subsection{Decision Metrics}
 With ``answerable'' as the positive class, $TP$ is an answerable question that was accepted,
 $FN$ an answerable question that was withheld, $FP$ an out-of-scope question that was
-accepted, and $TN$ an out-of-scope question that was withheld.
+accepted, and $TN$ an out-of-scope question that was withheld. The standard classification
+measures are then defined as in Sokolova and Lapalme \cite{sokolova}:
 \begin{align}
 \mathrm{Accuracy}&=\frac{TP+TN}{TP+TN+FP+FN}, &
 \mathrm{Precision}&=\frac{TP}{TP+FP},\\
@@ -1141,14 +1198,17 @@ F_1&=\frac{2\cdot\mathrm{Precision}\cdot\mathrm{Recall}}{\mathrm{Precision}+\mat
 \end{align}
 Because the set is unbalanced (40 answerable, 10 not), a system that accepted everything
 would already reach 80\% accuracy. We therefore also report the Matthews correlation
-coefficient \cite{mcc}, which is high only when all four cells are good:
+coefficient, introduced by Matthews \cite{matthews} and recommended for unbalanced data by
+Chicco and Jurman \cite{mcc}, which is high only when all four cells are good:
 \begin{equation}
 \mathrm{MCC}=\frac{TP\cdot TN-FP\cdot FN}{\sqrt{(TP+FP)(TP+FN)(TN+FP)(TN+FN)}}.
 \end{equation}
 
 \subsection{Retrieval Metrics}
 For a question $q$ with gold set $G_q$ and ranked list $\hat R_q$ (top $k$ items
-$\hat R_q^{(k)}$), over a set of answerable questions $Q$:
+$\hat R_q^{(k)}$), over a set of answerable questions $Q$, Recall@$k$ and Precision@$k$ follow
+the standard definitions of Manning et al.\ \cite{manning}, and the mean reciprocal rank
+follows its definition in the TREC question-answering track \cite{voorhees}:
 \begin{align}
 \mathrm{Recall@}k&=\frac{1}{|Q|}\sum_{q\in Q}\frac{|G_q\cap\hat R_q^{(k)}|}{|G_q|}, &
 \mathrm{Precision@}k&=\frac{1}{|Q|}\sum_{q\in Q}\frac{|G_q\cap\hat R_q^{(k)}|}{k},\\
@@ -1157,14 +1217,18 @@ $\hat R_q^{(k)}$), over a set of answerable questions $Q$:
 where $\mathrm{rank}_q$ is the position of the first relevant item.
 
 \subsection{Citation Metrics}
-Let $C_q$ be the citations in an answer, $D$ the corpus and $E_q$ the evidence ledger.
+Let $C_q$ be the citations in an answer, $D$ the corpus and $E_q$ the evidence ledger. The
+hallucinated citation rate measures the share of citations that point to non-existent law, the
+failure reported for legal LLMs by Dahl et al.\ \cite{dahl} and Magesh et al.\ \cite{magesh},
+and citation precision and recall follow the citation-quality measures of ALCE \cite{alce}:
 \begin{align}
 \mathrm{HCR}&=\frac{\sum_q|C_q\setminus D|}{\sum_q|C_q|}, &
 \mathrm{CitAcc}_q&=\frac{|C_q\cap D|}{|C_q|},\\
 \mathrm{CitPrec}_q&=\frac{|C_q\cap G_q|}{|C_q|}, &
 \mathrm{CitRec}_q&=\frac{|C_q\cap G_q|}{|G_q|}.
 \end{align}
-The integrity score of the System B auditor is
+The integrity score of the System B auditor, a citation-precision measure in the sense of
+ALCE \cite{alce}, is
 $\mathrm{Citation\ Score}=|V_{verified}|/|V_{total\_cited}|$, where a citation is verified
 if it is in both $E_q$ and $D$.
 
@@ -1174,8 +1238,8 @@ $n$-gram recall,
 \begin{equation}
 \mathrm{ROUGE\text{-}N}=\frac{\sum_{g\in\mathrm{ref}}\min\big(\mathrm{cnt}_{\mathrm{cand}}(g),\mathrm{cnt}_{\mathrm{ref}}(g)\big)}{\sum_{g\in\mathrm{ref}}\mathrm{cnt}_{\mathrm{ref}}(g)},
 \end{equation}
-and ROUGE-L uses the longest common subsequence $\mathrm{LCS}$ of candidate $X$ (length $m$)
-and reference $Y$ (length $n$):
+and ROUGE-L, also defined by Lin \cite{rouge}, uses the longest common subsequence
+$\mathrm{LCS}$ of candidate $X$ (length $m$) and reference $Y$ (length $n$):
 \begin{equation}
 R_{lcs}=\frac{\mathrm{LCS}}{n},\quad P_{lcs}=\frac{\mathrm{LCS}}{m},\quad
 \mathrm{ROUGE\text{-}L}=\frac{2R_{lcs}P_{lcs}}{R_{lcs}+P_{lcs}}.
@@ -1190,16 +1254,12 @@ SQuAD-style token F1 \cite{squad} is the harmonic mean of token precision and re
 the normalised prediction and reference, and exact match (EM) is 1 only when they are
 identical.
 
-\subsection{Language Gap}
-For any metric $M$, the bilingual gap is $\Delta M=|M_{en}-M_{bn}|$, computed on the 25 English
-and 25 Bangla questions of LegalQA-BD.
-
 % =====================================================================
 \chapter{Results and Discussion}\label{ch:results}
 
-This chapter presents the results of both systems with tables and charts, compares them,
-discusses what the findings mean for the research questions, and then shows the developed web
-application and examples of real system responses.
+This chapter presents the results of both systems with tables and charts and compares them.
+It then shows the developed web application and examples of real system responses, and
+closes with a discussion of what the findings mean for the research questions.
 
 \section{Results of System A (BDLegalRAG)}
 \subsection{Decision and Abstention Performance}
@@ -1211,7 +1271,8 @@ answerable questions and withheld 8 of 10 out-of-scope questions, giving 82.0\% 
 
 \begin{table}[H]
 \centering\small
-\caption{System A results on LegalQA-BD (50 questions)}
+\caption{System A results on LegalQA-BD (50 questions); the gap $\Delta$ is the absolute
+difference between the English and Bangla values}
 \label{tab:resA}
 \begin{tabular}{lcccc}
 \toprule
@@ -1354,81 +1415,102 @@ Main weakness & Bangla recall; cross-Act retrieval & Retrieval recall; lower tex
 \end{tabularx}
 \end{table}
 
-\section{Discussion}
-\textbf{RQ1: cross-Act retrieval.} Graph-expanded four-list fusion gave System A a Recall@5 of
-0.725, far above the two-list fusion with a small encoder in System B (0.287). Multi-section
-questions within one Act were fully covered, which shows that reference and definition
-expansion helps when links are explicit. Cross-Act questions remain the hardest case for both
-systems (Recall@5 of 0.25 in System A; recall 0.20 in System B), because the graph only follows
-references that are written in the text and most cross-Act relations are implicit.
-
-\textbf{RQ2: verification and abstention.} The trust gate refused 8 of 10 out-of-scope
-questions, including a non-existent ``Section 999'', a foreign statute and case-law questions,
-and no accepted answer cited a provision outside the corpus. Inspection of the cached answers
-shows that the two false positives (a divorce question under an Act not in the corpus, and a
-Bangla question about foreign copyright law) were accepted by the gate although the answer
-text itself said that the evidence did not cover the question. The system therefore behaved
-more safely than the decision metric suggests, but the gate and the reasoner disagreed;
-detecting such ``soft refusals'' in the gate is an easy improvement. Among the seven false
-negatives, six were Bangla questions, so the cost of caution falls mainly on Bangla users.
-
-\textbf{RQ3: value of debate.} Ledger restriction, not debate, removed hallucinated citations:
-Baseline B (single-agent RAG) also reached 0\%. On text overlap, single-agent RAG scored
-higher than System B (ROUGE-L 0.199 versus 0.124; SQuAD F1 26.5 versus 17.7). Part of this
-gap is an artefact of the metrics, because reference answers copy the statute verbatim while
-the judge paraphrases into plain language; BERTScore, which is less sensitive to wording,
-differs by only 0.034. The debate did, however, produce answers that state when the evidence
-is missing, and all five ambiguous or absurd questions (for example, whether wearing a red
-shirt on Tuesdays is illegal) received a reasoned ``no such provision'' response. Its main
-benefit is transparency of interpretation rather than accuracy.
-
-\textbf{RQ4: the Bangla gap.} The 20-point accuracy gap has three visible sources. Retrieval
-is weaker for Bangla (MRR 0.557 versus 0.792), partly because Bangla text is about 1.8 times
-longer in tokens and is split into more chunks. Of the six Bangla false negatives, three were
-refused by the query analyst, which misclassified answerable Bangla questions as case-law or
-personal-advice requests before any retrieval, and three were withheld for insufficient
-evidence. Language mixing also appears in the opposite direction: 14 of the 19 accepted
-English answers quoted Bangla source text directly, showing that the reasoner does not always
-translate evidence into the language of the question.
-
-\textbf{Interpretation of the metrics.} Decision metrics show whether the system chose to
-answer, and HCR shows whether a cited provision exists; neither proves that an accepted
-answer is legally correct. With 50 and 30 questions, one question changes accuracy by 2 to 3.3
-percentage points, so differences of a few points are not significant.
-
 \section{Web Application Screenshots}
 Both systems are served by a FastAPI backend. The embedding model is loaded in a background
 thread at start-up and heavy search runs in worker threads, so the \texttt{/health} endpoint
 stays responsive; the embedding length is limited to 512 tokens because the 8,192-token default
-makes CPU inference far slower.
+makes CPU inference far slower. System~A is used through the web application described in
+Section~\ref{sec:webapp}, and System~B through its own dashboard.
 
-\subsection{System A Web Interface}
+\subsection{System A Web Application}
+Figure~\ref{fig:uiA1} shows the sign-in page. Each user has a personal account, so chat history
+and memories are private to that user.
+
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth,height=0.45\textheight,keepaspectratio]{ui_system_a_home.png}
-\caption{System A web interface: question entry}
+\includegraphics[width=\textwidth,height=0.42\textheight,keepaspectratio]{ui_system_a_signin.jpg}
+\caption{System A web application: sign-in page}
 \label{fig:uiA1}
 \end{figure}
 
+Figure~\ref{fig:uiA2} shows a conversation. Earlier chats are listed in the sidebar by date and
+can be searched, renamed or deleted. The second question, ``Can police arrest someone for it
+without a warrant?'', depends on the first one; the note ``Context used'' shows that the two
+earlier messages and one saved memory were used to understand it. The answer carries a
+\emph{Verified} badge with its trust score and the routed Acts, every claim is marked with a
+citation chip such as E2 or E4, and the cited sources are listed below the answer, with the
+other retrieved sections collapsed.
+
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth,height=0.5\textheight,keepaspectratio]{ui_system_a_answer.png}
-\caption{System A web interface: cited answer and supporting provisions}
+\includegraphics[width=\textwidth,height=0.42\textheight,keepaspectratio]{ui_system_a_chat.jpg}
+\caption{System A web application: chat history, a follow-up question answered with
+conversation memory, and cited sources}
 \label{fig:uiA2}
 \end{figure}
 
-\subsection{System B Dashboard}
-\begin{figure}[H]
-\centering
-\includegraphics[width=\textwidth,height=0.45\textheight,keepaspectratio]{ui_system_b_dashboard.png}
-\caption{System B dashboard: advocates' arguments and judge's ruling}
-\label{fig:uiB1}
-\end{figure}
+Clicking a citation opens a side panel with the full text of the provision
+(Figure~\ref{fig:uiA3}). The official text is shown first, the machine translation can be
+opened with one click, and the translation risk of the provision is displayed so that the user
+knows how far the translated text can be trusted.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\textwidth,height=0.45\textheight,keepaspectratio]{ui_system_b_citation.png}
-\caption{System B dashboard: verified citation drawer}
+\includegraphics[width=\textwidth,height=0.42\textheight,keepaspectratio]{ui_system_a_citation.jpg}
+\caption{System A web application: citation panel with the official text of Section~74 of the
+Code of Criminal Procedure and its translation risk}
+\label{fig:uiA3}
+\end{figure}
+
+Figure~\ref{fig:uiA4} shows past-chat recall. A new chat that begins ``Last time you told me
+about the punishment for theft'' automatically retrieved the earlier chat on theft, shown as
+``past chat'' in the context note, and the answer cites both Section~380 (theft in a dwelling
+house) and Section~379 (theft) of the Penal Code.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.42\textheight,keepaspectratio]{ui_system_a_recall.jpg}
+\caption{System A web application: an answer that uses a recalled earlier chat}
+\label{fig:uiA4}
+\end{figure}
+
+Figure~\ref{fig:uiA5} shows the Memory page. Here the system has learned from the user's first
+message that the user is a law student. Users can add, edit and delete memories, clear all of
+them, or turn off memory and past-chat recall entirely.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.42\textheight,keepaspectratio]{ui_system_a_memory.jpg}
+\caption{System A web application: Memory page with the learned fact and privacy controls}
+\label{fig:uiA5}
+\end{figure}
+
+\subsection{System B Dashboard}
+In the System~B dashboard the user types a question in English or Bangla, or picks one of the
+example questions, and presses \emph{Analyze}. Figure~\ref{fig:uiB1} shows the answer to ``Can
+police arrest without warrant?''. A bar at the top shows the pipeline (retrieval, the two
+advocates in parallel, the judge and citation verification), followed by badges for the
+detected language, the adopted interpretation, the confidence and the citation score. The
+arguments of Advocate~A (strict reading, GLM-5.3 Flash) and Advocate~B (purposive reading,
+MiniMax-M3.1 Flash) are shown side by side, and every argument is tied to a source such as
+CrPC~56 or CrPC~60.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.42\textheight,keepaspectratio]{ui_system_b_dashboard.jpg}
+\caption{System B dashboard: pipeline bar, answer badges and the two advocates' arguments}
+\label{fig:uiB1}
+\end{figure}
+
+Figure~\ref{fig:uiB2} shows the judge's final verdict (DeepSeek-V4.1 Flash) and the citation
+verification report. The judge states openly that the retrieved sections do not fully answer
+the question, explains the answer in simple words and lists its legal basis with sources, and
+the citation auditor marks each cited section as verified, dropped or machine-translated.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,height=0.42\textheight,keepaspectratio]{ui_system_b_citation.jpg}
+\caption{System B dashboard: the judge's final verdict and the citation verification report}
 \label{fig:uiB2}
 \end{figure}
 
@@ -1496,6 +1578,36 @@ in any year.''
 on Tuesdays is not made illegal.'' The judge explained that the retrieved provisions define
 offences but contain no such prohibition.
 
+\section{Discussion}
+Taken together, the results answer the four research questions. For cross-Act retrieval
+(RQ1), graph-expanded four-list fusion gave System~A a Recall@5 of 0.725, far above the 0.287
+of the two-list fusion with a smaller encoder in System~B, and multi-section questions within
+one Act were fully covered, although cross-Act questions remain the hardest case for both
+systems (Recall@5 of 0.25 in System~A and recall of 0.20 in System~B) because the graph follows
+only references that are written in the text. For verification and abstention (RQ2), the trust
+gate refused 8 of 10 out-of-scope questions and no accepted answer cited a provision outside
+the corpus; the two false positives were answers whose own text already said that the evidence
+did not cover the question, so detecting such soft refusals in the gate is an easy
+improvement, while six of the seven false negatives were Bangla questions, which means the
+cost of caution falls mainly on Bangla users. On the value of debate (RQ3), the evidence
+ledger rather than the debate removed hallucinated citations, since single-agent RAG also
+reached 0\%, and single-agent RAG scored higher on text overlap (ROUGE-L 0.199 against 0.124),
+partly because reference answers copy the statute while the judge paraphrases it, as the small
+BERTScore difference of 0.034 suggests; the main benefit of the debate is that it makes the
+competing readings of the law visible and explains clearly when no provision applies. The
+20-point accuracy gap between English and Bangla (RQ4) comes from weaker Bangla retrieval (MRR
+0.557 against 0.792, partly because Bangla text is about 1.8 times longer in tokens), from three
+answerable Bangla questions that the query analyst wrongly treated as out of scope, and from
+three that were withheld for insufficient evidence; in the other direction, 14 of the 19
+accepted English answers quoted Bangla source text, showing that the reasoner does not always
+translate its evidence. These decision and citation metrics show whether the system chose to
+answer and whether its citations exist, not whether an accepted answer is legally correct, and
+with 50 and 30 questions a single question changes accuracy by 2 to 3.3 percentage points, so
+small differences should not be over-interpreted. Finally, the web application adds
+conversation memory on top of the same pipeline; in our tests it correctly turned follow-up
+questions into complete ones and recalled earlier chats when the user referred to them, but its
+effect on answer quality was not part of the measured evaluation.
+
 % =====================================================================
 \chapter{Conclusion and Future Recommendations}\label{ch:conclusion}
 
@@ -1506,7 +1618,9 @@ with preserved hierarchy, source-language flags and translation-risk scores, and
 develop two systems. System~A (BDLegalRAG) combines Act routing, four-list hybrid retrieval, a
 statutory reference graph, an evidence ledger, a three-layer verifier and a trust gate.
 System~B tests an adversarial design in which a textualist and a purposive advocate argue
-before a judge, followed by a deterministic citation auditor.
+before a judge, followed by a deterministic citation auditor. System~A is delivered as a web
+application with user accounts, a searchable chat history and a three-layer memory that lets
+follow-up questions be understood in context without ever being used as legal evidence.
 
 The key findings are as follows. First, restricting the language model to an evidence ledger
 and checking identifiers with ordinary code eliminated out-of-corpus citations in both
@@ -1523,43 +1637,45 @@ complete.
 
 \section{Limitations of the Study}\label{sec:limits}
 \begin{itemize}[leftmargin=*]
-  \item \textbf{Small evaluation sets.} The sets contain 50 and 30 questions, so small
-  differences are not statistically reliable.
-  \item \textbf{No expert review of correctness.} Decision metrics and HCR do not prove that an
-  accepted answer is legally correct, and the agreement of the entailment judge with lawyers
-  was not measured.
-  \item \textbf{Ablations not run.} The System A baselines B0--B3 and B6 were specified but not
-  run end to end, so the contribution of each component is not isolated.
-  \item \textbf{Limited legal coverage.} Only seven instruments are included; court judgments
+  \item The evaluation sets contain only 50
+  and 30 questions, so small differences are not statistically reliable. Decision metrics and
+  the hallucinated citation rate do not prove that an accepted answer is legally correct, the
+  agreement of the entailment judge with lawyers was not measured, and the memory features of
+  the web application were tested for correct behaviour but not evaluated with real users.
+  \item The System A ablations B0--B3 and B6
+  were specified but not run end to end, so the contribution of each component is not
+  isolated, and the trust-gate thresholds were set by hand, so they give no statistical
+  guarantee on accepted errors.
+  \item Only seven instruments are included; court judgments
   and amendment history are not covered, and the Act router has no dedicated route for the
   Constitution.
-  \item \textbf{Machine-translated evidence.} 99.37\% of the English text is machine-generated,
+  \item In the corpus, 99.37\% of the English text is machine-generated,
   and the translation-risk score is a heuristic that has not been validated by human
   translators.
-  \item \textbf{Fixed thresholds.} The trust-gate thresholds were set by hand and are not
-  calibrated, so they give no statistical guarantee on accepted errors.
-  \item \textbf{External model dependence.} Both systems depend on commercial LLM APIs; three
-  System B runs failed with empty responses, and latency (about 13~s per question) is high.
+  \item Both systems depend on commercial language
+  models reached through an external gateway, so their behaviour can change when a provider
+  updates a model; three System B runs failed with empty responses, and the latency of about
+  13~s per question is high.
 \end{itemize}
 
 \section{Future Recommendations}
 \begin{itemize}[leftmargin=*]
-  \item \textbf{Expert-annotated benchmark.} Build a larger bilingual test set, at least several
+  \item Build a larger bilingual test set, at least several
   hundred questions labelled by lawyers for answer correctness, and measure the agreement of
   the entailment judge with them.
-  \item \textbf{Calibrated abstention.} Calibrate the trust gate with conformal risk control
+  \item Calibrate the trust gate with conformal risk control
   \cite{crc} to bound the rate of accepted errors, and make the gate detect answers whose text
   is itself a refusal.
-  \item \textbf{Closing the Bangla gap.} Fine-tune or adapt a Bangla legal encoder, add Bangla
+  \item Fine-tune or adapt a Bangla legal encoder, add Bangla
   query expansion with a legal glossary, and retrain the router on Bangla examples to reduce
   false out-of-scope decisions.
-  \item \textbf{Better cross-Act retrieval.} Add implicit links between Acts, for example by
+  \item Add implicit links between Acts, for example by
   mapping Penal Code offences to CrPC procedures, and add a cross-encoder re-ranker.
-  \item \textbf{Run the ablations.} Execute baselines B0--B6 on the same questions to measure
+  \item Execute baselines B0--B6 on the same questions to measure
   the contribution of each component.
-  \item \textbf{Wider coverage.} Add more Acts, amendment history and selected Supreme Court
+  \item Add more Acts, amendment history and selected Supreme Court
   judgments, and repair the remaining data gaps before releasing the corpus.
-  \item \textbf{Hybrid design.} Combine System A's verifier and gate with System B's
+  \item Combine System A's verifier and gate with System B's
   two-reading presentation, and deploy a lighter, cached version that responds faster.
 \end{itemize}
 
@@ -1609,5 +1725,15 @@ complete.
 \bibitem{rouge} C.-Y. Lin, ``ROUGE: A package for automatic evaluation of summaries,'' in \emph{Text Summarization Branches Out (ACL Workshop)}, 2004, pp. 74--81.
 \bibitem{bertscore} T. Zhang, V. Kishore, F. Wu, K. Q. Weinberger, and Y. Artzi, ``BERTScore: Evaluating text generation with BERT,'' in \emph{Proc. ICLR}, 2020.
 \bibitem{squad} P. Rajpurkar, J. Zhang, K. Lopyrev, and P. Liang, ``SQuAD: 100,000+ questions for machine comprehension of text,'' in \emph{Proc. EMNLP}, 2016, pp. 2383--2392.
+\bibitem{specia} L. Specia, M. Turchi, N. Cancedda, M. Dymetman, and N. Cristianini, ``Estimating the sentence-level quality of machine translation systems,'' in \emph{Proc. 13th Annu. Conf. European Association for Machine Translation (EAMT)}, 2009, pp. 28--35.
+\bibitem{salton} G. Salton, A. Wong, and C. S. Yang, ``A vector space model for automatic indexing,'' \emph{Commun. ACM}, vol. 18, no. 11, pp. 613--620, 1975.
+\bibitem{dice} L. R. Dice, ``Measures of the amount of ecologic association between species,'' \emph{Ecology}, vol. 26, no. 3, pp. 297--302, 1945.
+\bibitem{galechurch} W. A. Gale and K. W. Church, ``A program for aligning sentences in bilingual corpora,'' \emph{Computational Linguistics}, vol. 19, no. 1, pp. 75--102, 1993.
+\bibitem{maxp} Z. Dai and J. Callan, ``Deeper text understanding for IR with contextual neural language modeling,'' in \emph{Proc. SIGIR}, 2019, pp. 985--988.
+\bibitem{geifman} Y. Geifman and R. El-Yaniv, ``Selective classification for deep neural networks,'' in \emph{Adv. Neural Inf. Process. Syst.}, vol. 30, 2017.
+\bibitem{sokolova} M. Sokolova and G. Lapalme, ``A systematic analysis of performance measures for classification tasks,'' \emph{Inf. Process. Manage.}, vol. 45, no. 4, pp. 427--437, 2009.
+\bibitem{matthews} B. W. Matthews, ``Comparison of the predicted and observed secondary structure of T4 phage lysozyme,'' \emph{Biochim. Biophys. Acta (BBA) -- Protein Structure}, vol. 405, no. 2, pp. 442--451, 1975.
+\bibitem{manning} C. D. Manning, P. Raghavan, and H. Sch\"utze, \emph{Introduction to Information Retrieval}. Cambridge, U.K.: Cambridge University Press, 2008.
+\bibitem{voorhees} E. M. Voorhees, ``The TREC-8 question answering track report,'' in \emph{Proc. 8th Text REtrieval Conf. (TREC-8)}, 1999, pp. 77--82.
 \end{thebibliography}
 \end{document}
