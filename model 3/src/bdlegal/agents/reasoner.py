@@ -13,6 +13,25 @@ import yaml
 from bdlegal.schema import AgentState, Claim, DraftAnswer, TraceEvent
 
 
+LLM_UNAVAILABLE_PREFIX = "llm_unavailable: "
+
+
+def _describe_llm_error(exc: Exception) -> str:
+    """Turn a provider exception into a short, readable reason."""
+    response = getattr(exc, "response", None)
+    status = getattr(response, "status_code", None)
+    if status in (401, 403):
+        return (
+            "the AI model service refused the request (status "
+            f"{status}). The API key, plan or wallet balance needs attention."
+        )
+    if status == 429:
+        return "the AI model service is rate-limiting requests. Please wait a moment and try again."
+    if status is not None:
+        return f"the AI model service returned an error (status {status}). Please try again later."
+    return "the AI model service could not be reached. Please check the connection and try again."
+
+
 def _load_prompt() -> str:
     """Load the reasoner.md prompt template."""
     prompt_path = Path(__file__).resolve().parent.parent / "prompts" / "reasoner.md"
@@ -63,6 +82,7 @@ def reasoner(state: AgentState) -> dict[str, Any]:
         prompt += "\nPlease revise your answer accordingly."
 
     # Try LLM generation
+    draft = None
     try:
         from bdlegal.llm.base import get_task_llm
 
@@ -134,28 +154,21 @@ def reasoner(state: AgentState) -> dict[str, Any]:
                     claims=claims,
                     caveats=[],
                 )
-    except Exception:
-        # Fallback: build answer from evidence directly
-        if not ledger:
-            draft = DraftAnswer(
-                answer_text="Insufficient evidence to answer this question.",
-                claims=[],
-                caveats=["No evidence found in the legal corpus."],
-            )
-        else:
-            answer_parts = [f"Based on the relevant provisions of Bangladeshi law:\n"]
-            claims = []
-            for ev in ledger:
-                answer_parts.append(f"• {ev.text_orig[:300]} [{ev.eid}]")
-                claims.append(Claim(text=ev.text_orig[:200], evidence_ids=[ev.eid]))
-            answer_parts.append(
-                "\nNote: This answer is based on statutory text only and does not constitute legal advice."
-            )
-            draft = DraftAnswer(
-                answer_text="\n".join(answer_parts),
-                claims=claims,
-                caveats=[],
-            )
+    except Exception as exc:
+        # The language model could not be reached. Pasting raw statute text here would
+        # ignore the user's language and skip real reasoning, so leave the draft empty
+        # and let the verifier withhold the answer with a clear reason.
+        draft = DraftAnswer(
+            answer_text="",
+            claims=[],
+            caveats=[f"{LLM_UNAVAILABLE_PREFIX}{_describe_llm_error(exc)}"],
+        )
+    if draft is None:  # no provider configured
+        draft = DraftAnswer(
+            answer_text="",
+            claims=[],
+            caveats=[f"{LLM_UNAVAILABLE_PREFIX}no AI model is configured (configs/default.yaml is missing)."],
+        )
 
     latency = (time.time() - t0) * 1000
     return {

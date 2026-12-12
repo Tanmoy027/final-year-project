@@ -56,6 +56,29 @@ def verifier(state: AgentState) -> dict[str, Any]:
             ],
         }
 
+    # The reasoner could not reach the language model: withhold, and say why.
+    outage = next((c for c in draft.caveats if c.startswith("llm_unavailable: ")), None)
+    if outage and not draft.answer_text.strip():
+        reason = outage[len("llm_unavailable: "):]
+        return {
+            "verification": VerificationReport(
+                # The IDs and section checks are left as passed so the trust gate keeps
+                # this reason instead of replacing it with a citation error.
+                ids_valid=True,
+                corpus_refs_valid=True,
+                decision="abstain",
+                feedback=f"No answer could be written because {reason}",
+            ),
+            "trace": [
+                TraceEvent(
+                    node="verifier",
+                    inputs_summary="empty draft (model unavailable)",
+                    outputs_summary="abstain",
+                    latency_ms=0,
+                )
+            ],
+        }
+
     answer_text = draft.answer_text
     claims = draft.claims
 

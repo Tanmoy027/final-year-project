@@ -76,8 +76,9 @@ def _memory_block(state: AgentState) -> str:
 
 
 _FOLLOW_UP = re.compile(
-    r"\b(it|this|that|these|those|they|them|same|above)\b|"
-    r"এটা|এটি|এর|সেটা|সেটি|তার|তাদের|এই ক্ষেত্রে|উপরের",
+    r"\b(it|this|that|these|those|they|them|same|above|he|she|his|her|him)\b|"
+    r"^\s*(what|and|but|how)\s+(if|about)\b|\bin that case\b|\bthe (person|accused|offender)\b|"
+    r"এটা|এটি|এর|সেটা|সেটি|তার|তাদের|এই ক্ষেত্রে|উপরের|সে ক্ষেত্রে",
     re.IGNORECASE,
 )
 

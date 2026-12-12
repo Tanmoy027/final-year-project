@@ -41,17 +41,22 @@ async def query_legal(request: QueryRequest):
         short_term_memories[request.session_id] = ShortTermMemory()
     stm = short_term_memories[request.session_id]
     
-    # Get context from memory
-    short_context = stm.get_short_term_context()
-    long_context = long_term_memory.get_relevant_sessions(request.query)
-    
-    # Build enhanced query with memory context
-    enhanced_query = request.query
-    if short_context:
-        enhanced_query = f"Previous conversation context:\n{short_context}\n\nCurrent question: {request.query}"
-    
+    # Get context from memory. The earlier turns are passed separately from the
+    # question, so they cannot change language detection or retrieval; long
+    # earlier answers are shortened so they do not drown out the new question.
+    recent = stm.turns[-3:]
+    short_context = "\n\n".join(
+        f"User: {t['query']}\nAgent (shortened): {t['answer'][:500]}" for t in recent
+    )
+    previous_question = recent[-1]["query"] if recent else ""
+
     # Run pipeline
-    result = run_pipeline(enhanced_query)
+    result = run_pipeline(
+        request.query,
+        session_id=request.session_id,
+        conversation_context=short_context,
+        previous_question=previous_question,
+    )
     
     # Store in memory
     stm.add_turn(request.query, result['answer'])
