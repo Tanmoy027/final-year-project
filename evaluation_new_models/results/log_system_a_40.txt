@@ -1,0 +1,86 @@
+E:\uni project final version\evaluation_new_models\scripts\run_system_a.py:4: SyntaxWarning: "\S" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\S"? A raw string is also an option.
+  venv\Scripts\python.exe ..\evaluation_new_models\scripts\run_system_a.py questions
+models: {'QUERY_ANALYST_MODEL': 'google/gemini-3.8-flash', 'REASONER_MODEL': 'openai/gpt-6-luna', 'JUDGE_MODEL': 'deepseek/deepseek-v4.1-flash-1214'}
+[1/40] N01 hard/en: A man urged his friend to resist a public servant who was se
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 10279.90it/s]
+    -> accept  101.08s
+[2/40] N02 normal/bn: কেউ যদি প্রতারণা করে নিজের বিরুদ্ধে অপ্রাপ্য টাকার জন্য ডিক্
+    -> accept  36.7s
+[3/40] N03 easy/en: What is culpable homicide under Section 299 of the Penal Cod
+    -> accept  22.79s
+[4/40] N04 easy/bn: দণ্ডবিধির ৩০৪ ধারায় খুন নয় এমন অপরাধজনক নরহত্যার শাস্তি কী
+    -> accept  24.5s
+[5/40] N05 normal/en: What is the punishment for extortion by threatening someone 
+    -> accept  22.32s
+[6/40] N06 hard/bn: রাস্তায় এক লোক একজন নারীকে অপমান করার উদ্দেশ্যে অশ্লীল অঙ্গ
+    -> accept  47.68s
+[7/40] N07 hard/en: If a thief is stealing from my house at night, am I allowed 
+    -> accept  60.6s
+[8/40] N08 normal/en: Is a person who was forced or threatened into giving a bribe
+    -> accept  30.47s
+[9/40] N09 easy/bn: দণ্ডবিধির ৩৫৮ ধারা অনুযায়ী গুরুতর ও আকস্মিক প্ররোচনায় আক্র
+    -> accept  26.35s
+[10/40] N10 normal/en: Does a party have a right to be heard when a criminal court 
+    -> accept  23.7s
+[11/40] N11 hard/bn: একটি আদালত জরিমানা আদায়ের জন্য পরোয়ানা দিয়েছে, কিন্তু আসা
+    -> accept  45.25s
+[12/40] N12 normal/bn: যে লঘু অপরাধের অভিযোগ আনা হয়নি, সেই অপরাধে কি আসামিকে দোষী 
+    -> accept  28.74s
+[13/40] N13 easy/en: What power does a court have under Section 540 of the CrPC t
+    -> accept  25.45s
+[14/40] N14 normal/bn: জামিনদার গ্রহণ করতে অস্বীকার করার আদেশের বিরুদ্ধে কোথায় আপি
+    -> accept  44.35s
+[15/40] N15 easy/en: Under the CrPC, what must the High Court Division do after i
+    -> accept  15.76s
+[16/40] N16 hard/en: After a theft trial ends, the police still hold the stolen m
+    -> accept  28.4s
+[17/40] N17 normal/bn: অভিযোগ বা সমনে ভুল বা অনিয়ম থাকলে কি আপিলে রায় বাতিল হয়ে 
+    -> accept  42.14s
+[18/40] N18 hard/en: A magistrate who had no legal power to do so issued an order
+    -> accept  21.46s
+[19/40] N19 normal/bn: অবসায়ন শুরু হওয়ার পর আদালতের অনুমতি ছাড়া কোম্পানির সম্পত্
+    -> accept  33.38s
+[20/40] N20 hard/bn: বাংলাদেশের বাইরে নিবন্ধিত একটি কোম্পানির বাংলাদেশে সম্পত্তি 
+    -> accept  35.3s
+[21/40] N21 easy/bn: কোম্পানি আইনের ২৯৮ ধারায় স্বেচ্ছায় অবসায়নের সময় পাওনাদার
+    -> accept  68.65s
+[22/40] N22 normal/en: When directors issue additional shares, must the shares firs
+    -> accept  29.89s
+[23/40] N23 easy/en: Which court has jurisdiction under the Companies Act, 1994?
+    -> accept  17.77s
+[24/40] N24 hard/en: A shareholder surrenders his share warrant to the company. H
+    -> accept  35.2s
+[25/40] N25 hard/bn: কোম্পানির শেয়ার মূলধন কমানোর পর সদস্যদের দায় কতটুকু থাকে, 
+    -> accept  47.9s
+[26/40] N26 easy/bn: শ্রম আইনের ১৭৬ ধারা অনুযায়ী শ্রমিকদের ট্রেড ইউনিয়ন গঠনের অ
+    -> accept  33.67s
+[27/40] N27 easy/en: What does Section 60 of the Bangladesh Labour Act say about 
+    -> accept  18.29s
+[28/40] N28 hard/bn: মালিক তিন মাসের বেশি সময় ধরে শ্রমিকদের মজুরি থেকে কাটা প্রভ
+    -> accept  47.28s
+[29/40] N29 easy/en: Under Section 8 of the Bangladesh Labour Act, who must recor
+    -> accept  19.57s
+[30/40] N30 normal/bn: চা বাগান শ্রমিক ভবিষ্য তহবিলের নিয়ন্ত্রকের দায়িত্ব কী?
+    -> accept  40.76s
+[31/40] N31 hard/en: Some workers started collecting extra money for a trade unio
+    -> accept  33.48s
+[32/40] N32 normal/bn: শ্রমিককে দেওয়া বাসস্থান বা সুবিধার জন্য কি মজুরি থেকে টাকা 
+    -> accept  30.98s
+[33/40] N33 normal/en: How is the money from an execution sale shared when several 
+    -> accept  31.81s
+[34/40] N34 easy/bn: দেওয়ানি কার্যবিধির ৪৮ ধারা অনুযায়ী ডিক্রি জারির আবেদনের সম
+    -> accept  21.87s
+[35/40] N35 hard/en: I paid for land bought at a court auction, but the sale cert
+    -> accept  26.96s
+[36/40] N36 easy/en: What power does the Government have under Section 67 of the 
+    -> accept  36.63s
+[37/40] N37 normal/bn: মিথ্যা ইলেকট্রনিক স্বাক্ষর সার্টিফিকেট প্রকাশ করার শাস্তি কী
+    -> accept  33.45s
+[38/40] N38 hard/bn: সরল বিশ্বাসে নেওয়া কোনো পদক্ষেপের কারণে ক্ষতি হলে কি তথ্য ও
+    -> accept  32.16s
+[39/40] N39 normal/en: Under the ICT Act, how can the receipt of an electronic reco
+    -> accept  31.06s
+[40/40] N40 easy/bn: তথ্য ও যোগাযোগ প্রযুক্তি আইনের ৫৯ ধারায় নিয়ন্ত্রকের নির্দে
+    -> accept  22.88s
+saved E:\uni project final version\evaluation_new_models\results\system_a_40_raw.json

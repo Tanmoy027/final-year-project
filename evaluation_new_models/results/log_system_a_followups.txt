@@ -1,0 +1,24 @@
+models: {'QUERY_ANALYST_MODEL': 'google/gemini-3.8-flash', 'REASONER_MODEL': 'openai/gpt-6-luna', 'JUDGE_MODEL': 'deepseek/deepseek-v4.1-flash-1214'}
+[1/10] F01 (pronoun)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 10945.41it/s]
+    -> accept  15.99s
+[2/10] F02 (pronoun)
+    -> accept  24.41s
+[3/10] F03 (pronoun)
+    -> accept  19.78s
+[4/10] F04 (elliptical)
+    -> accept  12.2s
+[5/10] F05 (pronoun)
+    -> accept  24.24s
+[6/10] F06 (elliptical)
+    -> accept  55.28s
+[7/10] F07 (pronoun)
+    -> accept  36.03s
+[8/10] F08 (language switch EN->BN)
+    -> accept  47.23s
+[9/10] F09 (language switch BN->EN)
+    -> accept  23.53s
+[10/10] F10 (topic change (must not reuse old topic))
+    -> accept  37.31s
+saved E:\uni project final version\evaluation_new_models\results\system_a_followups_raw.json

@@ -57,8 +57,8 @@ def reasoner(state: AgentState) -> dict[str, Any]:
     evidence_text = ""
     for ev in ledger:
         evidence_text += f"\n[{ev.eid}] {ev.section_label_en} / {ev.section_label_bn}\n"
-        evidence_text += f"  Official text ({ev.orig_lang}): {ev.text_orig[:500]}\n"
-        evidence_text += f"  Translated text: {ev.text_trans[:500]}\n"
+        evidence_text += f"  Official text ({ev.orig_lang}): {ev.text_orig}\n"
+        evidence_text += f"  Translated text: {ev.text_trans}\n"
         evidence_text += f"  Translation risk: {ev.translation_risk:.2f}\n"
 
     # Build prompt

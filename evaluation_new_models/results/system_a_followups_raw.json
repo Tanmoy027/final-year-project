@@ -1,0 +1,1658 @@
+{
+ "models": {
+  "QUERY_ANALYST_MODEL": "google/gemini-3.8-flash",
+  "REASONER_MODEL": "openai/gpt-6-luna",
+  "JUDGE_MODEL": "deepseek/deepseek-v4.1-flash-1214"
+ },
+ "results": {
+  "F01": {
+   "ok": true,
+   "turn1": {
+    "query": "What is theft under the Penal Code?",
+    "decision": "accept",
+    "answer_text": "Under section 378 of the Penal Code, theft occurs when a person, intending to take movable property dishonestly, moves it out of another person’s possession without that person’s consent. [E1] Consent may be express or implied and may come from the person in possession or someone authorized to give it. [E1] Moving property includes removing an obstacle or separating it from another thing; property attached to the earth becomes capable of being stolen once severed. [E1] Causing an animal to move also counts as moving the animal and anything it moves as a result. [E1]",
+    "standalone_query": "What is theft under the Penal Code?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:378",
+      "label": "The Penal Code, 1860 — s.378 Theft"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:382",
+      "label": "The Penal Code, 1860 — s.382 Theft after preparation made for causing death, hurt or restraint, in order to the committing of the theft"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:390#2",
+      "label": "The Penal Code, 1860 — s.390 When theft is robbery"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:390",
+      "label": "The Penal Code, 1860 — s.390 Robbery"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:379",
+      "label": "The Penal Code, 1860 — s.379 Punishment for theft"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:380",
+      "label": "The Penal Code, 1860 — s.380 Theft in dwelling-house, etc."
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:97#2",
+      "label": "The Penal Code, 1860 — s.97 Right of private defence of the body and of property"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:410",
+      "label": "The Penal Code, 1860 — s.410 Stolen property"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:390#2",
+     "PENAL:378",
+     "PENAL:380",
+     "PENAL:382",
+     "PENAL:410",
+     "PENAL:379",
+     "PENAL:412",
+     "PENAL:411",
+     "PENAL:390",
+     "PENAL:457",
+     "PENAL:97#2",
+     "PENAL:6#2",
+     "PENAL:381",
+     "PENAL:356",
+     "PENAL:152",
+     "PENAL:7#2",
+     "PENAL:12#2",
+     "PENAL:34#2",
+     "PENAL:117#2",
+     "PENAL:120A"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 41.59,
+    "error": null
+   },
+   "turn2": {
+    "query": "What is the punishment for it?",
+    "decision": "accept",
+    "answer_text": "For theft, the punishment is imprisonment of either description for up to three years, or a fine, or both. [E1]",
+    "standalone_query": "What is the punishment for theft under the Penal Code?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:379",
+      "label": "The Penal Code, 1860 — s.379 Punishment for theft"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:380",
+      "label": "The Penal Code, 1860 — s.380 Theft in dwelling-house, etc."
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:382",
+      "label": "The Penal Code, 1860 — s.382 Theft after preparation made for causing death, hurt or restraint, in order to the committing of the theft"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:401",
+      "label": "The Penal Code, 1860 — s.401 Punishment for belonging to gang of thieves"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:381",
+      "label": "The Penal Code, 1860 — s.381 Theft by clerk or servant of property in possession of master"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:412",
+      "label": "The Penal Code, 1860 — s.412 Dishonestly receiving property stolen in the commission of a dacoity"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:439",
+      "label": "The Penal Code, 1860 — s.439 Punishment for intentionally running vessel aground or ashore with intent to commit theft, etc."
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:390#2",
+      "label": "The Penal Code, 1860 — s.390 When theft is robbery"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:379",
+     "PENAL:380",
+     "PENAL:382",
+     "PENAL:401",
+     "PENAL:381",
+     "PENAL:412",
+     "PENAL:439",
+     "PENAL:390#2",
+     "PENAL:392",
+     "PENAL:457",
+     "PENAL:152",
+     "PENAL:6#2",
+     "PENAL:7#2",
+     "PENAL:12#2",
+     "PENAL:34#2",
+     "PENAL:117#2",
+     "PENAL:120A",
+     "PENAL:164"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 14.56,
+    "error": null
+   }
+  },
+  "F02": {
+   "ok": true,
+   "turn1": {
+    "query": "What is culpable homicide under the Penal Code?",
+    "decision": "accept",
+    "answer_text": "Culpable homicide occurs when a person causes death by doing an act:\n\n- intending to cause death;\n- intending to cause bodily injury likely to cause death; or\n- knowing that the act is likely to cause death. [E1]\n\nThe law also treats a person as having caused the death when their bodily injury accelerates the death of someone already suffering from illness or weakness, or when that injury causes death even though proper treatment might have prevented it. [E1]",
+    "standalone_query": "What is culpable homicide under the Penal Code?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:299",
+      "label": "The Penal Code, 1860 — s.299 Culpable homicide"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:304",
+      "label": "The Penal Code, 1860 — s.304 Punishment for culpable homicide not amounting to murder"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:308",
+      "label": "The Penal Code, 1860 — s.308 Attempt to commit culpable homicide"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:301",
+      "label": "The Penal Code, 1860 — s.301 Culpable homicide by causing death of person other than person whose death was intended"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:300#2",
+      "label": "The Penal Code, 1860 — s.300 When culpable homicide is not murder"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:304A",
+      "label": "The Penal Code, 1860 — s.304A Causing death by negligence"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:316",
+      "label": "The Penal Code, 1860 — s.316 Causing death of quick unborn child by act amounting to culpable homicide"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:300",
+      "label": "The Penal Code, 1860 — s.300 Murder"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:301",
+     "PENAL:304",
+     "PENAL:304A",
+     "PENAL:316",
+     "PENAL:300",
+     "PENAL:308",
+     "PENAL:299",
+     "PENAL:300#2",
+     "PENAL:304B",
+     "PENAL:326",
+     "PENAL:324",
+     "PENAL:108#2",
+     "PENAL:307",
+     "PENAL:38#2",
+     "PENAL:115#2",
+     "PENAL:152",
+     "PENAL:6#2",
+     "PENAL:7#2",
+     "PENAL:12#2",
+     "PENAL:34#2"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 19.46,
+    "error": null
+   },
+   "turn2": {
+    "query": "What if it does not amount to murder, what is the punishment then?",
+    "decision": "accept",
+    "answer_text": "For culpable homicide not amounting to murder, if the act was done with intent to cause death or bodily injury likely to cause death, the punishment is imprisonment for life, or imprisonment of either description for up to 10 years, and a fine. [E1] If the act was done knowing that it was likely to cause death, but without that intent, the punishment is imprisonment of either description for up to 10 years, or a fine, or both. [E1]",
+    "standalone_query": "What is the punishment for culpable homicide not amounting to murder under the Penal Code?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:304",
+      "label": "The Penal Code, 1860 — s.304 Punishment for culpable homicide not amounting to murder"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:308",
+      "label": "The Penal Code, 1860 — s.308 Attempt to commit culpable homicide"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:300#2",
+      "label": "The Penal Code, 1860 — s.300 When culpable homicide is not murder"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:304A",
+      "label": "The Penal Code, 1860 — s.304A Causing death by negligence"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:300",
+      "label": "The Penal Code, 1860 — s.300 Murder"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:301",
+      "label": "The Penal Code, 1860 — s.301 Culpable homicide by causing death of person other than person whose death was intended"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:299",
+      "label": "The Penal Code, 1860 — s.299 Culpable homicide"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:324",
+      "label": "The Penal Code, 1860 — s.324 Voluntarily causing hurt by dangerous weapons or means"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:304",
+     "PENAL:308",
+     "PENAL:300#2",
+     "PENAL:304A",
+     "PENAL:301",
+     "PENAL:316",
+     "PENAL:304B",
+     "PENAL:299",
+     "PENAL:38#2",
+     "PENAL:115#2",
+     "PENAL:300",
+     "PENAL:324",
+     "PENAL:203",
+     "PENAL:212",
+     "PENAL:152",
+     "PENAL:6#2",
+     "PENAL:7#2",
+     "PENAL:12#2",
+     "PENAL:34#2",
+     "PENAL:117#2"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 23.28,
+    "error": null
+   }
+  },
+  "F03": {
+   "ok": true,
+   "turn1": {
+    "query": "What is cheating under Section 415 of the Penal Code?",
+    "decision": "accept",
+    "answer_text": "Under Section 415, cheating occurs when a person deceives another and fraudulently or dishonestly induces that person to: (1) deliver property to any person; (2) consent to any person retaining property; or (3) do or omit an act that the person would not have done or omitted if not deceived. [E1]\n\nThe act or omission must cause, or be likely to cause, damage or harm to the deceived person’s body, mind, reputation, or property. [E1]\n\nThe essential elements are therefore: deception; fraudulent or dishonest inducement, or intentional inducement in the case of an act or omission; and actual or likely damage or harm. [E1]\n\nDishonest concealment of facts is treated as deception under this section. [E1]\n\nThe evidence does not provide a separate statutory definition of the terms “fraudulently” or “dishonestly.”",
+    "standalone_query": "What is the definition and essential elements of cheating under Section 415 of the Penal Code?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:415",
+      "label": "The Penal Code, 1860 — s.415 Cheating"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:417",
+      "label": "The Penal Code, 1860 — s.417 Punishment for cheating"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:418",
+      "label": "The Penal Code, 1860 — s.418 Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:420",
+      "label": "The Penal Code, 1860 — s.420 Cheating and dishonestly inducing deliver of property"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:416",
+      "label": "The Penal Code, 1860 — s.416 Cheating by personation"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:405",
+      "label": "The Penal Code, 1860 — s.405 Criminal breach of trust"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:493",
+      "label": "The Penal Code, 1860 — s.493 Cohabitation caused by a man deceitfully inducing a belief of lawful marriage"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:468",
+      "label": "The Penal Code, 1860 — s.468 Forgery for purpose of cheating"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:415",
+     "PENAL:417",
+     "PENAL:420",
+     "PENAL:405",
+     "PENAL:418",
+     "PENAL:468",
+     "PENAL:423",
+     "PENAL:419",
+     "PENAL:416",
+     "PENAL:6#2",
+     "PENAL:493",
+     "PENAL:314#2",
+     "PENAL:152",
+     "PENAL:7#2",
+     "PENAL:12#2",
+     "PENAL:34#2",
+     "PENAL:117#2",
+     "PENAL:120A",
+     "PENAL:164",
+     "PENAL:165A"
+    ],
+    "trust_score": 0.9583333333333334,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 37.72,
+    "error": null
+   },
+   "turn2": {
+    "query": "And how long can someone go to jail for that?",
+    "decision": "accept",
+    "answer_text": "For ordinary cheating, the maximum prison sentence is one year. The punishment may instead be a fine, or both imprisonment and a fine. [E1]\n\nIf the cheating dishonestly induces someone to deliver property or deal with a valuable security, the maximum prison sentence is seven years, and a fine may also be imposed. [E2]",
+    "standalone_query": "What is the punishment or maximum prison sentence for cheating under the Penal Code of Bangladesh?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:417",
+      "label": "The Penal Code, 1860 — s.417 Punishment for cheating"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:420",
+      "label": "The Penal Code, 1860 — s.420 Cheating and dishonestly inducing deliver of property"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:418",
+      "label": "The Penal Code, 1860 — s.418 Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:121A",
+      "label": "The Penal Code, 1860 — s.121A Conspiracy to commit offences punishable by section 121."
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:247",
+      "label": "The Penal Code, 1860 — s.247 Fraudulently or dishonestly diminishing weight or altering composition of Bangladesh coin"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:419",
+      "label": "The Penal Code, 1860 — s.419 Punishment for cheating by personation"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:493",
+      "label": "The Penal Code, 1860 — s.493 Cohabitation caused by a man deceitfully inducing a belief of lawful marriage"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:468",
+      "label": "The Penal Code, 1860 — s.468 Forgery for purpose of cheating"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:121A",
+     "PENAL:247",
+     "PENAL:417",
+     "PENAL:54#2",
+     "PENAL:419",
+     "PENAL:462B",
+     "PENAL:505A",
+     "PENAL:55#2",
+     "PENAL:75#2",
+     "PENAL:493",
+     "PENAL:418",
+     "PENAL:420",
+     "PENAL:468",
+     "PENAL:497",
+     "PENAL:415",
+     "PENAL:424",
+     "PENAL:120B",
+     "PENAL:409",
+     "PENAL:387",
+     "PENAL:121"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 24.18,
+    "error": null
+   }
+  },
+  "F04": {
+   "ok": true,
+   "turn1": {
+    "query": "শ্রম আইনে একজন প্রাপ্তবয়স্ক শ্রমিক কত দিনের বার্ষিক ছুটি পান?",
+    "decision": "accept",
+    "answer_text": "একটিই নির্দিষ্ট বার্ষিক দিনের সংখ্যা নেই; ছুটির হার কর্মস্থলের ধরন অনুযায়ী নির্ধারিত। [E1]\nএক বছর অবিচ্ছিন্ন চাকরি পূর্ণ করা প্রাপ্তবয়স্ক শ্রমিক প্রতি ১৮ দিন কাজের জন্য ১ দিন ছুটি পান—দোকান, বাণিজ্য বা শিল্প প্রতিষ্ঠান, কারখানা ও সড়ক পরিবহন প্রতিষ্ঠানে। [E1]\nচা-বাগানে প্রতি ২২ দিন কাজের জন্য ১ দিন এবং সংবাদপত্র শ্রমিকের ক্ষেত্রে প্রতি ১১ দিন কাজের জন্য ১ দিন ছুটি। [E1]",
+    "standalone_query": "শ্রম আইনে একজন প্রাপ্তবয়স্ক শ্রমিক কত দিনের বার্ষিক ছুটি পান?",
+    "plan_lang": "bn",
+    "target_acts": [
+     "LABOUR"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "LABOUR:117",
+      "label": "Bangladesh Labour Act, 2006 — s.117 Annual leave with pay"
+     },
+     {
+      "eid": "E2",
+      "record_id": "LABOUR:14",
+      "label": "Bangladesh Labour Act, 2006 — s.14 In some cases, \"one year\", \"six months\" and \"wages\" are counted."
+     },
+     {
+      "eid": "E3",
+      "record_id": "LABOUR:102",
+      "label": "Bangladesh Labour Act, 2006 — s.102 Weekly working hours"
+     },
+     {
+      "eid": "E4",
+      "record_id": "LABOUR:115",
+      "label": "Bangladesh Labour Act, 2006 — s.115 Casual leave"
+     },
+     {
+      "eid": "E5",
+      "record_id": "LABOUR:116",
+      "label": "Bangladesh Labour Act, 2006 — s.116 Sick leave"
+     },
+     {
+      "eid": "E6",
+      "record_id": "LABOUR:118",
+      "label": "Bangladesh Labour Act, 2006 — s.118 Holiday"
+     },
+     {
+      "eid": "E7",
+      "record_id": "LABOUR:103",
+      "label": "Bangladesh Labour Act, 2006 — s.103 Weekend"
+     },
+     {
+      "eid": "E8",
+      "record_id": "LABOUR:104",
+      "label": "Bangladesh Labour Act, 2006 — s.104 Compensatory weekend leave"
+     }
+    ],
+    "retrieved_rids": [
+     "LABOUR:102",
+     "LABOUR:115",
+     "LABOUR:116",
+     "LABOUR:117",
+     "LABOUR:100",
+     "LABOUR:118",
+     "LABOUR:103",
+     "LABOUR:14",
+     "LABOUR:101",
+     "LABOUR:119",
+     "LABOUR:104",
+     "LABOUR:11",
+     "LABOUR:2",
+     "LABOUR:28",
+     "LABOUR:106",
+     "LABOUR:22",
+     "LABOUR:108",
+     "LABOUR:120#2",
+     "LABOUR:180",
+     "LABOUR:231"
+    ],
+    "trust_score": 0.9722222222222222,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 25.85,
+    "error": null
+   },
+   "turn2": {
+    "query": "আর উৎসব ছুটি কত দিন?",
+    "decision": "accept",
+    "answer_text": "প্রতি পঞ্জিকা বছরে একজন শ্রমিক মজুরীসহ ১৩ দিন উৎসব ছুটি পান। [E1]",
+    "standalone_query": "বাংলাদেশ শ্রম আইন অনুযায়ী একজন শ্রমিক কত দিন উৎসব ছুটি পান?",
+    "plan_lang": "bn",
+    "target_acts": [
+     "LABOUR"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "LABOUR:118",
+      "label": "Bangladesh Labour Act, 2006 — s.118 Holiday"
+     },
+     {
+      "eid": "E2",
+      "record_id": "LABOUR:117",
+      "label": "Bangladesh Labour Act, 2006 — s.117 Annual leave with pay"
+     },
+     {
+      "eid": "E3",
+      "record_id": "LABOUR:103",
+      "label": "Bangladesh Labour Act, 2006 — s.103 Weekend"
+     },
+     {
+      "eid": "E4",
+      "record_id": "LABOUR:104",
+      "label": "Bangladesh Labour Act, 2006 — s.104 Compensatory weekend leave"
+     },
+     {
+      "eid": "E5",
+      "record_id": "LABOUR:116",
+      "label": "Bangladesh Labour Act, 2006 — s.116 Sick leave"
+     },
+     {
+      "eid": "E6",
+      "record_id": "LABOUR:115",
+      "label": "Bangladesh Labour Act, 2006 — s.115 Casual leave"
+     },
+     {
+      "eid": "E7",
+      "record_id": "LABOUR:119",
+      "label": "Bangladesh Labour Act, 2006 — s.119 Calculation and payment of wages during holidays or closures"
+     },
+     {
+      "eid": "E8",
+      "record_id": "LABOUR:14",
+      "label": "Bangladesh Labour Act, 2006 — s.14 In some cases, \"one year\", \"six months\" and \"wages\" are counted."
+     }
+    ],
+    "retrieved_rids": [
+     "LABOUR:118",
+     "LABOUR:117",
+     "LABOUR:103",
+     "LABOUR:116",
+     "LABOUR:115",
+     "LABOUR:104",
+     "LABOUR:119",
+     "LABOUR:101",
+     "LABOUR:14",
+     "LABOUR:102",
+     "LABOUR:10",
+     "LABOUR:2",
+     "LABOUR:120#2",
+     "LABOUR:180",
+     "LABOUR:231",
+     "LABOUR:233",
+     "LABOUR:275",
+     "LABOUR:305#2",
+     "LABOUR:344"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 18.26,
+    "error": null
+   }
+  },
+  "F05": {
+   "ok": true,
+   "turn1": {
+    "query": "When may the police arrest someone without a warrant?",
+    "decision": "accept",
+    "answer_text": "Police may arrest a person without a Magistrate’s order or warrant in these situations:\n\n1. The person commits a cognizable offence in a police officer’s presence. [E1]\n2. There is a reasonable complaint, credible information, or reasonable suspicion that the person committed a cognizable offence punishable by less than seven years’ imprisonment or up to seven years, with or without a fine, and the officer has reason to believe the person committed it and considers arrest necessary to prevent further offending, conduct a proper investigation, protect evidence, prevent intimidation or inducement of people connected with the case, or ensure the person’s attendance in court. [E1]\n3. There is credible information that the person committed a cognizable offence punishable by more than seven years’ imprisonment or by death, and the officer has reason to believe the person committed it. [E1]\n4. The person possesses house-breaking tools without a lawful excuse. [E1]\n5. The person has been declared an offender under the Code or by Government order. [E1]\n6. The person possesses something reasonably suspected to be stolen property and is reasonably suspected of committing an offence connected with it. [E1]\n7. The person obstructs a police officer performing official duties, or has escaped or attempts to escape from lawful custody. [E1]\n8. The person is reasonably suspected of being a deserter from the Bangladesh armed forces. [E1]\n9. The person was involved, or is reasonably suspected of being involved, in conduct outside Bangladesh that would be an offence if committed in Bangladesh and for which the person may lawfully be apprehended or detained in Bangladesh. [E1]\n10. The person is a released convict who breaches a rule made under the provision identified in the evidence. [E1]\n11. Another police officer sends a requisition for the person’s arrest, identifying the person and the offence or other reason, where the issuing officer could lawfully arrest that person without a warrant. [E1]\n\nFor the category involving an offence punishable by up to seven years, the arresting officer must record the reasons for arrest in writing; where arrest is not necessary, the officer must record the reasons for not arresting. [E1] A police officer may not use this power to arrest someone for the purpose of preventive detention under a preventive-detention law. [E1]\n\nWhen arresting without a warrant, the police officer must tell the person the reasons for arrest and, without unnecessary delay and subject to bail rules, take or send the person before the competent Magistrate or the officer in charge of a police station. [E7][E5]",
+    "standalone_query": "When may the police arrest someone without a warrant under Bangladeshi law?",
+    "plan_lang": "en",
+    "target_acts": [
+     "CRPC",
+     "CONST"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "CRPC:74",
+      "label": "The Code of Criminal Procedure, 1898 — s.74 When police may arrest without warrant"
+     },
+     {
+      "eid": "E2",
+      "record_id": "CRPC:59",
+      "label": "The Code of Criminal Procedure, 1898 — s.59 Arrest by private persons and procedure on such arrest"
+     },
+     {
+      "eid": "E3",
+      "record_id": "CRPC:56",
+      "label": "The Code of Criminal Procedure, 1898 — s.56 Procedure when police-officer deputes subordinate to arrest without warrant"
+     },
+     {
+      "eid": "E4",
+      "record_id": "CRPC:58",
+      "label": "The Code of Criminal Procedure, 1898 — s.58 Pursuit of offenders into other jurisdictions"
+     },
+     {
+      "eid": "E5",
+      "record_id": "CRPC:60",
+      "label": "The Code of Criminal Procedure, 1898 — s.60 Person arrested to be taken before Magistrate or officer in charge of police-station"
+     },
+     {
+      "eid": "E6",
+      "record_id": "CRPC:51",
+      "label": "The Code of Criminal Procedure, 1898 — s.51 Search of arrested persons"
+     },
+     {
+      "eid": "E7",
+      "record_id": "CRPC:75",
+      "label": "The Code of Criminal Procedure, 1898 — s.75 Person arrested to be informed of reason of arrest"
+     },
+     {
+      "eid": "E8",
+      "record_id": "CRPC:565",
+      "label": "The Code of Criminal Procedure, 1898 — s.565 Affidavit in proof of conduct of public servant"
+     }
+    ],
+    "retrieved_rids": [
+     "CRPC:74",
+     "CRPC:56",
+     "CRPC:58",
+     "CRPC:51",
+     "CRPC:151",
+     "CRPC:22",
+     "CRPC:179",
+     "CRPC:93C",
+     "CRPC:82",
+     "CRPC:169",
+     "CRPC:59",
+     "CRPC:60",
+     "CRPC:75",
+     "CRPC:61#2",
+     "CRPC:93B",
+     "CRPC:65#2",
+     "CRPC:127",
+     "CRPC:85",
+     "CRPC:66",
+     "CRPC:565"
+    ],
+    "trust_score": 0.9871794871794872,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 67.71,
+    "error": null
+   },
+   "turn2": {
+    "query": "After that arrest, how long can they keep the person before taking him to a magistrate?",
+    "decision": "accept",
+    "answer_text": "Normally, police may keep a person arrested without a warrant only for a reasonable period and not more than 24 hours, excluding the time needed to travel from the arrest place to the Magistrate’s Court. [E1] The person must be taken or sent before the competent Magistrate without unnecessary delay. [E4] If the investigation cannot be completed within 24 hours, police must immediately send the person and relevant diary entries to the nearest Judicial Magistrate. [E2] A Magistrate may then authorize further custody under the stated legal limits. [E2]",
+    "standalone_query": "After an arrest without a warrant, how long can the police detain a person in custody before producing them before a magistrate under Bangladeshi law?",
+    "plan_lang": "en",
+    "target_acts": [
+     "CRPC",
+     "CONST"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "CRPC:61#2",
+      "label": "The Code of Criminal Procedure, 1898 — s.61 Person arrested not to be detained more than twenty-four hours"
+     },
+     {
+      "eid": "E2",
+      "record_id": "CRPC:167#2",
+      "label": "The Code of Criminal Procedure, 1898 — s.167 Procedure when investigation cannot be completed in twenty-four hours"
+     },
+     {
+      "eid": "E3",
+      "record_id": "CRPC:74",
+      "label": "The Code of Criminal Procedure, 1898 — s.74 When police may arrest without warrant"
+     },
+     {
+      "eid": "E4",
+      "record_id": "CRPC:60",
+      "label": "The Code of Criminal Procedure, 1898 — s.60 Person arrested to be taken before Magistrate or officer in charge of police-station"
+     },
+     {
+      "eid": "E5",
+      "record_id": "CRPC:56",
+      "label": "The Code of Criminal Procedure, 1898 — s.56 Procedure when police-officer deputes subordinate to arrest without warrant"
+     },
+     {
+      "eid": "E6",
+      "record_id": "CRPC:167",
+      "label": "The Code of Criminal Procedure, 1898 — s.167 Application"
+     },
+     {
+      "eid": "E7",
+      "record_id": "CRPC:61",
+      "label": "The Code of Criminal Procedure, 1898 — s.61 Higher powers of certain Magistrates"
+     },
+     {
+      "eid": "E8",
+      "record_id": "CRPC:2",
+      "label": "The Code of Criminal Procedure, 1898 — s.2 Repealed"
+     }
+    ],
+    "retrieved_rids": [
+     "CRPC:61#2",
+     "CRPC:74",
+     "CRPC:60",
+     "CRPC:167#2",
+     "CRPC:56",
+     "CRPC:179",
+     "CRPC:114",
+     "CRPC:58",
+     "CRPC:22",
+     "CRPC:151",
+     "CRPC:344#2",
+     "CRPC:127",
+     "CRPC:63#2",
+     "CRPC:72",
+     "CRPC:57",
+     "CRPC:345",
+     "CRPC:93C",
+     "CRPC:46E",
+     "CRPC:66",
+     "CRPC:167"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 27.83,
+    "error": null
+   }
+  },
+  "F06": {
+   "ok": true,
+   "turn1": {
+    "query": "শ্রম আইনে একজন নারী শ্রমিক কত দিনের প্রসূতি কল্যাণ সুবিধা পান?",
+    "decision": "accept",
+    "answer_text": "সাধারণভাবে, প্রসূতি কল্যাণ সুবিধা মোট ১২০ দিনের—সন্তান প্রসবের সম্ভাব্য তারিখের ঠিক আগের ৬০ দিন এবং প্রসবের পরের ৬০ দিন। [E1] তবে সুবিধা পেতে প্রসবের অব্যবহিত আগে একই মালিকের অধীনে অন্তত ছয় মাস কাজ করতে হয়; প্রসবের সময় দুই বা ততোধিক সন্তান জীবিত থাকলে এই সুবিধা প্রাপ্য নয়। [E1]",
+    "standalone_query": "বাংলাদেশ শ্রম আইন অনুযায়ী একজন নারী শ্রমিক কত দিনের প্রসূতি কল্যাণ সুবিধা পান?",
+    "plan_lang": "bn",
+    "target_acts": [
+     "LABOUR"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "LABOUR:46",
+      "label": "Bangladesh Labour Act, 2006 — s.46 Right to receive maternity welfare benefits and responsibility to provide them"
+     },
+     {
+      "eid": "E2",
+      "record_id": "LABOUR:47#2",
+      "label": "Bangladesh Labour Act, 2006 — s.47 Maternity welfare benefit payment procedures"
+     },
+     {
+      "eid": "E3",
+      "record_id": "LABOUR:45",
+      "label": "Bangladesh Labour Act, 2006 — s.45 Employment of female workers is prohibited in some cases"
+     },
+     {
+      "eid": "E4",
+      "record_id": "LABOUR:50",
+      "label": "Bangladesh Labour Act, 2006 — s.50 In some cases, women's employment is prevented from being terminated."
+     },
+     {
+      "eid": "E5",
+      "record_id": "LABOUR:49",
+      "label": "Bangladesh Labour Act, 2006 — s.49 110[***] Maternity welfare benefits in case of death"
+     },
+     {
+      "eid": "E6",
+      "record_id": "LABOUR:14",
+      "label": "Bangladesh Labour Act, 2006 — s.14 In some cases, \"one year\", \"six months\" and \"wages\" are counted."
+     },
+     {
+      "eid": "E7",
+      "record_id": "LABOUR:48",
+      "label": "Bangladesh Labour Act, 2006 — s.48 Amount of maternity welfare benefits"
+     },
+     {
+      "eid": "E8",
+      "record_id": "LABOUR:117",
+      "label": "Bangladesh Labour Act, 2006 — s.117 Annual leave with pay"
+     }
+    ],
+    "retrieved_rids": [
+     "LABOUR:46",
+     "LABOUR:45",
+     "LABOUR:47#2",
+     "LABOUR:50",
+     "LABOUR:49",
+     "LABOUR:48",
+     "LABOUR:14",
+     "LABOUR:286",
+     "LABOUR:109",
+     "LABOUR:164",
+     "LABOUR:117",
+     "LABOUR:116",
+     "LABOUR:118",
+     "LABOUR:11",
+     "LABOUR:267",
+     "LABOUR:119",
+     "LABOUR:104",
+     "LABOUR:10",
+     "LABOUR:241",
+     "LABOUR:29"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 22.62,
+    "error": null
+   },
+   "turn2": {
+    "query": "সেই সুবিধার টাকা কীভাবে হিসাব করা হয়?",
+    "decision": "accept",
+    "answer_text": "প্রসূতি কল্যাণ সুবিধা দৈনিক, সাপ্তাহিক বা মাসিক গড় মজুরির হারে সম্পূর্ণ নগদে, ব্যাংক হিসাবে বা ইএফটির মাধ্যমে দিতে হয়। [E1]\nদৈনিক গড় মজুরি হিসাবের সূত্র: সর্বশেষ ধার্যকৃত মাসিক মোট মজুরি ÷ ২৬। [E1]\nসুবিধা সাধারণত সম্ভাব্য প্রসবের ঠিক আগের ৬০ দিন এবং প্রসবের পরের ৬০ দিনের জন্য প্রাপ্য; তবে সুবিধা পাওয়ার যোগ্যতার শর্তও আছে। [E5]",
+    "standalone_query": "বাংলাদেশ শ্রম আইন অনুযায়ী নারী শ্রমিকের প্রসূতি কল্যাণ সুবিধার টাকা কীভাবে হিসাব করা হয়?",
+    "plan_lang": "bn",
+    "target_acts": [
+     "LABOUR"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "LABOUR:48",
+      "label": "Bangladesh Labour Act, 2006 — s.48 Amount of maternity welfare benefits"
+     },
+     {
+      "eid": "E2",
+      "record_id": "LABOUR:286",
+      "label": "Bangladesh Labour Act, 2006 — s.286 Penalty for violation of the provisions of Chapter IV by the owner"
+     },
+     {
+      "eid": "E3",
+      "record_id": "LABOUR:47#2",
+      "label": "Bangladesh Labour Act, 2006 — s.47 Maternity welfare benefit payment procedures"
+     },
+     {
+      "eid": "E4",
+      "record_id": "LABOUR:45",
+      "label": "Bangladesh Labour Act, 2006 — s.45 Employment of female workers is prohibited in some cases"
+     },
+     {
+      "eid": "E5",
+      "record_id": "LABOUR:46",
+      "label": "Bangladesh Labour Act, 2006 — s.46 Right to receive maternity welfare benefits and responsibility to provide them"
+     },
+     {
+      "eid": "E6",
+      "record_id": "LABOUR:322",
+      "label": "Bangladesh Labour Act, 2006 — s.322 Reports, etc."
+     },
+     {
+      "eid": "E7",
+      "record_id": "LABOUR:321",
+      "label": "Bangladesh Labour Act, 2006 — s.321 Accounting and Auditing"
+     },
+     {
+      "eid": "E8",
+      "record_id": "LABOUR:14",
+      "label": "Bangladesh Labour Act, 2006 — s.14 In some cases, \"one year\", \"six months\" and \"wages\" are counted."
+     }
+    ],
+    "retrieved_rids": [
+     "LABOUR:48",
+     "LABOUR:286",
+     "LABOUR:47#2",
+     "LABOUR:45",
+     "LABOUR:46",
+     "LABOUR:50",
+     "LABOUR:49",
+     "LABOUR:152",
+     "LABOUR:14",
+     "LABOUR:287",
+     "LABOUR:351",
+     "LABOUR:29",
+     "LABOUR:264",
+     "LABOUR:268",
+     "LABOUR:119",
+     "LABOUR:322",
+     "LABOUR:321",
+     "LABOUR:2",
+     "LABOUR:120#2",
+     "LABOUR:180"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 25.63,
+    "error": null
+   }
+  },
+  "F07": {
+   "ok": true,
+   "turn1": {
+    "query": "In what situations can the court wind up a company?",
+    "decision": "accept",
+    "answer_text": "Under the Companies Act, 1994, the court may wind up a company if:\n\n- The company has passed a special resolution that it should be wound up by the court. [E1]\n- The company has failed to file its statutory report or hold its statutory meeting. [E1]\n- The company has not started its business within one year of incorporation, or has stopped its business for one year. [E1]\n- The number of members has fallen below two for a private company, or below seven for another company. [E1]\n- The company is unable to pay its debts. [E1]\n- The court considers that winding up is just and equitable. [E1]\n\nWhere a company is already being voluntarily wound up, its creditors or contributories may apply for winding up by the court instead, and the court may grant that application. If a contributory applies, the court must be satisfied that the voluntary winding up would prejudice the contributories’ rights. [E3]\n\nFor an unregistered company, additional circumstances include that it has been dissolved, its affairs have stopped, or its only business purpose is to bring about its winding up. It may also be wound up if it cannot pay its debts or if the court considers winding up just and equitable. [E4]\n\nThe evidence does not provide further situations beyond these. [E1][E3][E4]",
+    "standalone_query": "In what situations or circumstances can the court order the winding up of a company under the Companies Act, 1994?",
+    "plan_lang": "en",
+    "target_acts": [
+     "COMPANIES"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "COMPANIES:241",
+      "label": "The Companies Act, 1994 — s.241 Situation in which the company is liable to be wound up by the court"
+     },
+     {
+      "eid": "E2",
+      "record_id": "COMPANIES:276",
+      "label": "The Companies Act, 1994 — s.276 Power to order payment of expenses"
+     },
+     {
+      "eid": "E3",
+      "record_id": "COMPANIES:314",
+      "label": "The Companies Act, 1994 — s.314 Protection of the rights of creditors and payers"
+     },
+     {
+      "eid": "E4",
+      "record_id": "COMPANIES:372",
+      "label": "The Companies Act, 1994 — s.372 Dissolution of unregistered company"
+     },
+     {
+      "eid": "E5",
+      "record_id": "COMPANIES:236",
+      "label": "The Companies Act, 1994 — s.236 Director LIABILITY OF INFINITELY COMPLETED PARTIES"
+     },
+     {
+      "eid": "E6",
+      "record_id": "COMPANIES:330",
+      "label": "The Companies Act, 1994 — s.330 General Approval of the plan of liquidation"
+     },
+     {
+      "eid": "E7",
+      "record_id": "COMPANIES:243",
+      "label": "The Companies Act, 1994 — s.243 Company winding up matter sent to district court"
+     },
+     {
+      "eid": "E8",
+      "record_id": "COMPANIES:204",
+      "label": "The Companies Act, 1994 — s.204 Application for winding up of a company etc. or for an order to that effect"
+     }
+    ],
+    "retrieved_rids": [
+     "COMPANIES:204",
+     "COMPANIES:243",
+     "COMPANIES:372",
+     "COMPANIES:316",
+     "COMPANIES:315",
+     "COMPANIES:401",
+     "COMPANIES:241",
+     "COMPANIES:244",
+     "COMPANIES:375",
+     "COMPANIES:287",
+     "COMPANIES:250",
+     "COMPANIES:279",
+     "COMPANIES:3",
+     "COMPANIES:376",
+     "COMPANIES:234",
+     "COMPANIES:286",
+     "COMPANIES:380",
+     "COMPANIES:276",
+     "COMPANIES:236",
+     "COMPANIES:330"
+    ],
+    "trust_score": 0.9722222222222222,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 68.56,
+    "error": null
+   },
+   "turn2": {
+    "query": "Who can file the application for it?",
+    "decision": "accept",
+    "answer_text": "An application for court winding up may be filed by the company, any creditor (including a contingent or prospective creditor), a contributory, or the Registrar; eligible applicants may file alone or jointly. [E1]\n\nA contributory may apply only if the stated membership or shareholding conditions are met. The Registrar may apply only if the specified financial or other condition is met and the Government has first given permission after the company has had an opportunity to present its views. [E1]\n\nFor a winding up in place of a voluntary winding up, the company’s creditors or contributories may apply to the court. [E2]",
+    "standalone_query": "Who can file an application or petition for winding up a company by the court under the Companies Act, 1994?",
+    "plan_lang": "en",
+    "target_acts": [
+     "COMPANIES"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "COMPANIES:245",
+      "label": "The Companies Act, 1994 — s.245 Provisions for application for dissolution"
+     },
+     {
+      "eid": "E2",
+      "record_id": "COMPANIES:314",
+      "label": "The Companies Act, 1994 — s.314 Protection of the rights of creditors and payers"
+     },
+     {
+      "eid": "E3",
+      "record_id": "COMPANIES:248",
+      "label": "The Companies Act, 1994 — s.248 Power of the court to grant injunction"
+     },
+     {
+      "eid": "E4",
+      "record_id": "COMPANIES:336",
+      "label": "The Companies Act, 1994 — s.336 Calling a meeting to ascertain the intentions of the creditor or payer"
+     },
+     {
+      "eid": "E5",
+      "record_id": "COMPANIES:369",
+      "label": "The Companies Act, 1994 — s.369 Power of the court to stay or control legal proceedings"
+     },
+     {
+      "eid": "E6",
+      "record_id": "COMPANIES:204",
+      "label": "The Companies Act, 1994 — s.204 Application for winding up of a company etc. or for an order to that effect"
+     },
+     {
+      "eid": "E7",
+      "record_id": "COMPANIES:330",
+      "label": "The Companies Act, 1994 — s.330 General Approval of the plan of liquidation"
+     },
+     {
+      "eid": "E8",
+      "record_id": "COMPANIES:288",
+      "label": "The Companies Act, 1994 — s.288 Effect of voluntary winding up on the legal status of the company"
+     }
+    ],
+    "retrieved_rids": [
+     "COMPANIES:314",
+     "COMPANIES:248",
+     "COMPANIES:369",
+     "COMPANIES:245",
+     "COMPANIES:204",
+     "COMPANIES:247",
+     "COMPANIES:249",
+     "COMPANIES:243",
+     "COMPANIES:372",
+     "COMPANIES:252",
+     "COMPANIES:288",
+     "COMPANIES:377",
+     "COMPANIES:374",
+     "COMPANIES:3#2",
+     "COMPANIES:287",
+     "COMPANIES:370",
+     "COMPANIES:336",
+     "COMPANIES:330",
+     "COMPANIES:338",
+     "COMPANIES:290"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 29.3,
+    "error": null
+   }
+  },
+  "F08": {
+   "ok": true,
+   "turn1": {
+    "query": "What is extortion under the Penal Code?",
+    "decision": "accept",
+    "answer_text": "Extortion is intentionally putting someone in fear of injury to themselves or another person, and dishonestly using that fear to induce them to give a donation or subscription, or to deliver property, valuable security, or a signed or sealed item that could be converted into valuable security. [E1] The Penal Code gives examples such as threatening to publish a defamatory statement unless money is paid, or threatening harm unless someone signs and delivers a promissory note. [E1] This is general legal information, not legal advice. [E1]",
+    "standalone_query": "What is extortion under the Penal Code?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:383",
+      "label": "The Penal Code, 1860 — s.383 Extortion"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:387",
+      "label": "The Penal Code, 1860 — s.387 Putting person in fear of death or of grievous hurt, in order to commit extortion"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:384",
+      "label": "The Penal Code, 1860 — s.384 Punishment for extortion"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:386",
+      "label": "The Penal Code, 1860 — s.386 Extortion by putting a person in fear of death or grievous hurt"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:330",
+      "label": "The Penal Code, 1860 — s.330 Voluntarily causing hurt to extort confession, or to compel restoration of property"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:388",
+      "label": "The Penal Code, 1860 — s.388 Extortion by threat of accusation of an offence punishable with death or imprisonment, etc."
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:329",
+      "label": "The Penal Code, 1860 — s.329 Voluntarily causing grievous hurt to extort property, or to constrain to an illegal act"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:389",
+      "label": "The Penal Code, 1860 — s.389 Putting person in fear of accusation of offence in order to commit extortion"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:384",
+     "PENAL:386",
+     "PENAL:388",
+     "PENAL:385",
+     "PENAL:389",
+     "PENAL:387",
+     "PENAL:390#3",
+     "PENAL:383",
+     "PENAL:109#2",
+     "PENAL:390",
+     "PENAL:330",
+     "PENAL:373",
+     "PENAL:329",
+     "PENAL:327",
+     "PENAL:420",
+     "PENAL:364",
+     "PENAL:152",
+     "PENAL:6#2",
+     "PENAL:7#2",
+     "PENAL:12#2"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 18.43,
+    "error": null
+   },
+   "turn2": {
+    "query": "এর শাস্তি কী?",
+    "decision": "accept",
+    "answer_text": "দণ্ডবিধির অধীনে সাধারণ চাঁদাবাজির শাস্তি হলো সর্বোচ্চ তিন বছর পর্যন্ত যেকোনো প্রকারের কারাদণ্ড, অথবা অর্থদণ্ড, অথবা উভয় দণ্ড। [E1]",
+    "standalone_query": "দণ্ডবিধির (Penal Code) অধীনে চাঁদাবাজির (extortion) শাস্তি কী?",
+    "plan_lang": "bn",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:384",
+      "label": "The Penal Code, 1860 — s.384 Punishment for extortion"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:388",
+      "label": "The Penal Code, 1860 — s.388 Extortion by threat of accusation of an offence punishable with death or imprisonment, etc."
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:386",
+      "label": "The Penal Code, 1860 — s.386 Extortion by putting a person in fear of death or grievous hurt"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:387",
+      "label": "The Penal Code, 1860 — s.387 Putting person in fear of death or of grievous hurt, in order to commit extortion"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:389",
+      "label": "The Penal Code, 1860 — s.389 Putting person in fear of accusation of offence in order to commit extortion"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:53#2",
+      "label": "The Penal Code, 1860 — s.53 Punishments"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:385",
+      "label": "The Penal Code, 1860 — s.385 Putting person in fear of injury in order to commit extortion"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:377",
+      "label": "The Penal Code, 1860 — s.377 Unnatural offences"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:384",
+     "PENAL:388",
+     "PENAL:386",
+     "PENAL:387",
+     "PENAL:389",
+     "PENAL:385",
+     "PENAL:329",
+     "PENAL:390#3",
+     "PENAL:488",
+     "PENAL:390",
+     "PENAL:53#2",
+     "PENAL:120B",
+     "PENAL:500",
+     "PENAL:117#2",
+     "PENAL:341",
+     "PENAL:71#2",
+     "PENAL:38#2",
+     "PENAL:294B",
+     "PENAL:213",
+     "PENAL:153A"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 17.96,
+    "error": null
+   }
+  },
+  "F09": {
+   "ok": true,
+   "turn1": {
+    "query": "দণ্ডবিধিতে চুরি কাকে বলে?",
+    "decision": "accept",
+    "answer_text": "দণ্ডবিধি অনুযায়ী, কোনো ব্যক্তি অন্যের সম্মতি ছাড়া তার দখল থেকে অসৎ উদ্দেশ্যে কোনো অস্থাবর সম্পত্তি নেওয়ার জন্য সেই সম্পত্তি সরালে তা চুরি। সম্মতি স্পষ্ট বা উহ্য হতে পারে। [E1]",
+    "standalone_query": "দণ্ডবিধিতে চুরি কাকে বলে?",
+    "plan_lang": "bn",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:378",
+      "label": "The Penal Code, 1860 — s.378 Theft"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:382",
+      "label": "The Penal Code, 1860 — s.382 Theft after preparation made for causing death, hurt or restraint, in order to the committing of the theft"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:379",
+      "label": "The Penal Code, 1860 — s.379 Punishment for theft"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:390#2",
+      "label": "The Penal Code, 1860 — s.390 When theft is robbery"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:411",
+      "label": "The Penal Code, 1860 — s.411 Dishonestly receiving stolen property"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:356",
+      "label": "The Penal Code, 1860 — s.356 Assault or criminal force in attempt to commit theft of property carried by a person"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:381",
+      "label": "The Penal Code, 1860 — s.381 Theft by clerk or servant of property in possession of master"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:410",
+      "label": "The Penal Code, 1860 — s.410 Stolen property"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:378",
+     "PENAL:390#2",
+     "PENAL:382",
+     "PENAL:411",
+     "PENAL:379",
+     "PENAL:381",
+     "PENAL:380",
+     "PENAL:410",
+     "PENAL:439",
+     "PENAL:499#2",
+     "PENAL:356",
+     "PENAL:6#2",
+     "PENAL:412",
+     "PENAL:72#2",
+     "PENAL:511",
+     "PENAL:105#2",
+     "PENAL:152",
+     "PENAL:7#2",
+     "PENAL:12#2",
+     "PENAL:34#2"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 16.04,
+    "error": null
+   },
+   "turn2": {
+    "query": "Is the punishment higher if the theft happens inside a house?",
+    "decision": "accept",
+    "answer_text": "Yes. Ordinary theft may be punished by imprisonment of up to three years, or a fine, or both. [E2] Theft in a building used as a human dwelling may be punished by imprisonment of up to seven years and a fine. [E1]",
+    "standalone_query": "Under the Penal Code of Bangladesh, is the punishment higher if theft is committed inside a dwelling house?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:380",
+      "label": "The Penal Code, 1860 — s.380 Theft in dwelling-house, etc."
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:379",
+      "label": "The Penal Code, 1860 — s.379 Punishment for theft"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:382",
+      "label": "The Penal Code, 1860 — s.382 Theft after preparation made for causing death, hurt or restraint, in order to the committing of the theft"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:457",
+      "label": "The Penal Code, 1860 — s.457 Lurking house-trespass or house-breaking by night in order to commit offence punishable with imprisonment"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:454",
+      "label": "The Penal Code, 1860 — s.454 Lurking house-trespass or house-breaking in order to commit offence punishable with imprisonment"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:451",
+      "label": "The Penal Code, 1860 — s.451 House-trespass in order to commit offence punishable with imprisonment"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:401",
+      "label": "The Penal Code, 1860 — s.401 Punishment for belonging to gang of thieves"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:460",
+      "label": "The Penal Code, 1860 — s.460 All persons jointly concerned in lurking house-trespass or house breaking by night punishable where death or grievous hurt caused by one of them"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:380",
+     "PENAL:457",
+     "PENAL:454",
+     "PENAL:451",
+     "PENAL:75#2",
+     "PENAL:378",
+     "PENAL:103#2",
+     "PENAL:363",
+     "PENAL:350",
+     "PENAL:126#2",
+     "PENAL:379",
+     "PENAL:382",
+     "PENAL:401",
+     "PENAL:381",
+     "PENAL:412",
+     "PENAL:439",
+     "PENAL:390#2",
+     "PENAL:392",
+     "PENAL:460",
+     "PENAL:456"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 20.83,
+    "error": null
+   }
+  },
+  "F10": {
+   "ok": true,
+   "turn1": {
+    "query": "What is the punishment for murder under the Penal Code?",
+    "decision": "accept",
+    "answer_text": "Under the Penal Code, anyone who commits murder may be punished with death or imprisonment for life, and is also liable to a fine. [E1]",
+    "standalone_query": "What is the punishment for murder under the Penal Code?",
+    "plan_lang": "en",
+    "target_acts": [
+     "PENAL"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "PENAL:302",
+      "label": "The Penal Code, 1860 — s.302 Punishment for murder"
+     },
+     {
+      "eid": "E2",
+      "record_id": "PENAL:303",
+      "label": "The Penal Code, 1860 — s.303 Punishment for murder by life-convict"
+     },
+     {
+      "eid": "E3",
+      "record_id": "PENAL:307",
+      "label": "The Penal Code, 1860 — s.307 Attempt to murder Attempts by life-convicts"
+     },
+     {
+      "eid": "E4",
+      "record_id": "PENAL:304",
+      "label": "The Penal Code, 1860 — s.304 Punishment for culpable homicide not amounting to murder"
+     },
+     {
+      "eid": "E5",
+      "record_id": "PENAL:396",
+      "label": "The Penal Code, 1860 — s.396 Dacoity with murder"
+     },
+     {
+      "eid": "E6",
+      "record_id": "PENAL:53#2",
+      "label": "The Penal Code, 1860 — s.53 Punishments"
+     },
+     {
+      "eid": "E7",
+      "record_id": "PENAL:326",
+      "label": "The Penal Code, 1860 — s.326 Voluntarily causing grievous hurt by dangerous weapons or means"
+     },
+     {
+      "eid": "E8",
+      "record_id": "PENAL:308",
+      "label": "The Penal Code, 1860 — s.308 Attempt to commit culpable homicide"
+     }
+    ],
+    "retrieved_rids": [
+     "PENAL:302",
+     "PENAL:303",
+     "PENAL:304",
+     "PENAL:396",
+     "PENAL:53#2",
+     "PENAL:307",
+     "PENAL:304A",
+     "PENAL:308",
+     "PENAL:115#2",
+     "PENAL:109#2",
+     "PENAL:326",
+     "PENAL:300",
+     "PENAL:326A",
+     "PENAL:203",
+     "PENAL:152",
+     "PENAL:6#2",
+     "PENAL:7#2",
+     "PENAL:12#2",
+     "PENAL:34#2",
+     "PENAL:117#2"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 15.96,
+    "error": null
+   },
+   "turn2": {
+    "query": "What does the Labour Act say about annual leave with wages?",
+    "decision": "accept",
+    "answer_text": "A worker who completes one year of continuous service is entitled to paid annual leave for work in the previous 12 months, to be taken during the following 12 months. [E2]\n\nFor an adult, leave accrues at one day per 18 days worked in a shop, commercial or industrial establishment, factory or road transport establishment; one day per 22 days worked in a tea garden; and one day per 11 days worked for a newspaper worker. [E2]\n\nFor a minor, it accrues at one day per 14 days worked in a factory, shop, commercial or industrial establishment, and one day per 18 days worked in a tea garden. [E2]\n\nUnused leave carries forward, subject to limits on accrued leave: for adults, 40 days in factories and road transport establishments, and 60 days in tea gardens, shops, and commercial or industrial establishments; for minor workers, 60 days in factories and tea gardens, and 80 days in shops, commercial or industrial establishments. [E2] If an employer refuses an application for accrued leave, the refused leave is added beyond the applicable limit. [E2]\n\nLeave pay is calculated using the daily average of the worker’s full-time wages, dearness allowance, and any ad hoc or interim wages for days worked in the month immediately before leave, excluding overtime allowance and bonuses; qualifying cash paid instead of a food-grain supply opportunity is added. [E1] Where an adult is granted at least four consecutive days of annual leave, or a minor at least five consecutive days, the employer must, as far as possible, pay the leave wages before leave begins. [E1]",
+    "standalone_query": "What does the Bangladesh Labour Act say about annual leave with wages?",
+    "plan_lang": "en",
+    "target_acts": [
+     "LABOUR"
+    ],
+    "ledger": [
+     {
+      "eid": "E1",
+      "record_id": "LABOUR:119",
+      "label": "Bangladesh Labour Act, 2006 — s.119 Calculation and payment of wages during holidays or closures"
+     },
+     {
+      "eid": "E2",
+      "record_id": "LABOUR:117",
+      "label": "Bangladesh Labour Act, 2006 — s.117 Annual leave with pay"
+     },
+     {
+      "eid": "E3",
+      "record_id": "LABOUR:11",
+      "label": "Bangladesh Labour Act, 2006 — s.11 Payment of unexpired vacation pay"
+     },
+     {
+      "eid": "E4",
+      "record_id": "LABOUR:118",
+      "label": "Bangladesh Labour Act, 2006 — s.118 Holiday"
+     },
+     {
+      "eid": "E5",
+      "record_id": "LABOUR:14",
+      "label": "Bangladesh Labour Act, 2006 — s.14 In some cases, \"one year\", \"six months\" and \"wages\" are counted."
+     },
+     {
+      "eid": "E6",
+      "record_id": "LABOUR:103",
+      "label": "Bangladesh Labour Act, 2006 — s.103 Weekend"
+     },
+     {
+      "eid": "E7",
+      "record_id": "LABOUR:353",
+      "label": "Bangladesh Labour Act, 2006 — s.353 Repeal and savings"
+     },
+     {
+      "eid": "E8",
+      "record_id": "LABOUR:152",
+      "label": "Bangladesh Labour Act, 2006 — s.152 Wage calculation method"
+     }
+    ],
+    "retrieved_rids": [
+     "LABOUR:117",
+     "LABOUR:119",
+     "LABOUR:118",
+     "LABOUR:11",
+     "LABOUR:14",
+     "LABOUR:103",
+     "LABOUR:101",
+     "LABOUR:115",
+     "LABOUR:104",
+     "LABOUR:353",
+     "LABOUR:152",
+     "LABOUR:293",
+     "LABOUR:2",
+     "LABOUR:120#2",
+     "LABOUR:180",
+     "LABOUR:231",
+     "LABOUR:233",
+     "LABOUR:275",
+     "LABOUR:305#2",
+     "LABOUR:344"
+    ],
+    "trust_score": 1.0,
+    "verifier_decision": "accept",
+    "verifier_feedback": "",
+    "retrieval_iter": 0,
+    "regen_iter": 1,
+    "latency_sec": 127.14,
+    "error": null
+   }
+  }
+ }
+}

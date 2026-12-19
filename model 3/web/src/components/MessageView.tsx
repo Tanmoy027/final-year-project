@@ -8,6 +8,7 @@ import {
   ChevronDown,
   CircleHelp,
   Copy,
+  ExternalLink,
   History,
   Loader2,
   MessageSquareText,
@@ -18,6 +19,7 @@ import { useApp } from "../context";
 import { format } from "../i18n";
 import type { Citation, MemoryUsage, Message, Stage } from "../types";
 import { LogoMark } from "./Logo";
+import { officialSources } from "../officialSources";
 
 const BANGLA = /[ঀ-৿]/;
 
@@ -167,7 +169,7 @@ export function UserBubble({ message }: { message: Message }) {
 }
 
 export function AssistantMessage({ message, onCite }: { message: Message; onCite: (c: Citation) => void }) {
-  const { t } = useApp();
+  const { t, lang } = useApp();
   const [copied, setCopied] = useState(false);
   const [showSteps, setShowSteps] = useState(false);
   const [showUncited, setShowUncited] = useState(false);
@@ -269,6 +271,23 @@ export function AssistantMessage({ message, onCite }: { message: Message; onCite
                 </button>
               ))}
             </div>
+            {officialSources(shownSources).length > 0 && (
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 pt-0.5 text-xs">
+                <span className="text-zinc-500">{t.verifyOn}:</span>
+                {officialSources(shownSources).map((s) => (
+                  <a
+                    key={s.code}
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`inline-flex items-center gap-1 text-brand-700 hover:underline dark:text-brand-500 ${lang === "bn" ? "bn" : ""}`}
+                  >
+                    {lang === "bn" ? s.bn : s.en}
+                    <ExternalLink className="size-3" />
+                  </a>
+                ))}
+              </div>
+            )}
             {hiddenSources.length > 0 && (
               <button
                 onClick={() => setShowUncited((s) => !s)}

@@ -133,9 +133,9 @@ def verifier(state: AgentState) -> dict[str, Any]:
             cited_evidence = [ev for ev in ledger if ev.eid in valid_eids]
             evidence_parts = []
             for ev in cited_evidence:
-                evidence_parts.append(f"Official ({ev.orig_lang}): {ev.text_orig[:400]}")
+                evidence_parts.append(f"Official ({ev.orig_lang}): {ev.text_orig}")
                 if ev.text_trans:
-                    evidence_parts.append(f"Translation: {ev.text_trans[:400]}")
+                    evidence_parts.append(f"Translation: {ev.text_trans}")
             evidence_text = "\n".join(evidence_parts)
 
             prompt_path = Path(__file__).resolve().parent.parent / "prompts" / "claim_check.md"

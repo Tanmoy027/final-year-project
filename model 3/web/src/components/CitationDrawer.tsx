@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
-import { AlertTriangle, X } from "lucide-react";
+import { AlertTriangle, ExternalLink, X } from "lucide-react";
 import { useApp } from "../context";
 import type { Citation } from "../types";
+import { format } from "../i18n";
+import { officialSource, sectionRef } from "../officialSources";
 
 function riskLevel(risk: number | undefined): "low" | "medium" | "high" {
   if (risk === undefined || risk === null) return "low";
@@ -31,6 +33,8 @@ export default function CitationDrawer({ citation, onClose }: { citation: Citati
   const level = riskLevel(citation.translation_risk);
   const title = lang === "bn" && citation.law_bn ? citation.law_bn : citation.law;
   const isBangla = (view === "orig" && citation.orig_lang === "bn") || (view === "trans" && citation.orig_lang === "en");
+  const source = officialSource(citation);
+  const sec = sectionRef(citation);
   const riskLabel = level === "high" ? t.riskHigh : level === "medium" ? t.riskMedium : t.riskLow;
   const riskClass =
     level === "high"
@@ -55,6 +59,25 @@ export default function CitationDrawer({ citation, onClose }: { citation: Citati
             <X className="size-5" />
           </button>
         </div>
+
+        {source && (
+          <a
+            href={source.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mx-4 mt-3 flex items-start gap-2 rounded-lg border border-brand-500/40 bg-brand-50/60 p-2.5 text-sm hover:bg-brand-50 dark:bg-brand-800/20 dark:hover:bg-brand-800/30"
+          >
+            <ExternalLink className="mt-0.5 size-4 shrink-0 text-brand-700 dark:text-brand-500" />
+            <span className="min-w-0">
+              <span className="block font-medium text-brand-700 dark:text-brand-500">{t.verifyOfficial}</span>
+              <span className={`block text-xs text-zinc-600 dark:text-zinc-400 ${lang === "bn" ? "bn" : ""}`}>
+                {sec
+                  ? format(t.verifyHint, { act: lang === "bn" ? source.bn : source.en, sec })
+                  : format(t.verifyHintNoSec, { act: lang === "bn" ? source.bn : source.en })}
+              </span>
+            </span>
+          </a>
+        )}
 
         <div className="flex items-center justify-between gap-2 px-4 pt-3">
           {hasTrans ? (

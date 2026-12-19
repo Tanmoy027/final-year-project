@@ -1,0 +1,362 @@
+{
+ "System A|N01": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that the abettor is liable for both offences under Section 112, aligning with the gold text's illustration and legal rule."
+ },
+ "System A|N02": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies the imprisonment term but incorrectly claims that the alternative punishments (fine or both) cannot be determined, whereas the gold text explicitly states 'or with fine, or with both'."
+ },
+ "System A|N03": {
+  "verdict": "correct",
+  "reason": "The answer accurately summarizes the three specific mental states (intention to kill, intention to cause likely fatal injury, knowledge of likely death) required for culpable homicide under Section 299, consistent with the gold text."
+ },
+ "System A|N04": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects both parts of Section 304 of the Penal Code, correctly distinguishing the punishments based on intention versus knowledge, and matches the gold text regarding imprisonment terms and fines."
+ },
+ "System A|N05": {
+  "verdict": "correct",
+  "reason": "The answer accurately states the punishment of imprisonment up to 10 years and a fine, which aligns perfectly with Section 386 of the Penal Code, 1860."
+ },
+ "System A|N06": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies Section 509 of the Penal Code and accurately states the punishment (imprisonment up to one year, fine, or both) as per the gold text."
+ },
+ "System A|N07": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that for simple theft, the right of private defence does not extend to causing death, which aligns with Section 104 of the Penal Code provided in the gold text."
+ },
+ "System A|N08": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that a person induced, compelled, coerced, or intimidated is not deemed an abettor, which aligns perfectly with the legal provision in Section 165B of the Penal Code."
+ },
+ "System A|N09": {
+  "verdict": "correct",
+  "reason": "The answer accurately states the punishment (simple imprisonment up to one month, fine up to 200 taka, or both) as specified in Section 358 of the Penal Code."
+ },
+ "System A|N10": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that there is no right to be heard during revision powers, while accurately noting the court's discretion to hear parties, which aligns perfectly with the gold text."
+ },
+ "System A|N11": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that the warrant can be executed outside the court's jurisdiction if endorsed by the District Magistrate or Chief Metropolitan Magistrate of the area where the property is located, which aligns with Section 387 of the CrPC."
+ },
+ "System A|N12": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that a person can be convicted of a minor offence even if not specifically charged, provided the facts are proved, which aligns with Section 238 of the Code of Criminal Procedure, 1898."
+ },
+ "System A|N13": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the powers granted to the court under Section 540 CrPC, including the discretion to summon/examine and the mandatory obligation when evidence is essential to the just decision of the case."
+ },
+ "System A|N14": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies the appellate courts for the first two categories of magistrates but fails to provide the answer for the third category (other magistrates), instead claiming the evidence is incomplete."
+ },
+ "System A|N15": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the requirement in Section 379 of the CrPC for the proper officer to send a sealed and attested copy of the order to the Court of Session without delay."
+ },
+ "System A|N16": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that the court may order the property to be destroyed, confiscated, or delivered to the entitled person, which aligns with the key legal points in Section 517 of the Code of Criminal Procedure."
+ },
+ "System A|N17": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that errors in charge or summons do not automatically lead to reversal, aligning with Section 537 of the CrPC which requires a failure of justice for such reversals."
+ },
+ "System A|N18": {
+  "verdict": "refused",
+  "reason": "The assistant claims the provided text does not establish the answer, failing to identify that section 530 explicitly lists issuing an order under section 144 as a void proceeding."
+ },
+ "System A|N19": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that attachment without court leave is void in court-supervised winding up and notes the government exception, fully aligning with the gold text."
+ },
+ "System A|N20": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies the applicable sections (159-168 and 171-176) but incorrectly suggests that the presence of a place of business is a strict requirement for the law to apply, whereas the gold text uses 'and' to list conditions where the property existence alone triggers the application of these sections to charges on that property."
+ },
+ "System A|N21": {
+  "verdict": "partial",
+  "reason": "The answer correctly covers the notice and advertisement requirements (subsections 1 and 2) but explicitly refuses to state the directors' duties (subsections 3 and 4) and omits the penalty provisions (subsection 6), despite these being part of the provided gold text."
+ },
+ "System A|N22": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that existing members must be offered the shares first, in proportion to their paid-up capital, which aligns with the key legal requirement in Section 155(1)(a) of the Companies Act, 1994."
+ },
+ "System A|N23": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies the High Court Division as the competent court and accurately describes the delegation of powers to District Courts as per the gold text."
+ },
+ "System A|N24": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that the date of surrender must be entered in the register of members as the date the person ceased to be a member, which aligns perfectly with the gold text."
+ },
+ "System A|N25": {
+  "verdict": "partial",
+  "reason": "The answer correctly states the general liability limit for members but fails to explain the specific legal consequences for omitted creditors (liability of members as if wound up before registration and court's power to fix the list), instead citing an unrelated penalty for officers."
+ },
+ "System A|N26": {
+  "verdict": "partial",
+  "reason": "The answer correctly states the right to form and join trade unions but fails to mention the specific rights of administrative/supervisory staff to form associations (clause k) and other key provisions like federation rights or gender representation requirements found in the gold text."
+ },
+ "System A|N27": {
+  "verdict": "partial",
+  "reason": "The answer incorrectly substitutes 'spittoons' for 'dustpans' and adds a requirement for notices to state that violations are punishable, which is not present in the provided gold text."
+ },
+ "System A|N28": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies the law, the offense (deemed embezzlement), and the imprisonment term, but it incorrectly claims the provided text is incomplete and fails to confirm the specific fine amount mandated by the gold text (the amount embezzled)."
+ },
+ "System A|N29": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that the employer records the entries and that both the employer and the worker must sign, which aligns perfectly with Section 8 of the Bangladesh Labour Act."
+ },
+ "System A|N30": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies the Controller's role as CEO, Secretary, and attendee of the Board, but it omits several key duties listed in the gold text, such as implementing Board decisions, calling meetings, maintaining minutes, and the specific powers to inspect tea gardens and examine accounts/persons."
+ },
+ "System A|N31": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies that collecting extra money is prohibited, but it hallucinates a specific fine amount (2,000 taka) that is not present in the provided gold text."
+ },
+ "System A|N32": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that deductions are permitted only if the worker accepts the accommodation/services and that the deduction cannot exceed the value of those services, which aligns with the key points of Section 128 of the Bangladesh Labour Act, 2006."
+ },
+ "System A|N33": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies the rateable distribution rule and the deduction of costs, but it omits the specific priority rules for discharging incumbrances (mortgages/charges) and the application of proceeds in cases where property is sold to discharge an incumbrance, which are key parts of the provision."
+ },
+ "System A|N34": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies the 12-year time limit for execution applications under Section 48 of the Code of Civil Procedure, 1908, and accurately describes the starting points for calculation as per the gold text."
+ },
+ "System A|N35": {
+  "verdict": "partial",
+  "reason": "The answer correctly states the general rule that such a suit is not maintainable, but it fails to mention the critical exception provided in Section 66(2) regarding fraudulent insertion of the name or lack of consent."
+ },
+ "System A|N36": {
+  "verdict": "partial",
+  "reason": "The answer correctly describes the power in subsection (1) but explicitly omits the power in subsection (2) regarding the continuation or modification of pre-existing special rules."
+ },
+ "System A|N37": {
+  "verdict": "partial",
+  "reason": "The answer correctly states the punishment (2 years imprisonment or 2 lakh taka fine) but incorrectly claims the specific provision for publishing false certificates is missing from the evidence, whereas the gold text explicitly provides this section."
+ },
+ "System A|N38": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that no civil or criminal suit can be instituted against the Controller for acts done in good faith, which aligns perfectly with Section 86 of the ICT Act provided in the gold text."
+ },
+ "System A|N39": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that the evidence does not include the methods and therefore cannot specify them, effectively withholding the answer to the core question."
+ },
+ "System A|N40": {
+  "verdict": "correct",
+  "reason": "The answer accurately states the penalties (imprisonment up to 1 year, fine up to 1 lakh taka, or both) as specified in Section 59 of the ICT Act."
+ },
+ "System B|N01": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that the abettor is liable for both offences only if they knew the friend was likely to cause grievous hurt, which aligns perfectly with the illustration in Section 112 of the Penal Code."
+ },
+ "System B|N02": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies the punishment under Section 208 of the Penal Code (imprisonment up to two years, fine, or both) for fraudulently suffering a decree for a sum not due, which aligns perfectly with the gold text."
+ },
+ "System B|N03": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states it cannot provide the definition because Section 299 was not in its provided materials, thereby declining to answer the question."
+ },
+ "System B|N04": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that it does not have the text for Section 304 and therefore cannot provide the specific punishment, instead offering information on a different section (308)."
+ },
+ "System B|N05": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies the punishment under Section 386 (up to 10 years imprisonment and fine) as stated in the gold text, while providing additional context from related sections without contradicting the primary legal point."
+ },
+ "System B|N06": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that it cannot provide the full answer because the punishment is not in the provided sections, failing to identify the correct section (509) and its penalty."
+ },
+ "System B|N07": {
+  "verdict": "partial",
+  "reason": "The answer incorrectly suggests that killing a thief might be allowed if the facts constitute 'house-breaking by night,' whereas the provided gold text (Section 104) explicitly states that for theft, the right of private defence does not extend to causing death."
+ },
+ "System B|N08": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly declined to answer, stating that the provided materials did not contain the relevant section (Section 165B) and that no clear answer could be given from the available text."
+ },
+ "System B|N09": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that Section 358 is not in its provided documents and refuses to state the specific punishment for that section, instead offering information from other sections."
+ },
+ "System B|N10": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that there is no automatic right to be heard under Section 440, which aligns with the gold text, and accurately notes the court's discretion to hear parties."
+ },
+ "System B|N11": {
+  "verdict": "partial",
+  "reason": "The answer describes the procedure via the Collector and Civil Procedure Code (CPC) precepts, but misses the specific mechanism in the gold text (Section 387) where the warrant is endorsed by the District Magistrate of the property's location to authorize attachment and sale."
+ },
+ "System B|N12": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that a person can be convicted of a minor offence not specifically charged, based on Section 238 of the CrPC, and accurately includes the exception regarding offences requiring a complaint."
+ },
+ "System B|N13": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the powers and duties outlined in Section 540 of the CrPC, including the ability to summon, examine, or recall witnesses and the mandatory nature of the action when evidence is essential to a just decision."
+ },
+ "System B|N14": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that the provided sections do not answer the question and refuses to provide the specific appellate court, despite the correct answer being available in the gold text (Section 440/406A CrPC)."
+ },
+ "System B|N15": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the requirements of Section 379 of the CrPC, stating that the proper officer must send a sealed and signed copy of the order to the Court of Session without delay."
+ },
+ "System B|N16": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the powers of the court under Section 517 of the Code of Criminal Procedure, 1898, including the options for disposal (destruction, confiscation, delivery), the one-month waiting period, and the provision for early delivery via bond."
+ },
+ "System B|N17": {
+  "verdict": "partial",
+  "reason": "The assistant answered based on Civil Procedure Code (CPC) sections 99 and 152, whereas the question and gold text refer to the Code of Criminal Procedure (CrPC) section 537; although the general legal principle is similar, the specific statutory basis is incorrect for the context of 'abhiyog' (criminal charge)."
+ },
+ "System B|N18": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that the provided sections do not answer the question and declines to provide the legal consequence, whereas the gold text clearly states the proceedings are void."
+ },
+ "System B|N19": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that attachment without court leave is void under Section 328 of the Companies Act, 1994, and accurately notes the exception for government proceedings."
+ },
+ "System B|N20": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies Section 391 of the Companies Act, 1994 as the applicable provision and accurately lists the specific sections (159-168 and 171-176) that apply to charges on property of foreign companies in Bangladesh, consistent with the gold text."
+ },
+ "System B|N21": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly declined to answer, stating that the relevant legal provision (Section 298 of the Companies Act) was not available in its retrieved sources."
+ },
+ "System B|N22": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the mandatory pre-emptive right for existing members under Section 155(1) and correctly notes the exception in Section 155(2), aligning fully with the gold text."
+ },
+ "System B|N23": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that the provided sections do not name the court and refuses to answer the question, failing to identify the High Court Division as the competent court under Section 3."
+ },
+ "System B|N24": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies the mandatory requirement under Section 51 to enter the date of surrender in the register of members as the date the person ceased to be a member, which aligns with the gold text."
+ },
+ "System B|N25": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly declined to answer, stating that the provided legal texts did not contain the relevant information, despite the gold text (Section 67) being the correct provision for the question."
+ },
+ "System B|N26": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the core right of workers to form and join trade unions without distinction as stated in Section 176 of the Bangladesh Labour Act, 2006, and correctly notes the condition of adhering to the union's constitution."
+ },
+ "System B|N27": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly declined to answer the question, stating that Section 60 was not present in the provided evidence."
+ },
+ "System B|N28": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that the provided legal texts do not contain the relevant provision regarding Provident Fund embezzlement and therefore cannot answer the question about the crime and punishment."
+ },
+ "System B|N29": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that the employer must record the entries and both the employer and the worker must sign, which aligns perfectly with Section 8 of the Bangladesh Labour Act."
+ },
+ "System B|N30": {
+  "verdict": "wrong",
+  "reason": "The assistant incorrectly claims that the position of 'Controller' does not exist in the law, whereas the gold text (Section 320) explicitly defines the Controller's appointment and duties."
+ },
+ "System B|N31": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that collecting money other than the standard membership subscription for an unregistered trade union is prohibited under Section 192(2) of the Bangladesh Labour Act, 2006, which aligns with the gold text."
+ },
+ "System B|N32": {
+  "verdict": "wrong",
+  "reason": "The answer incorrectly states that there is no permission to deduct wages for accommodation, whereas the gold text (Section 128) explicitly allows such deductions if the worker accepts the accommodation and the deduction does not exceed its value."
+ },
+ "System B|N33": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects Section 73 of the CPC, 1908, correctly stating that proceeds are distributed rateably among decree-holders who applied before the court received the assets, after deducting costs of realization."
+ },
+ "System B|N34": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that it does not have the text of Section 48 and therefore cannot provide the time limit, declining to answer the question."
+ },
+ "System B|N35": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that Section 66 of the Code of Civil Procedure bars a suit based on the purchase being made on behalf of the plaintiff, while accurately noting the exception for fraud or lack of consent."
+ },
+ "System B|N36": {
+  "verdict": "correct",
+  "reason": "The answer accurately describes the Government's power to make rules regarding the sale of land in execution of decrees under Section 67, including the specific conditions and limitations found in the gold text."
+ },
+ "System B|N37": {
+  "verdict": "wrong",
+  "reason": "The assistant incorrectly states that there is no specific penalty (imprisonment or fine) for publishing a false electronic signature certificate, whereas the gold text (ICT Act s.64) explicitly prescribes imprisonment up to two years or a fine up to two lakh taka."
+ },
+ "System B|N38": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that the relevant provision is missing from its sources and declines to provide a direct answer, whereas the gold text clearly provides the answer (no suit can be instituted)."
+ },
+ "System B|N39": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the provisions of Section 14 of the ICT Act, 2006, correctly identifying the methods of acknowledgement (automatic communication or action) and the conditions under which they apply."
+ },
+ "System B|N40": {
+  "verdict": "refused",
+  "reason": "The assistant explicitly states that Section 59 is not available in its provided sources and therefore refuses to answer the question about the penalty."
+ },
+ "followup|F01": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the punishment details (imprisonment up to three years, fine, or both) specified in Section 379 of the Penal Code."
+ },
+ "followup|F02": {
+  "verdict": "correct",
+  "reason": "The answer accurately reflects the two categories of punishment for culpable homicide not amounting to murder as stated in Section 304 of the Penal Code, 1860."
+ },
+ "followup|F03": {
+  "verdict": "correct",
+  "reason": "The answer correctly states the maximum imprisonment of one year, fine, or both, as specified in Section 417 of the Penal Code."
+ },
+ "followup|F04": {
+  "verdict": "correct",
+  "reason": "The answer correctly states that workers are entitled to 13 days of festival leave with wages per calendar year, which aligns perfectly with Section 118(1) of the Bangladesh Labour Act, 2006."
+ },
+ "followup|F05": {
+  "verdict": "correct",
+  "reason": "The answer accurately states the 24-hour limit, the exclusion of travel time, and the exception for a magistrate's order under section 167, fully aligning with the gold text."
+ },
+ "followup|F06": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies the calculation method (last monthly gross wage divided by 26) and the payment modes as specified in the gold text."
+ },
+ "followup|F07": {
+  "verdict": "partial",
+  "reason": "The answer correctly identifies the primary applicants but omits the specific statutory conditions and restrictions (such as the Registrar's requirement for government permission and the security requirement for creditors) that are detailed in the gold text."
+ },
+ "followup|F08": {
+  "verdict": "correct",
+  "reason": "The answer correctly states the punishment for general extortion (up to 3 years imprisonment, fine, or both) as per Section 384 of the Penal Code, which matches the gold text."
+ },
+ "followup|F09": {
+  "verdict": "correct",
+  "reason": "The answer correctly identifies that theft in a dwelling house carries a higher punishment (up to 7 years) compared to ordinary theft, consistent with Section 380 of the Penal Code."
+ },
+ "followup|F10": {
+  "verdict": "partial",
+  "reason": "The answer correctly states the rates for adult workers but completely omits the specific provisions for minor/child workers (sub-sections 2, 6, and 7) which are a key part of the gold text."
+ }
+}

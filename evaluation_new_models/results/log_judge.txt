@@ -1,0 +1,91 @@
+System A|N01 correct - The answer correctly identifies that the abettor is liable for both offences under Section
+System A|N02 partial - The answer correctly identifies the imprisonment term but incorrectly claims that the alte
+System A|N03 correct - The answer accurately summarizes the three specific mental states (intention to kill, inte
+System A|N04 correct - The answer accurately reflects both parts of Section 304 of the Penal Code, correctly dist
+System A|N05 correct - The answer accurately states the punishment of imprisonment up to 10 years and a fine, whi
+System A|N06 correct - The answer correctly identifies Section 509 of the Penal Code and accurately states the pu
+System A|N07 correct - The answer correctly states that for simple theft, the right of private defence does not e
+System A|N08 correct - The answer correctly states that a person induced, compelled, coerced, or intimidated is n
+System A|N09 correct - The answer accurately states the punishment (simple imprisonment up to one month, fine up 
+System A|N10 correct - The answer correctly states that there is no right to be heard during revision powers, whi
+System A|N11 correct - The answer correctly identifies that the warrant can be executed outside the court's juris
+System A|N12 correct - The answer correctly states that a person can be convicted of a minor offence even if not 
+System A|N13 correct - The answer accurately reflects the powers granted to the court under Section 540 CrPC, inc
+System A|N14 partial - The answer correctly identifies the appellate courts for the first two categories of magis
+System A|N15 correct - The answer accurately reflects the requirement in Section 379 of the CrPC for the proper o
+System A|N16 correct - The answer correctly identifies that the court may order the property to be destroyed, con
+System A|N17 correct - The answer correctly states that errors in charge or summons do not automatically lead to 
+System A|N18 refused - The assistant claims the provided text does not establish the answer, failing to identify 
+System A|N19 correct - The answer correctly states that attachment without court leave is void in court-supervise
+System A|N20 partial - The answer correctly identifies the applicable sections (159-168 and 171-176) but incorrec
+System A|N21 partial - The answer correctly covers the notice and advertisement requirements (subsections 1 and 2
+System A|N22 correct - The answer correctly identifies that existing members must be offered the shares first, in
+System A|N23 correct - The answer correctly identifies the High Court Division as the competent court and accurat
+System A|N24 correct - The answer correctly states that the date of surrender must be entered in the register of 
+System A|N25 partial - The answer correctly states the general liability limit for members but fails to explain t
+System A|N26 partial - The answer correctly states the right to form and join trade unions but fails to mention t
+System A|N27 partial - The answer incorrectly substitutes 'spittoons' for 'dustpans' and adds a requirement for n
+System A|N28 partial - The answer correctly identifies the law, the offense (deemed embezzlement), and the impris
+System A|N29 correct - The answer correctly identifies that the employer records the entries and that both the em
+System A|N30 partial - The answer correctly identifies the Controller's role as CEO, Secretary, and attendee of t
+System A|N31 partial - The answer correctly identifies that collecting extra money is prohibited, but it hallucin
+System A|N32 correct - The answer correctly identifies that deductions are permitted only if the worker accepts t
+System A|N33 partial - The answer correctly identifies the rateable distribution rule and the deduction of costs,
+System A|N34 correct - The answer correctly identifies the 12-year time limit for execution applications under Se
+System A|N35 partial - The answer correctly states the general rule that such a suit is not maintainable, but it 
+System A|N36 partial - The answer correctly describes the power in subsection (1) but explicitly omits the power 
+System A|N37 partial - The answer correctly states the punishment (2 years imprisonment or 2 lakh taka fine) but 
+System A|N38 correct - The answer correctly states that no civil or criminal suit can be instituted against the C
+System A|N39 refused - The assistant explicitly states that the evidence does not include the methods and therefo
+System A|N40 correct - The answer accurately states the penalties (imprisonment up to 1 year, fine up to 1 lakh t
+System B|N01 correct - The answer correctly identifies that the abettor is liable for both offences only if they 
+System B|N02 correct - The answer correctly identifies the punishment under Section 208 of the Penal Code (impris
+System B|N03 refused - The assistant explicitly states it cannot provide the definition because Section 299 was n
+System B|N04 refused - The assistant explicitly states that it does not have the text for Section 304 and therefo
+System B|N05 correct - The answer correctly identifies the punishment under Section 386 (up to 10 years imprisonm
+System B|N06 refused - The assistant explicitly states that it cannot provide the full answer because the punishm
+System B|N07 partial - The answer incorrectly suggests that killing a thief might be allowed if the facts constit
+System B|N08 refused - The assistant explicitly declined to answer, stating that the provided materials did not c
+System B|N09 refused - The assistant explicitly states that Section 358 is not in its provided documents and refu
+System B|N10 correct - The answer correctly states that there is no automatic right to be heard under Section 440
+System B|N11 partial - The answer describes the procedure via the Collector and Civil Procedure Code (CPC) precep
+System B|N12 correct - The answer correctly states that a person can be convicted of a minor offence not specific
+System B|N13 correct - The answer accurately reflects the powers and duties outlined in Section 540 of the CrPC, 
+System B|N14 refused - The assistant explicitly states that the provided sections do not answer the question and 
+System B|N15 correct - The answer accurately reflects the requirements of Section 379 of the CrPC, stating that t
+System B|N16 correct - The answer accurately reflects the powers of the court under Section 517 of the Code of Cr
+System B|N17 partial - The assistant answered based on Civil Procedure Code (CPC) sections 99 and 152, whereas th
+System B|N18 refused - The assistant explicitly states that the provided sections do not answer the question and 
+System B|N19 correct - The answer correctly states that attachment without court leave is void under Section 328 
+System B|N20 correct - The answer correctly identifies Section 391 of the Companies Act, 1994 as the applicable p
+System B|N21 refused - The assistant explicitly declined to answer, stating that the relevant legal provision (Se
+System B|N22 correct - The answer accurately reflects the mandatory pre-emptive right for existing members under 
+System B|N23 refused - The assistant explicitly states that the provided sections do not name the court and refus
+System B|N24 correct - The answer correctly identifies the mandatory requirement under Section 51 to enter the da
+System B|N25 refused - The assistant explicitly declined to answer, stating that the provided legal texts did not
+System B|N26 correct - The answer accurately reflects the core right of workers to form and join trade unions wit
+System B|N27 refused - The assistant explicitly declined to answer the question, stating that Section 60 was not 
+System B|N28 refused - The assistant explicitly states that the provided legal texts do not contain the relevant 
+System B|N29 correct - The answer correctly identifies that the employer must record the entries and both the emp
+System B|N30 wrong - The assistant incorrectly claims that the position of 'Controller' does not exist in the l
+System B|N31 correct - The answer correctly identifies that collecting money other than the standard membership s
+System B|N32 wrong - The answer incorrectly states that there is no permission to deduct wages for accommodatio
+System B|N33 correct - The answer accurately reflects Section 73 of the CPC, 1908, correctly stating that proceed
+System B|N34 refused - The assistant explicitly states that it does not have the text of Section 48 and therefore
+System B|N35 correct - The answer correctly identifies that Section 66 of the Code of Civil Procedure bars a suit
+System B|N36 correct - The answer accurately describes the Government's power to make rules regarding the sale of
+System B|N37 wrong - The assistant incorrectly states that there is no specific penalty (imprisonment or fine) 
+System B|N38 refused - The assistant explicitly states that the relevant provision is missing from its sources an
+System B|N39 correct - The answer accurately reflects the provisions of Section 14 of the ICT Act, 2006, correctl
+System B|N40 refused - The assistant explicitly states that Section 59 is not available in its provided sources a
+followup|F01 correct - The answer accurately reflects the punishment details (imprisonment up to three years, fin
+followup|F02 correct - The answer accurately reflects the two categories of punishment for culpable homicide not 
+followup|F03 correct - The answer correctly states the maximum imprisonment of one year, fine, or both, as specif
+followup|F04 correct - The answer correctly states that workers are entitled to 13 days of festival leave with wa
+followup|F05 correct - The answer accurately states the 24-hour limit, the exclusion of travel time, and the exce
+followup|F06 correct - The answer correctly identifies the calculation method (last monthly gross wage divided by
+followup|F07 partial - The answer correctly identifies the primary applicants but omits the specific statutory co
+followup|F08 correct - The answer correctly states the punishment for general extortion (up to 3 years imprisonme
+followup|F09 correct - The answer correctly identifies that theft in a dwelling house carries a higher punishment
+followup|F10 partial - The answer correctly states the rates for adult workers but completely omits the specific 
+judged 90

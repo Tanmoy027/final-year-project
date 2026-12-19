@@ -1,0 +1,230 @@
+﻿=====================================================================
+  BDLegalRAG - HOW TO SET UP AND RUN THE TWO SYSTEMS
+  Bilingual (Bangla / English) Legal Question Answering for Bangladesh
+=====================================================================
+
+The project has two systems that answer questions about 7 Bangladeshi
+laws (Constitution, Penal Code, CrPC, CPC, Companies Act, Labour Act,
+ICT Act):
+
+  System A (BDLegalRAG)    folder:  model 3
+     Agent pipeline with a verifier and trust gate.
+     Web app with sign-in, chat history and memory.
+
+  System B (Adversarial)   folder:  model 2\legal-ai
+     Two advocate agents argue, a judge agent gives the final answer.
+     Simple web dashboard.
+
+Both systems use the same dataset (2,389 sections) and call online
+language models through the Tokens.bd API.
+
+
+---------------------------------------------------------------------
+ 1. WHAT YOU NEED
+---------------------------------------------------------------------
+
+  - Windows 10 or 11
+  - Python 3.11 or newer        https://www.python.org/downloads/
+    (tick "Add Python to PATH" when installing)
+  - Node.js (only needed if System A's web page must be rebuilt)
+                                https://nodejs.org
+  - Internet connection
+  - A Tokens.bd API key with balance (https://tokens.bd)
+
+  Check that Python works. Open PowerShell and type:
+
+      python --version
+
+  All commands below are typed in PowerShell.
+
+
+---------------------------------------------------------------------
+ 2. ADD YOUR API KEY (BOTH SYSTEMS)
+---------------------------------------------------------------------
+
+  Each system reads its settings from a file named  .env  in its
+  folder. Open the file with Notepad and put your own key after
+  TOKENS_API_KEY= (no spaces, no quotes). Never share this file.
+
+  System A:  model 3\.env
+     (if it does not exist, copy .env.example and rename it to .env)
+
+      TOKENS_API_KEY=your_key_here
+      TOKENS_BASE_URL=https://tokens.bd/v1
+      LLM_PROVIDER=tokens
+      QUERY_ANALYST_MODEL=z-ai/glm-5.3-flash
+      REASONER_MODEL=deepseek-ai/deepseek-v4.1-flash-1017
+      JUDGE_MODEL=minimax-m3.1-flash
+
+  System B:  model 2\legal-ai\.env
+
+      TOKENS_API_KEY=your_key_here
+      TOKENS_BASE_URL=https://tokens.bd/v1
+      LLM_PROVIDER=tokens
+      ADVOCATE_A_MODEL=z-ai/glm-5.3-flash
+      ADVOCATE_B_MODEL=minimax-m3.1-flash
+      JUDGE_MODEL=deepseek-ai/deepseek-v4.1-flash-1017
+
+
+---------------------------------------------------------------------
+ 3. SYSTEM A - SETUP (do this once)
+---------------------------------------------------------------------
+
+  Step 1. Go to the folder:
+
+      cd "E:\uni project final version\model 3"
+
+  Step 2. Create a virtual environment and install the packages.
+          (Skip this step if the "venv" folder already exists.)
+
+      python -m venv venv
+      venv\Scripts\python.exe -m pip install -e .[dev]
+
+  Step 3. The search indexes are already built (folders "indexes"
+          and "data\processed"). Rebuild them ONLY if you change the
+          dataset. Run these in order:
+
+      venv\Scripts\python.exe -m bdlegal.data.load
+      venv\Scripts\python.exe -m bdlegal.data.chunk
+      venv\Scripts\python.exe -m bdlegal.data.translation_risk
+      venv\Scripts\python.exe -m bdlegal.data.refs
+      venv\Scripts\python.exe -m bdlegal.retrieval.bm25 --build
+      venv\Scripts\python.exe -m bdlegal.retrieval.dense --build
+      venv\Scripts\python.exe -m bdlegal.graph.build
+
+      Note: the "dense" step downloads the BGE-M3 embedding model
+      (about 2 GB) the first time.
+
+
+---------------------------------------------------------------------
+ 4. SYSTEM A - RUN
+---------------------------------------------------------------------
+
+      cd "E:\uni project final version\model 3"
+      $env:PORT = "8080"
+      venv\Scripts\python.exe run_webapp.py
+
+  Wait for:  BDLegalRAG is starting at http://127.0.0.1:8080
+  Then open this address in your browser:
+
+      http://127.0.0.1:8080
+
+  - Create an account (any name, email and password), then sign in.
+  - Type a question in English or Bangla and press Enter.
+  - The answer shows a "Verified" badge, a trust score and citation
+    chips. Click a chip to see the law text.
+  - If the evidence is not enough, the system withholds the answer
+    and says why. This is expected behaviour, not an error.
+
+  Command-line version (no browser):
+
+      venv\Scripts\python.exe -m bdlegal.app.cli "What is the punishment for theft under the Penal Code?"
+      venv\Scripts\python.exe -m bdlegal.app.cli --interactive
+
+  To stop the server: press Ctrl + C in the PowerShell window.
+
+
+---------------------------------------------------------------------
+ 5. SYSTEM B - SETUP (do this once)
+---------------------------------------------------------------------
+
+  Step 1. Go to the folder:
+
+      cd "E:\uni project final version\model 2\legal-ai"
+
+  Step 2. Install the packages:
+
+      python -m pip install -r requirements.txt
+
+  Step 3. The indexes are already in the "indexes" folder. Rebuild
+          them ONLY if you change the dataset (model 2\dataset\
+          all_laws.json):
+
+      python tools\hybrid_retriever.py
+
+
+---------------------------------------------------------------------
+ 6. SYSTEM B - RUN
+---------------------------------------------------------------------
+
+      cd "E:\uni project final version\model 2\legal-ai"
+      python -m uvicorn api.main:app --host 127.0.0.1 --port 8081
+
+  Wait for:  Uvicorn running on http://127.0.0.1:8081
+  Then open this address in your browser:
+
+      http://127.0.0.1:8081
+
+  - Type a question (English or Bangla) or pick an example.
+  - You will see Advocate A, Advocate B, the judge's verdict and the
+    verified sources.
+  - The FIRST question takes longer (about 30-60 s) because the
+    search index loads then. Later questions are faster.
+
+  To stop the server: press Ctrl + C in the PowerShell window.
+
+
+---------------------------------------------------------------------
+ 7. RUNNING BOTH AT THE SAME TIME
+---------------------------------------------------------------------
+
+  Open TWO PowerShell windows:
+
+      Window 1:  System A  ->  http://127.0.0.1:8080
+      Window 2:  System B  ->  http://127.0.0.1:8081
+
+  They use different ports, so they do not clash.
+
+
+---------------------------------------------------------------------
+ 8. SAMPLE QUESTIONS
+---------------------------------------------------------------------
+
+  System A:
+    What is the punishment for murder under the Penal Code?
+    (follow-up)  Is it bailable?
+    দণ্ডবিধির ৩০২ ধারায় কি শাস্তি?
+    What is the capital of France?   (out of scope - should refuse)
+
+  System B:
+    What is the punishment for murder?
+    What happens if a company cannot pay its debts?
+    দণ্ডবিধির ৩০২ ধারায় কি শাস্তি?
+
+
+---------------------------------------------------------------------
+ 9. COMMON PROBLEMS
+---------------------------------------------------------------------
+
+  "WinError 10013" / "access to a socket was forbidden"
+     Windows blocks some ports (for example 8000). Use 8080 for
+     System A and 8081 for System B, as shown above.
+
+  "Your plan doesn't include ..." / error 401 or 403
+     The API key is wrong, expired or has no balance. Check the key
+     in the .env file and your Tokens.bd wallet. Also make sure no
+     old TOKENS_API_KEY is saved in Windows Environment Variables.
+
+  "No module named ..."
+     The packages are not installed. Repeat the setup step for that
+     system (pip install ...).
+
+  "npm not found" (System A)
+     Install Node.js, or ignore it: the web page in model 3\web\dist
+     is already built.
+
+  The first run is slow
+     Embedding models are downloaded once (needs internet). Later
+     runs start much faster.
+
+  Port already in use
+     The server is already running in another window. Close it with
+     Ctrl + C, or use another port number.
+
+
+---------------------------------------------------------------------
+ NOTE
+---------------------------------------------------------------------
+  This system gives legal INFORMATION only, not legal advice.
+  Always consult a qualified lawyer for a real case.
+=====================================================================

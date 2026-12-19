@@ -1,0 +1,3277 @@
+{
+ "models": {
+  "QUERY_ANALYST_MODEL": "google/gemini-3.8-flash",
+  "REASONER_MODEL": "openai/gpt-6-luna",
+  "JUDGE_MODEL": "deepseek/deepseek-v4.1-flash-1214"
+ },
+ "results": {
+  "N01": {
+   "ok": true,
+   "query": "A man urged his friend to resist a public servant who was seizing goods, and while resisting, the friend also badly injured the officer. Can the man who urged him be punished for both offences?",
+   "decision": "accept",
+   "answer_text": "Yes, but cumulatively only if the required conditions are proved. Section 112 provides that when the act for which the abettor is liable is committed in addition to the abetted act and forms a distinct offence, the abettor is punishable for each offence. [E1] The statutory illustration directly covers urging resistance to a public servant’s seizure and the resulting voluntary grievous hurt to the officer; the abettor is punishable for both offences if he knew that such grievous hurt was likely during the resistance. [E1] Liability for the additional act also depends on it being a probable consequence of the abetment and committed under its influence or in pursuance of it. [E2] The evidence does not establish whether the actual injury was legally grievous hurt or whether the man knew that such injury was likely, so those facts would need to be proved. [E1][E4]",
+   "standalone_query": "Can an abettor be held liable and punished cumulatively for both the abetted act of resisting a public servant and the resulting hurt/injury caused by the principal under the Penal Code, 1860?",
+   "plan_lang": "en",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:112#2",
+     "label": "The Penal Code, 1860 — s.112 Abettor when liable to cumulative punishment for act abetted and for act done"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:111#2",
+     "label": "The Penal Code, 1860 — s.111 Liability of abettor when one act abetted and different act done"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:110#2",
+     "label": "The Penal Code, 1860 — s.110 Punishment of abetment if person abetted does act with different intention from that of abettor"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:333",
+     "label": "The Penal Code, 1860 — s.333 Voluntarily causing grievous hurt to deter public servant from his duty"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:332",
+     "label": "The Penal Code, 1860 — s.332 Voluntarily causing hurt to deter public servant from his duty"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:109#2",
+     "label": "The Penal Code, 1860 — s.109 Punishment of abetment if the act abetted is committed in consequence and where no express provision is made for its punishment."
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:116#2",
+     "label": "The Penal Code, 1860 — s.116 Abetment of offence punishable with imprisonment- if offence be not committed; if abettor or person abetted be a public servant whose duty it is to prevent offence"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:120B",
+     "label": "The Penal Code, 1860 — s.120B Punishment of criminal conspiracy"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:112#2",
+    "PENAL:333",
+    "PENAL:332",
+    "PENAL:111#2",
+    "PENAL:116#2",
+    "PENAL:113#2",
+    "PENAL:189",
+    "PENAL:353",
+    "PENAL:190",
+    "PENAL:378",
+    "PENAL:110#2",
+    "PENAL:108#2",
+    "PENAL:114#2",
+    "PENAL:109#2",
+    "PENAL:115#2",
+    "PENAL:120B",
+    "PENAL:117#2",
+    "PENAL:152",
+    "PENAL:6#2",
+    "PENAL:7#2"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 74.72,
+   "error": null
+  },
+  "N02": {
+   "ok": true,
+   "query": "কেউ যদি প্রতারণা করে নিজের বিরুদ্ধে অপ্রাপ্য টাকার জন্য ডিক্রি জারি হতে দেয়, তার শাস্তি কী?",
+   "decision": "accept",
+   "answer_text": "প্রতারণা করে নিজের বিরুদ্ধে প্রাপ্য নয় এমন টাকার ডিক্রি জারি হতে দিলে, দুই বছর পর্যন্ত যেকোনো প্রকারের কারাদণ্ড, জরিমানা, অথবা উভয় দণ্ড হতে পারে। [E1]",
+   "standalone_query": "কেউ যদি প্রতারণা করে নিজের বিরুদ্ধে অপ্রাপ্য টাকার জন্য ডিক্রি জারি হতে দেয়, তার শাস্তি কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:208",
+     "label": "The Penal Code, 1860 — s.208 Fraudulently suffering decree for sum not due"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:210",
+     "label": "The Penal Code, 1860 — s.210 Fraudulently obtaining decree for sum not due"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:420",
+     "label": "The Penal Code, 1860 — s.420 Cheating and dishonestly inducing deliver of property"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:415",
+     "label": "The Penal Code, 1860 — s.415 Cheating"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:188",
+     "label": "The Penal Code, 1860 — s.188 Disobedience to order duly promulgated by public servant"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:422",
+     "label": "The Penal Code, 1860 — s.422 Dishonestly or fraudulently preventing debt being available for creditors"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:173",
+     "label": "The Penal Code, 1860 — s.173 Preventing service of summons or other proceeding or preventing publication thereof"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:329",
+     "label": "The Penal Code, 1860 — s.329 Voluntarily causing grievous hurt to extort property, or to constrain to an illegal act"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:208",
+    "PENAL:210",
+    "PENAL:420",
+    "PENAL:383",
+    "PENAL:477A",
+    "PENAL:418",
+    "PENAL:417",
+    "PENAL:173",
+    "PENAL:419",
+    "PENAL:263A",
+    "PENAL:415",
+    "PENAL:422",
+    "PENAL:206",
+    "PENAL:424",
+    "PENAL:423",
+    "PENAL:330",
+    "PENAL:188",
+    "PENAL:329",
+    "PENAL:327",
+    "PENAL:489E"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 16.18,
+   "error": null
+  },
+  "N03": {
+   "ok": true,
+   "query": "What is culpable homicide under Section 299 of the Penal Code?",
+   "decision": "accept",
+   "answer_text": "Under Section 299, culpable homicide is causing a person’s death by an act done:\n- with the intention of causing death;\n- with the intention of causing bodily injury likely to cause death; or\n- with knowledge that the act is likely to cause death. [E1]\n\nThe provision also states that accelerating the death of a person suffering from a disorder, disease, or bodily weakness is treated as causing that person’s death. [E1]",
+   "standalone_query": "What is culpable homicide under Section 299 of the Penal Code?",
+   "plan_lang": "en",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:299",
+     "label": "The Penal Code, 1860 — s.299 Culpable homicide"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:301",
+     "label": "The Penal Code, 1860 — s.301 Culpable homicide by causing death of person other than person whose death was intended"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:304A",
+     "label": "The Penal Code, 1860 — s.304A Causing death by negligence"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:300#2",
+     "label": "The Penal Code, 1860 — s.300 When culpable homicide is not murder"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:304B",
+     "label": "The Penal Code, 1860 — s.304B Causing death by rash driving or riding on a public way"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:300",
+     "label": "The Penal Code, 1860 — s.300 Murder"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:308",
+     "label": "The Penal Code, 1860 — s.308 Attempt to commit culpable homicide"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:304",
+     "label": "The Penal Code, 1860 — s.304 Punishment for culpable homicide not amounting to murder"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:299",
+    "PENAL:301",
+    "PENAL:304A",
+    "PENAL:304B",
+    "PENAL:300",
+    "PENAL:308",
+    "PENAL:304",
+    "PENAL:300#2",
+    "PENAL:316",
+    "PENAL:326",
+    "PENAL:94#2",
+    "PENAL:152",
+    "PENAL:6#2",
+    "PENAL:7#2",
+    "PENAL:12#2",
+    "PENAL:34#2",
+    "PENAL:117#2",
+    "PENAL:120A",
+    "PENAL:164"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 19.46,
+   "error": null
+  },
+  "N04": {
+   "ok": true,
+   "query": "দণ্ডবিধির ৩০৪ ধারায় খুন নয় এমন অপরাধজনক নরহত্যার শাস্তি কী?",
+   "decision": "accept",
+   "answer_text": "দণ্ডের ধরন নির্ভর করে কাজটি কী অভিপ্রায় বা জ্ঞান নিয়ে করা হয়েছে তার ওপর:\n\n- মৃত্যু ঘটানোর, অথবা মৃত্যু ঘটাতে পারে এমন শারীরিক আঘাত করার অভিপ্রায় থাকলে—যাবজ্জীবন কারাদণ্ড, অথবা দশ বছর পর্যন্ত যেকোনো প্রকারের কারাদণ্ড এবং অর্থদণ্ড। [E1]\n- মৃত্যু ঘটাতে পারে—এমন জ্ঞান থাকলেও মৃত্যু বা মৃত্যু ঘটাতে পারে এমন শারীরিক আঘাত করার অভিপ্রায় না থাকলে—দশ বছর পর্যন্ত যেকোনো প্রকারের কারাদণ্ড, অথবা অর্থদণ্ড, অথবা উভয় দণ্ড। [E1]",
+   "standalone_query": "দণ্ডবিধির ৩০৪ ধারায় খুন নয় এমন অপরাধজনক নরহত্যার শাস্তি কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:304",
+     "label": "The Penal Code, 1860 — s.304 Punishment for culpable homicide not amounting to murder"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:308",
+     "label": "The Penal Code, 1860 — s.308 Attempt to commit culpable homicide"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:300#2",
+     "label": "The Penal Code, 1860 — s.300 When culpable homicide is not murder"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:326A",
+     "label": "The Penal Code, 1860 — s.326A Voluntarily causing grievous hurt in respect of both eyes, hand or face by means of corrosive substance, etc."
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:40#2",
+     "label": "The Penal Code, 1860 — s.40 “Offence”"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:53#2",
+     "label": "The Penal Code, 1860 — s.53 Punishments"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:300",
+     "label": "The Penal Code, 1860 — s.300 Murder"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:316",
+     "label": "The Penal Code, 1860 — s.316 Causing death of quick unborn child by act amounting to culpable homicide"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:304",
+    "PENAL:308",
+    "PENAL:300#2",
+    "PENAL:316",
+    "PENAL:300",
+    "PENAL:304A",
+    "PENAL:324",
+    "PENAL:302",
+    "PENAL:212",
+    "PENAL:301",
+    "PENAL:299",
+    "PENAL:317",
+    "PENAL:326A",
+    "PENAL:40#2",
+    "PENAL:53#2",
+    "PENAL:307",
+    "PENAL:69#2",
+    "PENAL:7B",
+    "PENAL:109#2",
+    "PENAL:352"
+   ],
+   "trust_score": 0.9583333333333334,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 29.86,
+   "error": null
+  },
+  "N05": {
+   "ok": true,
+   "query": "What is the punishment for extortion by threatening someone with death or grievous hurt?",
+   "decision": "accept",
+   "answer_text": "The punishment is imprisonment of either description for up to 10 years, and the offender is also liable to a fine. [E1]",
+   "standalone_query": "What is the punishment for extortion by threatening someone with death or grievous hurt under the Penal Code?",
+   "plan_lang": "en",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:386",
+     "label": "The Penal Code, 1860 — s.386 Extortion by putting a person in fear of death or grievous hurt"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:387",
+     "label": "The Penal Code, 1860 — s.387 Putting person in fear of death or of grievous hurt, in order to commit extortion"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:388",
+     "label": "The Penal Code, 1860 — s.388 Extortion by threat of accusation of an offence punishable with death or imprisonment, etc."
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:506#2",
+     "label": "The Penal Code, 1860 — s.506 Punishment for criminal intimidation"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:385",
+     "label": "The Penal Code, 1860 — s.385 Putting person in fear of injury in order to commit extortion"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:329",
+     "label": "The Penal Code, 1860 — s.329 Voluntarily causing grievous hurt to extort property, or to constrain to an illegal act"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:389",
+     "label": "The Penal Code, 1860 — s.389 Putting person in fear of accusation of offence in order to commit extortion"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:390#3",
+     "label": "The Penal Code, 1860 — s.390 When extortion is robbery"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:386",
+    "PENAL:387",
+    "PENAL:506#2",
+    "PENAL:329",
+    "PENAL:388",
+    "PENAL:385",
+    "PENAL:397",
+    "PENAL:113#2",
+    "PENAL:389",
+    "PENAL:335",
+    "PENAL:390#3",
+    "PENAL:383",
+    "PENAL:378",
+    "PENAL:350",
+    "PENAL:459",
+    "PENAL:152",
+    "PENAL:6#2",
+    "PENAL:7#2",
+    "PENAL:12#2",
+    "PENAL:34#2"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 17.48,
+   "error": null
+  },
+  "N06": {
+   "ok": true,
+   "query": "রাস্তায় এক লোক একজন নারীকে অপমান করার উদ্দেশ্যে অশ্লীল অঙ্গভঙ্গি করেছে। আইনে তার কী শাস্তি হতে পারে?",
+   "decision": "accept",
+   "answer_text": "নারীর শালীনতা অপমানের উদ্দেশ্যে তার দেখার মতো অশ্লীল অঙ্গভঙ্গি করলে, এক বছর পর্যন্ত সাধারণ কারাদণ্ড, অর্থদণ্ড, অথবা উভয় দণ্ড হতে পারে। [E1]\n\nঘটনাটি প্রকাশ্য স্থানে অন্যদের বিরক্তির কারণ হয়ে করা অশ্লীল কাজও হলে, তিন মাস পর্যন্ত কারাদণ্ড, অর্থদণ্ড, অথবা উভয় দণ্ড হতে পারে। [E2]\n\nআপনার বর্ণনায় শারীরিক আক্রমণ বা অপরাধমূলক বলপ্রয়োগের কথা নেই; তাই সেই ভিত্তির শাস্তি এখানে নিশ্চিতভাবে প্রযোজ্য বলা যায় না। [E3]",
+   "standalone_query": "রাস্তায় এক লোক একজন নারীকে অপমান করার উদ্দেশ্যে অশ্লীল অঙ্গভঙ্গি করলে আইনে তার কী শাস্তি হতে পারে?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:509",
+     "label": "The Penal Code, 1860 — s.509 Word, gesture or act intended to insult the modesty of a woman"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:294",
+     "label": "The Penal Code, 1860 — s.294 Obscene acts and songs"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:354",
+     "label": "The Penal Code, 1860 — s.354 Assault or criminal force to woman with intent to outage her modesty"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:293",
+     "label": "The Penal Code, 1860 — s.293 Sale, etc., of obscene objects to young person"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:292",
+     "label": "The Penal Code, 1860 — s.292 Sale, etc., of obscene books, etc."
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:294B",
+     "label": "The Penal Code, 1860 — s.294B Offering of prize in connection with trade, etc."
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:355",
+     "label": "The Penal Code, 1860 — s.355 Assault or criminal force with intent to dishonour person, otherwise than on grave provocation"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:510",
+     "label": "The Penal Code, 1860 — s.510 Misconduct in public by a drunken person"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:509",
+    "PENAL:354",
+    "PENAL:294",
+    "PENAL:355",
+    "PENAL:366",
+    "PENAL:366A",
+    "PENAL:504",
+    "PENAL:358",
+    "PENAL:352",
+    "PENAL:498",
+    "PENAL:506#2",
+    "PENAL:298",
+    "PENAL:351",
+    "PENAL:329",
+    "PENAL:292",
+    "PENAL:293",
+    "PENAL:294B",
+    "PENAL:510",
+    "PENAL:117#2",
+    "PENAL:338A"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 28.11,
+   "error": null
+  },
+  "N07": {
+   "ok": true,
+   "query": "If a thief is stealing from my house at night, am I allowed to kill him in private defence?",
+   "decision": "accept",
+   "answer_text": "Not automatically. The right to cause death may apply if the offence is **house-breaking by night**, subject to the restrictions on private defence; that right lasts while the house-trespass begun by the night house-breaking continues. [E1][E2]\n\nFor theft, causing death is permitted only where the circumstances could reasonably create an apprehension that death or grievous hurt would result if the right were not exercised. [E1] The evidence does not establish whether the facts you describe legally amount to house-breaking by night or meet that danger threshold. [E1]\n\nSo the fact that a thief is stealing from your house at night, by itself, does not establish that you may kill him. [E1]",
+   "standalone_query": "Does the right of private defence of property extend to causing death if a thief is stealing from a house at night under Bangladeshi law?",
+   "plan_lang": "en",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:103#2",
+     "label": "The Penal Code, 1860 — s.103 When the right of private defence of property extends to causing death"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:105#2",
+     "label": "The Penal Code, 1860 — s.105 Commencement and continuance of the right of private defence of property"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:101#2",
+     "label": "The Penal Code, 1860 — s.101 When such right extends to causing any harm other than death"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:100#2",
+     "label": "The Penal Code, 1860 — s.100 When the right of private defence of the body extends to causing death"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:460",
+     "label": "The Penal Code, 1860 — s.460 All persons jointly concerned in lurking house-trespass or house breaking by night punishable where death or grievous hurt caused by one of them"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:104#2",
+     "label": "The Penal Code, 1860 — s.104 When such right extends to causing any harm other than death"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:457",
+     "label": "The Penal Code, 1860 — s.457 Lurking house-trespass or house-breaking by night in order to commit offence punishable with imprisonment"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:106#2",
+     "label": "The Penal Code, 1860 — s.106 Right of private defence against deadly assault when there is risk of harm to innocent person"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:103#2",
+    "PENAL:105#2",
+    "PENAL:104#2",
+    "PENAL:100#2",
+    "PENAL:460",
+    "PENAL:101#2",
+    "PENAL:378",
+    "PENAL:350",
+    "PENAL:464",
+    "PENAL:98#2",
+    "PENAL:106#2",
+    "PENAL:102#2",
+    "PENAL:99#3",
+    "PENAL:108#2",
+    "PENAL:21#2",
+    "PENAL:457",
+    "PENAL:458",
+    "PENAL:97#2",
+    "PENAL:456",
+    "PENAL:99"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 26.1,
+   "error": null
+  },
+  "N08": {
+   "ok": true,
+   "query": "Is a person who was forced or threatened into giving a bribe to a public servant treated as an abettor of the offence?",
+   "decision": "accept",
+   "answer_text": "No. A person who is induced, compelled, coerced, or intimidated into offering or giving a bribe to a public servant is deemed not to have abetted the relevant offence, where the bribe is for a purpose covered by the bribery provision. [E5] This applies to offences punishable under section 161. [E5]",
+   "standalone_query": "Is a person who was forced or threatened into giving a bribe to a public servant treated as an abettor of the offence under the Penal Code of Bangladesh?",
+   "plan_lang": "en",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:94#2",
+     "label": "The Penal Code, 1860 — s.94 Act to which a person is compelled by threats"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:116#2",
+     "label": "The Penal Code, 1860 — s.116 Abetment of offence punishable with imprisonment- if offence be not committed; if abettor or person abetted be a public servant whose duty it is to prevent offence"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:109#2",
+     "label": "The Penal Code, 1860 — s.109 Punishment of abetment if the act abetted is committed in consequence and where no express provision is made for its punishment."
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:161",
+     "label": "The Penal Code, 1860 — s.161 Public servant taking gratification other than legal remuneration in respect of an official ac"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:165B",
+     "label": "The Penal Code, 1860 — s.165B Certain abettors excepted"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:165A",
+     "label": "The Penal Code, 1860 — s.165A Punishment for abetment of offences defined in sections 161 and 165"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:164",
+     "label": "The Penal Code, 1860 — s.164 Punishment for abetment by public servant of offences defined in section 162 or 163"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:190",
+     "label": "The Penal Code, 1860 — s.190 Threat of injury to induce person to refrain from applying for protection to public servant"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:116#2",
+    "PENAL:165B",
+    "PENAL:164",
+    "PENAL:138#2",
+    "PENAL:189",
+    "PENAL:378",
+    "PENAL:112#2",
+    "PENAL:350",
+    "PENAL:162",
+    "PENAL:110#2",
+    "PENAL:109#2",
+    "PENAL:165A",
+    "PENAL:171B",
+    "PENAL:108#2",
+    "PENAL:115#2",
+    "PENAL:107#2",
+    "PENAL:94#2",
+    "PENAL:190",
+    "PENAL:464",
+    "PENAL:503"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 28.25,
+   "error": null
+  },
+  "N09": {
+   "ok": true,
+   "query": "দণ্ডবিধির ৩৫৮ ধারা অনুযায়ী গুরুতর ও আকস্মিক প্ররোচনায় আক্রমণের শাস্তি কী?",
+   "decision": "accept",
+   "answer_text": "গুরুতর ও আকস্মিক উস্কানিতে আক্রমণ বা অপরাধমূলক বলপ্রয়োগ করলে শাস্তি হলো এক মাস পর্যন্ত সাধারণ কারাদণ্ড, অথবা ২০০ টাকা পর্যন্ত জরিমানা, অথবা উভয় দণ্ড। [E1]",
+   "standalone_query": "দণ্ডবিধির ৩৫৮ ধারা অনুযায়ী গুরুতর ও আকস্মিক প্ররোচনায় আক্রমণের শাস্তি কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:358",
+     "label": "The Penal Code, 1860 — s.358 Assault or criminal force on grave provocation."
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:352",
+     "label": "The Penal Code, 1860 — s.352 Punishment for assault or criminal force otherwise than on grave provocation"
+    },
+    {
+     "eid": "E3",
+     "record_id": "PENAL:335",
+     "label": "The Penal Code, 1860 — s.335 Voluntarily causing grievous hurt on provocation"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:334",
+     "label": "The Penal Code, 1860 — s.334 Voluntarily causing hurt on provocation"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:355",
+     "label": "The Penal Code, 1860 — s.355 Assault or criminal force with intent to dishonour person, otherwise than on grave provocation"
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:300",
+     "label": "The Penal Code, 1860 — s.300 Murder"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:326",
+     "label": "The Penal Code, 1860 — s.326 Voluntarily causing grievous hurt by dangerous weapons or means"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:508",
+     "label": "The Penal Code, 1860 — s.508 Act caused by inducing person to believe that he will be rendered an object of the Divine displeasure"
+    }
+   ],
+   "retrieved_rids": [
+    "PENAL:358",
+    "PENAL:352",
+    "PENAL:335",
+    "PENAL:334",
+    "PENAL:355",
+    "PENAL:329",
+    "PENAL:326",
+    "PENAL:326A",
+    "PENAL:308",
+    "PENAL:325",
+    "PENAL:508",
+    "PENAL:328",
+    "PENAL:53#2",
+    "PENAL:29#2",
+    "PENAL:108A",
+    "PENAL:388",
+    "PENAL:324",
+    "PENAL:357",
+    "PENAL:300",
+    "PENAL:152"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 15.94,
+   "error": null
+  },
+  "N10": {
+   "ok": true,
+   "query": "Does a party have a right to be heard when a criminal court is using its revision powers?",
+   "decision": "accept",
+   "answer_text": "Generally, no. When a court exercises revision powers, a party has no right to be heard, but the court may hear any party if it considers that appropriate. [E1] There is a specific protection for the accused: the High Court Division may not make an order prejudicial to the accused under its revision powers without giving the accused an opportunity to be heard in their defence. [E2]",
+   "standalone_query": "Does a party have a right to be heard when a criminal court exercises its revisional powers under the Code of Criminal Procedure?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:440#2",
+     "label": "The Code of Criminal Procedure, 1898 — s.440 Optional with Court to hear parties"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:439",
+     "label": "The Code of Criminal Procedure, 1898 — s.439 High Court Division's powers of revision"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:477",
+     "label": "The Code of Criminal Procedure, 1898 — s.477 Repealed"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:1",
+     "label": "The Code of Criminal Procedure, 1898 — s.1 Short title Commencement"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:440",
+     "label": "The Code of Criminal Procedure, 1898 — s.440 Appeal from order refusing to accept or rejecting a surety"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:540",
+     "label": "The Code of Criminal Procedure, 1898 — s.540 Power to summon material witness or examine person present"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:127",
+     "label": "The Code of Criminal Procedure, 1898 — s.127 Power to declare certain publications forfeited and to issue search warrants for the same"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:483",
+     "label": "The Code of Criminal Procedure, 1898 — s.483 Omitted"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:440#2",
+    "CRPC:439",
+    "CRPC:540",
+    "CRPC:351",
+    "CRPC:67",
+    "CRPC:22",
+    "CRPC:409",
+    "CRPC:179",
+    "CRPC:227",
+    "CRPC:435",
+    "CRPC:477",
+    "CRPC:1",
+    "CRPC:127",
+    "CRPC:483",
+    "CRPC:437",
+    "CRPC:537",
+    "CRPC:7#3",
+    "CRPC:196",
+    "CRPC:434",
+    "CRPC:440"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 29.54,
+   "error": null
+  },
+  "N11": {
+   "ok": true,
+   "query": "একটি আদালত জরিমানা আদায়ের জন্য পরোয়ানা দিয়েছে, কিন্তু আসামির সম্পত্তি অন্য জেলায় আছে। সেই সম্পত্তি কীভাবে ক্রোক ও বিক্রি করা যাবে?",
+   "decision": "accept",
+   "answer_text": "সম্পত্তি অস্থাবর হলে, ধারা ৩৮৬(১)(ক)-এর অধীনে জারি করা জরিমানা আদায়ের পরোয়ানা আদালতের নিজ এখতিয়ারের বাইরে কার্যকর করতে হলে, সম্পত্তি যে এলাকার মধ্যে আছে সেই এলাকার জেলা ম্যাজিস্ট্রেট বা প্রধান মহানগর ম্যাজিস্ট্রেটের অনুমোদন নিতে হবে। [E3]\n\nপরোয়ানাটি ওই এলাকার নির্বাহী ম্যাজিস্ট্রেট, জেলা পুলিশ সুপার বা মহানগর এলাকায় পুলিশ কমিশনারের কাছে ডাকযোগে বা অন্যভাবে পাঠানো যেতে পারে; সংশ্লিষ্ট কর্মকর্তা পরোয়ানায় নিজের নাম লিখে, সম্ভব হলে, তা কার্যকর করার ব্যবস্থা করবেন। [E6]\n\nসম্পত্তি স্থাবর হলে, ধারা ৩৮৬(১)(খ)-এর অধীনে জেলা কালেক্টরকে দেওয়ানি কার্যপ্রক্রিয়া অনুযায়ী ওই সম্পত্তির বিরুদ্ধে অর্থ আদায়ের ক্ষমতা দিয়ে পরোয়ানা জারি করা যেতে পারে। [E1]\n\nএ ধরনের পরোয়ানা ডিক্রি হিসেবে গণ্য হবে, কালেক্টর ডিক্রি-ধারক হিসেবে গণ্য হবেন, এবং অনুরূপ অর্থের ডিক্রি কার্যকর করতে পারে এমন নিকটতম দেওয়ানি আদালত ডিক্রি প্রদানকারী আদালত হিসেবে গণ্য হবে; ডিক্রি কার্যকরের বিধানগুলো প্রযোজ্য হবে। [E1]\n\nঅস্থাবর সম্পত্তি ক্রোক ও বিক্রয়ের পরোয়ানা কার্যকরের পদ্ধতি সরকার প্রণীত বিধি দ্বারা নিয়ন্ত্রিত হতে পারে। [E1]\n\nপ্রদত্ত প্রমাণে নির্দিষ্ট জেলার বাস্তব দপ্তরভিত্তিক ধাপ, প্রয়োজনীয় ফরম বা বিক্রয়ের নির্দিষ্ট আয়োজনের বিস্তারিত বলা নেই। [E1][E3][E6]",
+   "standalone_query": "আদালত কর্তৃক জরিমানা আদায়ের পরোয়ানা ইস্যু করার পর আসামির সম্পত্তি অন্য জেলায় থাকলে তা কীভাবে ক্রোক ও বিক্রয় করা যায়?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:386",
+     "label": "The Code of Criminal Procedure, 1898 — s.386 Warrant for levy of fine"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:88",
+     "label": "The Code of Criminal Procedure, 1898 — s.88 Attachment of property of person absconding"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:387",
+     "label": "The Code of Criminal Procedure, 1898 — s.387 Effect of such warrant"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:514",
+     "label": "The Code of Criminal Procedure, 1898 — s.514 Procedure on forfeiture of bond"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:87",
+     "label": "The Code of Criminal Procedure, 1898 — s.87 Proclamation for person absconding"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:83",
+     "label": "The Code of Criminal Procedure, 1898 — s.83 Warrant forwarded for execution outside jurisdiction"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:517",
+     "label": "The Code of Criminal Procedure, 1898 — s.517 Order for disposal of property regarding which offence committed"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:547",
+     "label": "The Code of Criminal Procedure, 1898 — s.547 Moneys ordered to be paid recoverable as fines"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:387",
+    "CRPC:386",
+    "CRPC:88",
+    "CRPC:514",
+    "CRPC:517",
+    "CRPC:89",
+    "CRPC:99",
+    "CRPC:545",
+    "CRPC:547",
+    "CRPC:542",
+    "CRPC:83",
+    "CRPC:388",
+    "CRPC:398",
+    "CRPC:84",
+    "CRPC:85",
+    "CRPC:524#2",
+    "CRPC:146",
+    "CRPC:525",
+    "CRPC:140",
+    "CRPC:87"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 57.51,
+   "error": null
+  },
+  "N12": {
+   "ok": true,
+   "query": "যে লঘু অপরাধের অভিযোগ আনা হয়নি, সেই অপরাধে কি আসামিকে দোষী সাব্যস্ত করা যায়?",
+   "decision": "accept",
+   "answer_text": "হ্যাঁ। অভিযুক্ত অপরাধের কিছু বিবরণ প্রমাণিত হয়ে যদি একটি সম্পূর্ণ লঘু অপরাধ গঠিত হয়, অথবা প্রমাণিত তথ্যের কারণে অভিযুক্ত অপরাধটি লঘু অপরাধে পরিণত হয়, তাহলে আলাদা অভিযোগ না থাকলেও সেই লঘু অপরাধে দোষী সাব্যস্ত করা যেতে পারে। [E1] তবে অভিযোগ দায়েরের বিশেষ শর্ত প্রযোজ্য এমন অপরাধের ক্ষেত্রে, সেই শর্ত অনুযায়ী অভিযোগ না থাকলে এই বিধান দোষী সাব্যস্ত করার অনুমতি দেয় না। [E1]",
+   "standalone_query": "যে লঘু অপরাধের অভিযোগ আনা হয়নি, সেই অপরাধে কি আসামিকে দোষী সাব্যস্ত করা যায়?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:238",
+     "label": "The Code of Criminal Procedure, 1898 — s.238 When offence proved included in offence charged"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:237",
+     "label": "The Code of Criminal Procedure, 1898 — s.237 When a person is charged with one offence, he can be convicted of another"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:235#3",
+     "label": "The Code of Criminal Procedure, 1898 — s.235 Acts constituting one offence, but constituting when combined a different offence"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:263#2",
+     "label": "The Code of Criminal Procedure, 1898 — s.263 Record in cases where is no appeal"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:199",
+     "label": "The Code of Criminal Procedure, 1898 — s.199 Prosecution for adultery or enticing a married woman"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:406",
+     "label": "The Code of Criminal Procedure, 1898 — s.406 Conviction on evidence partly recorded by one Sessions Judge, etc., and partly by another"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:407",
+     "label": "The Code of Criminal Procedure, 1898 — s.407 Changes in constitution of Benches"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:494",
+     "label": "The Code of Criminal Procedure, 1898 — s.494 Effect of withdrawal from prosecution"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:238",
+    "CRPC:237",
+    "CRPC:263#2",
+    "CRPC:413",
+    "CRPC:236",
+    "CRPC:403",
+    "CRPC:265L",
+    "CRPC:243",
+    "CRPC:235#3",
+    "CRPC:412",
+    "CRPC:197",
+    "CRPC:198",
+    "CRPC:250",
+    "CRPC:132",
+    "CRPC:195#3",
+    "CRPC:28",
+    "CRPC:35",
+    "CRPC:260",
+    "CRPC:199",
+    "CRPC:406"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 2,
+   "latency_sec": 48.13,
+   "error": null
+  },
+  "N13": {
+   "ok": true,
+   "query": "What power does a court have under Section 540 of the CrPC to summon a material witness?",
+   "decision": "accept",
+   "answer_text": "A court may, at any stage of an inquiry, trial, or other proceeding under the Code, summon any person as a witness, examine someone present even if not summoned, or recall and re-examine someone already examined. [E1]\n\nIf the person’s evidence appears essential to a just decision of the case, the court must summon and examine that person, or recall and re-examine them. [E1]",
+   "standalone_query": "What power does a court have under Section 540 of the Code of Criminal Procedure (CrPC) to summon a material witness?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:540",
+     "label": "The Code of Criminal Procedure, 1898 — s.540 Power to summon material witness or examine person present"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:509#2",
+     "label": "The Code of Criminal Procedure, 1898 — s.509 Power to summon medical witness"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:503#2",
+     "label": "The Code of Criminal Procedure, 1898 — s.503 When attendance of witness may be dispensed with Issue of commission and procedure thereunder"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:100",
+     "label": "The Code of Criminal Procedure, 1898 — s.100 Search for persons wrongfully confined."
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:506",
+     "label": "The Code of Criminal Procedure, 1898 — s.506 Power of Subordinate Magistrate to apply for issue of commission"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:540A",
+     "label": "The Code of Criminal Procedure, 1898 — s.540A Provision for inquiries and trial being held in the absence of accused in certain cases"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:524",
+     "label": "The Code of Criminal Procedure, 1898 — s.524 Commission in case of witness being within 523 [a] Metropolitan Area"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:67",
+     "label": "The Code of Criminal Procedure, 1898 — s.67 Withdrawal of powers."
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:540",
+    "CRPC:509#2",
+    "CRPC:503#2",
+    "CRPC:506",
+    "CRPC:524",
+    "CRPC:505",
+    "CRPC:175",
+    "CRPC:22",
+    "CRPC:231",
+    "CRPC:179",
+    "CRPC:67",
+    "CRPC:21",
+    "CRPC:43",
+    "CRPC:554#2",
+    "CRPC:39",
+    "CRPC:439",
+    "CRPC:15#2",
+    "CRPC:260",
+    "CRPC:100",
+    "CRPC:540A"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 18.34,
+   "error": null
+  },
+  "N14": {
+   "ok": true,
+   "query": "জামিনদার গ্রহণ করতে অস্বীকার করার আদেশের বিরুদ্ধে কোথায় আপিল করা যায়?",
+   "decision": "accept",
+   "answer_text": "আদেশটি যিনি দিয়েছেন, তার পদ অনুযায়ী আপিলের স্থান নির্ধারিত হবে: [E1]\n\n- মুখ্য মহানগর ম্যাজিস্ট্রেট, মুখ্য বিচার বিভাগীয় ম্যাজিস্ট্রেট বা জেলা ম্যাজিস্ট্রেট আদেশ দিলে—দায়রা আদালতে আপিল করা যায়। [E1]\n- মুখ্য মহানগর ম্যাজিস্ট্রেট ছাড়া অন্য কোনো মহানগর ম্যাজিস্ট্রেট আদেশ দিলে—মুখ্য মহানগর ম্যাজিস্ট্রেটের আদালতে আপিল করা যায়। [E1]\n- অন্য কোনো ম্যাজিস্ট্রেট আদেশ দিলে—জেলা ম্যাজিস্ট্রেটের আদালতে অথবা মুখ্য বিচার বিভাগীয় ম্যাজিস্ট্রেটের আদালতে আপিল করা যায়। [E1]",
+   "standalone_query": "জামিনদার গ্রহণ করতে অস্বীকার করার আদেশের বিরুদ্ধে কোথায় আপিল করা যায়?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:440",
+     "label": "The Code of Criminal Procedure, 1898 — s.440 Appeal from order refusing to accept or rejecting a surety"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:476B",
+     "label": "The Code of Criminal Procedure, 1898 — s.476B Appeals"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:423",
+     "label": "The Code of Criminal Procedure, 1898 — s.423 Powers of Appellate Court in disposing of appeal"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:486",
+     "label": "The Code of Criminal Procedure, 1898 — s.486 Appeals from convictions in contempt cases"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:415",
+     "label": "The Code of Criminal Procedure, 1898 — s.415 Proviso to sections 413 and 414"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:195",
+     "label": "The Code of Criminal Procedure, 1898 — s.195 Prosecution for contempt of lawful authority of public servants"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:476A",
+     "label": "The Code of Criminal Procedure, 1898 — s.476A Superior Court may complain where subordinate Court has committed to do so"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:2",
+     "label": "The Code of Criminal Procedure, 1898 — s.2 Repealed"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:440",
+    "CRPC:476B",
+    "CRPC:405",
+    "CRPC:456",
+    "CRPC:122",
+    "CRPC:171#3",
+    "CRPC:406#2",
+    "CRPC:426",
+    "CRPC:486",
+    "CRPC:485",
+    "CRPC:423",
+    "CRPC:415",
+    "CRPC:404",
+    "CRPC:417A",
+    "CRPC:447",
+    "CRPC:410",
+    "CRPC:195",
+    "CRPC:476A",
+    "CRPC:2",
+    "CRPC:106"
+   ],
+   "trust_score": 0.9791666666666666,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 30.71,
+   "error": null
+  },
+  "N15": {
+   "ok": true,
+   "query": "Under the CrPC, what must the High Court Division do after it confirms a death sentence sent by the Court of Session?",
+   "decision": "accept",
+   "answer_text": "After confirming the death sentence, the High Court Division’s proper officer must, without delay, send the Court of Session a copy of the order bearing the High Court Division’s seal and attested by the officer’s official signature. [E2]\n\nThe Court of Session then carries the order into effect by issuing a warrant or taking any other necessary steps. [E1]",
+   "standalone_query": "Under the CrPC, what must the High Court Division do after it confirms a death sentence sent by the Court of Session?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:381",
+     "label": "The Code of Criminal Procedure, 1898 — s.381 Execution of order passed under section 376"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:379",
+     "label": "The Code of Criminal Procedure, 1898 — s.379 Procedure in cases submitted to High Court Division for confirmation"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:374",
+     "label": "The Code of Criminal Procedure, 1898 — s.374 Sentence of death to be submitted by Court of Session"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:31",
+     "label": "The Code of Criminal Procedure, 1898 — s.31 Sentences which High Court Division and Sessions Judges may pass"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:425",
+     "label": "The Code of Criminal Procedure, 1898 — s.425 Order by High Court Division on appeal to be certified to lower Court"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:442",
+     "label": "The Code of Criminal Procedure, 1898 — s.442 High Court Division's order to be certified to lower Court or Magistrate"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:371",
+     "label": "The Code of Criminal Procedure, 1898 — s.371 Copy of judgment, etc., to be given to accused on application. Case of person sentenced to death"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:526",
+     "label": "The Code of Criminal Procedure, 1898 — s.526 High Court Division may transfer case or itself try it"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:379",
+    "CRPC:381",
+    "CRPC:374",
+    "CRPC:31",
+    "CRPC:425",
+    "CRPC:442",
+    "CRPC:526",
+    "CRPC:22",
+    "CRPC:179",
+    "CRPC:127",
+    "CRPC:371",
+    "CRPC:4",
+    "CRPC:36",
+    "CRPC:42",
+    "CRPC:44",
+    "CRPC:46B",
+    "CRPC:93",
+    "CRPC:177",
+    "CRPC:235#2"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 17.7,
+   "error": null
+  },
+  "N16": {
+   "ok": true,
+   "query": "After a theft trial ends, the police still hold the stolen motorcycle as evidence. What can the court order about that property?",
+   "decision": "accept",
+   "answer_text": "After the trial ends, the court may order the motorcycle destroyed, confiscated, delivered to someone claiming the right to possess it, or otherwise disposed of. [E2] The court can also order its return to the person entitled to possess it. [E2] Ordinarily, the order cannot be carried out for one month, or until an appeal is decided if an appeal is filed; the court may allow earlier delivery if the claimant gives a bond to return the motorcycle if the order is changed or set aside on appeal. [E2]",
+   "standalone_query": "What orders can a criminal court pass regarding the disposal or return of property held as evidence after the conclusion of a trial?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:542",
+     "label": "The Code of Criminal Procedure, 1898 — s.542 Order for custody and disposal of property pending trial in certain cases"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:517",
+     "label": "The Code of Criminal Procedure, 1898 — s.517 Order for disposal of property regarding which offence committed"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:519",
+     "label": "The Code of Criminal Procedure, 1898 — s.519 Payment to innocent purchaser of money found on accused"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:523",
+     "label": "The Code of Criminal Procedure, 1898 — s.523 Procedure by police upon seizure of property taken under section 51 or stolen"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:181#3",
+     "label": "The Code of Criminal Procedure, 1898 — s.181 Theft"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:522",
+     "label": "The Code of Criminal Procedure, 1898 — s.522 Power to restore possession of immovable property"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:521",
+     "label": "The Code of Criminal Procedure, 1898 — s.521 Destruction of libelous and other matter"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:89",
+     "label": "The Code of Criminal Procedure, 1898 — s.89 Restoration of attached property"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:542",
+    "CRPC:517",
+    "CRPC:22",
+    "CRPC:179",
+    "CRPC:524#2",
+    "CRPC:521",
+    "CRPC:127",
+    "CRPC:88",
+    "CRPC:205C",
+    "CRPC:522",
+    "CRPC:523",
+    "CRPC:181#2",
+    "CRPC:260",
+    "CRPC:519",
+    "CRPC:181#3",
+    "CRPC:89",
+    "CRPC:236",
+    "CRPC:4",
+    "CRPC:36",
+    "CRPC:42"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 18.66,
+   "error": null
+  },
+  "N17": {
+   "ok": true,
+   "query": "অভিযোগ বা সমনে ভুল বা অনিয়ম থাকলে কি আপিলে রায় বাতিল হয়ে যায়?",
+   "decision": "accept",
+   "answer_text": "না। শুধু অভিযোগ বা সমনে কোনো ত্রুটি, বাদ পড়া বা অনিয়ম থাকলেই আপিলে রায়, দণ্ডাদেশ বা আদেশ স্বয়ংক্রিয়ভাবে বাতিল হয় না [E1]\n\nআদালত দেখবে ওই ত্রুটির কারণে বাস্তবে ন্যায়বিচার ব্যাহত হয়েছে কি না; আপত্তিটি আগে তোলা যেত এবং তোলা উচিত ছিল কি না, সেটিও বিবেচনা করবে [E1]\n\nপ্রমাণে সমনের ত্রুটির জন্য আলাদা কোনো নির্দিষ্ট প্রতিকার বলা নেই; সাধারণ নিয়মটি হলো, ত্রুটির কারণে ন্যায়বিচার ব্যাহত না হলে রায় বাতিল হবে না [E1]",
+   "standalone_query": "অভিযোগ বা সমনে ভুল বা অনিয়ম থাকলে কি আপিলে রায় বাতিল হয়ে যায়?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "CRPC",
+    "CPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:537",
+     "label": "The Code of Criminal Procedure, 1898 — s.537 Finding or sentence when reversible by reason of error or omission in charge or other proceedings"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CPC:99",
+     "label": "The Code of Civil Procedure, 1908 — s.99 No decree to be reversed or modified for error or irregularity not affecting merits or jurisdiction."
+    },
+    {
+     "eid": "E3",
+     "record_id": "CPC:152",
+     "label": "The Code of Civil Procedure, 1908 — s.152 Amendment of judgments, decrees or orders."
+    },
+    {
+     "eid": "E4",
+     "record_id": "CPC:96#2",
+     "label": "The Code of Civil Procedure, 1908 — s.96 Revision"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:531#2",
+     "label": "The Code of Criminal Procedure, 1898 — s.531 Proceedings in wrong place"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:535",
+     "label": "The Code of Criminal Procedure, 1898 — s.535 Effect of omission to prepare charge"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CPC:105",
+     "label": "The Code of Civil Procedure, 1908 — s.105 Other orders"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:232",
+     "label": "The Code of Criminal Procedure, 1898 — s.232 Effect of material error"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:537",
+    "CRPC:535",
+    "CRPC:232",
+    "CRPC:423",
+    "CRPC:240",
+    "CRPC:376",
+    "CRPC:531#2",
+    "CRPC:431#2",
+    "CRPC:227",
+    "CRPC:470",
+    "CRPC:541",
+    "CRPC:476B",
+    "CRPC:538",
+    "CRPC:99D",
+    "CRPC:529#2",
+    "CRPC:484",
+    "CRPC:486",
+    "CRPC:99B",
+    "CPC:99",
+    "CPC:152"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 38.31,
+   "error": null
+  },
+  "N18": {
+   "ok": true,
+   "query": "A magistrate who had no legal power to do so issued an order under section 144. What happens to those proceedings?",
+   "decision": "accept",
+   "answer_text": "Under the Code, proceedings are void if a magistrate who is not legally empowered issues an order under section 144. [E2]",
+   "standalone_query": "What is the legal effect on proceedings if a magistrate not empowered by law issues an order under section 144 of the Code of Criminal Procedure?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CRPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CRPC:144",
+     "label": "The Code of Criminal Procedure, 1898 — s.144 Power to issue order"
+    },
+    {
+     "eid": "E2",
+     "record_id": "CRPC:530",
+     "label": "The Code of Criminal Procedure, 1898 — s.530 Irregularities which vitiate proceedings"
+    },
+    {
+     "eid": "E3",
+     "record_id": "CRPC:529#2",
+     "label": "The Code of Criminal Procedure, 1898 — s.529 Irregularities which do not vitiate proceedings"
+    },
+    {
+     "eid": "E4",
+     "record_id": "CRPC:541",
+     "label": "The Code of Criminal Procedure, 1898 — s.541 Appeal from, and revision of, orders under section 514"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CRPC:134",
+     "label": "The Code of Criminal Procedure, 1898 — s.134 Service or notification of order"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CRPC:435",
+     "label": "The Code of Criminal Procedure, 1898 — s.435 Power to call for records of inferior Courts"
+    },
+    {
+     "eid": "E7",
+     "record_id": "CRPC:88",
+     "label": "The Code of Criminal Procedure, 1898 — s.88 Attachment of property of person absconding"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CRPC:514",
+     "label": "The Code of Criminal Procedure, 1898 — s.514 Procedure on forfeiture of bond"
+    }
+   ],
+   "retrieved_rids": [
+    "CRPC:144",
+    "CRPC:530",
+    "CRPC:529#2",
+    "CRPC:43",
+    "CRPC:140",
+    "CRPC:107#2",
+    "CRPC:22",
+    "CRPC:349",
+    "CRPC:15#2",
+    "CRPC:44",
+    "CRPC:541",
+    "CRPC:407",
+    "CRPC:524#2",
+    "CRPC:109",
+    "CRPC:529",
+    "CRPC:520",
+    "CRPC:345#2",
+    "CRPC:430#2",
+    "CRPC:134",
+    "CRPC:435"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 18.16,
+   "error": null
+  },
+  "N19": {
+   "ok": true,
+   "query": "অবসায়ন শুরু হওয়ার পর আদালতের অনুমতি ছাড়া কোম্পানির সম্পত্তি ক্রোক করা কি বৈধ?",
+   "decision": "accept",
+   "answer_text": "আদালত কর্তৃক বা আদালতের তত্ত্বাবধানে কোম্পানির অবলুপ্তি হলে, অবলুপ্তি শুরু হওয়ার পর আদালতের অনুমতি ছাড়া কোম্পানির সম্পত্তি ক্রোক করা ফলবিহীন হবে। [E1] তবে সরকার কর্তৃক গৃহীত কার্যধারার ক্ষেত্রে এই বিধান প্রযোজ্য নয়। [E1]",
+   "standalone_query": "অবসায়ন শুরু হওয়ার পর আদালতের অনুমতি ছাড়া কোম্পানির সম্পত্তি ক্রোক করা কি বৈধ?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "COMPANIES"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "COMPANIES:328",
+     "label": "The Companies Act, 1994 — s.328 Avoidance of attachment, decrepitude, etc. in some cases"
+    },
+    {
+     "eid": "E2",
+     "record_id": "COMPANIES:326",
+     "label": "The Companies Act, 1994 — s.326 Renunciation of certain assets"
+    },
+    {
+     "eid": "E3",
+     "record_id": "COMPANIES:331",
+     "label": "The Companies Act, 1994 — s.331 Power of the court to take action against Director, etc., in respect of certain misdemeanours"
+    },
+    {
+     "eid": "E4",
+     "record_id": "COMPANIES:278",
+     "label": "The Companies Act, 1994 — s.278 Power to seize suspects and other persons as occupiers of company property"
+    },
+    {
+     "eid": "E5",
+     "record_id": "COMPANIES:376",
+     "label": "The Companies Act, 1994 — s.376 Court orders regarding property in certain cases"
+    },
+    {
+     "eid": "E6",
+     "record_id": "COMPANIES:398",
+     "label": "The Companies Act, 1994 — s.398 Punishment for wrongful detention of property"
+    },
+    {
+     "eid": "E7",
+     "record_id": "COMPANIES:375",
+     "label": "The Companies Act, 1994 — s.375 Prohibition on filing a case, etc. after a winding up order"
+    },
+    {
+     "eid": "E8",
+     "record_id": "COMPANIES:149",
+     "label": "The Companies Act, 1994 — s.149 Consequences of irregular allocation"
+    }
+   ],
+   "retrieved_rids": [
+    "COMPANIES:328",
+    "COMPANIES:326",
+    "COMPANIES:376",
+    "COMPANIES:398",
+    "COMPANIES:331",
+    "COMPANIES:278",
+    "COMPANIES:375",
+    "COMPANIES:255",
+    "COMPANIES:259",
+    "COMPANIES:305",
+    "COMPANIES:149",
+    "COMPANIES:294",
+    "COMPANIES:370",
+    "COMPANIES:268",
+    "COMPANIES:312",
+    "COMPANIES:250",
+    "COMPANIES:283",
+    "COMPANIES:98",
+    "COMPANIES:2",
+    "COMPANIES:32"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 16.73,
+   "error": null
+  },
+  "N20": {
+   "ok": true,
+   "query": "বাংলাদেশের বাইরে নিবন্ধিত একটি কোম্পানির বাংলাদেশে সম্পত্তি আছে। সেই সম্পত্তির উপর চার্জের ক্ষেত্রে কোম্পানি আইনের কোন বিধান প্রযোজ্য হবে?",
+   "decision": "accept",
+   "answer_text": "কোম্পানিটি বাংলাদেশের বাইরে নিগমিত হওয়ার পাশাপাশি বাংলাদেশে কোনো ব্যবসাস্থল বা কর্মস্থল রাখে এবং বাংলাদেশে সম্পত্তি থাকে বা অর্জন করে—এই শর্ত পূরণ হলে, কোম্পানি আইন, ১৯৯৪-এর ধারা ৩৯১ প্রযোজ্য হবে। [E1]\n\nএর অধীনে ওই সম্পত্তির ওপর সৃষ্ট সকল চার্জ বা বন্ধকের ক্ষেত্রে ১৫৯ থেকে ১৬৮ ধারাসমূহ এবং ১৭১ থেকে ১৭৬ ধারাসমূহ প্রযোজ্য হবে। [E1]\n\nবিশেষত, ধারা ১৫৯ অনুযায়ী প্রয়োজনীয় তথ্য ও দলিল চার্জ বা বন্ধক সৃষ্টির ২১ দিনের মধ্যে রেজিষ্ট্রারের নিকট নিবন্ধনের জন্য দাখিল না করলে, তা লিকুইডেটর বা কোম্পানির পাওনাদারের বিরুদ্ধে ফলবিহীন হতে পারে। [E3]\n\nপ্রদত্ত তথ্যে বাংলাদেশে কোম্পানিটির ব্যবসাস্থল বা কর্মস্থল আছে কি না বলা হয়নি; তাই ধারা ৩৯১-এর শর্ত পূরণ হয়েছে কি না, তা নিশ্চিতভাবে বলা যায় না। [E1]",
+   "standalone_query": "বাংলাদেশের বাইরে নিবন্ধিত একটি কোম্পানির বাংলাদেশে থাকা সম্পত্তির ওপর চার্জ বা বন্ধক সৃষ্টির ক্ষেত্রে কোম্পানি আইনের কোন বিধান প্রযোজ্য হবে?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "COMPANIES"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "COMPANIES:391",
+     "label": "The Companies Act, 1994 — s.391 Provisions applicable to charges"
+    },
+    {
+     "eid": "E2",
+     "record_id": "COMPANIES:160",
+     "label": "The Companies Act, 1994 — s.160 Registration of charge in case of acquisition of charged property"
+    },
+    {
+     "eid": "E3",
+     "record_id": "COMPANIES:159",
+     "label": "The Companies Act, 1994 — s.159 Some unregistered mortgages and charges are fruitless."
+    },
+    {
+     "eid": "E4",
+     "record_id": "COMPANIES:392",
+     "label": "The Companies Act, 1994 — s.392 Provisions applicable to notices of appointment of receivers, etc."
+    },
+    {
+     "eid": "E5",
+     "record_id": "COMPANIES:379",
+     "label": "The Companies Act, 1994 — s.379 Documents etc. filed with the Registrar by a foreign company conducting business in Bangladesh"
+    },
+    {
+     "eid": "E6",
+     "record_id": "COMPANIES:380",
+     "label": "The Companies Act, 1994 — s.380 Accounting of foreign companies"
+    },
+    {
+     "eid": "E7",
+     "record_id": "COMPANIES:163",
+     "label": "The Companies Act, 1994 — s.163 Mortgage and charge register"
+    },
+    {
+     "eid": "E8",
+     "record_id": "COMPANIES:174",
+     "label": "The Companies Act, 1994 — s.174 Mortgage book"
+    }
+   ],
+   "retrieved_rids": [
+    "COMPANIES:160",
+    "COMPANIES:391",
+    "COMPANIES:159",
+    "COMPANIES:392",
+    "COMPANIES:163",
+    "COMPANIES:174",
+    "COMPANIES:379",
+    "COMPANIES:378",
+    "COMPANIES:390",
+    "COMPANIES:166",
+    "COMPANIES:380",
+    "COMPANIES:381",
+    "COMPANIES:383",
+    "COMPANIES:168",
+    "COMPANIES:283",
+    "COMPANIES:2",
+    "COMPANIES:32",
+    "COMPANIES:81",
+    "COMPANIES:84",
+    "COMPANIES:87"
+   ],
+   "trust_score": 0.9166666666666666,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 46.26,
+   "error": null
+  },
+  "N21": {
+   "ok": true,
+   "query": "কোম্পানি আইনের ২৯৮ ধারায় স্বেচ্ছায় অবসায়নের সময় পাওনাদারদের সভা সম্পর্কে কী বলা আছে?",
+   "decision": "accept",
+   "answer_text": "স্বেচ্ছায় অবলুপ্তির প্রস্তাব উত্থাপনের কোম্পানির সভা যেদিন হবে, সেদিন বা পরের দিন কোম্পানিকে পাওনাদারদের পৃথক সভা ডাকতে হবে। কোম্পানির নিজস্ব সভার নোটিশ পাঠানোর সময়ই ডাকযোগে পাওনাদারদের সভার নোটিশ পাঠাতে হবে। [E1]\n\nপাওনাদারদের সভার নোটিশ ধারা ২৮৯-এর (১) উপধারায় বর্ণিত পদ্ধতিতে বিজ্ঞাপন আকারেও প্রচার করতে হবে। [E1] স্বেচ্ছায় অবলুপ্তির সিদ্ধান্তের বিজ্ঞপ্তি সরকারি গেজেট এবং নিবন্ধিকৃত কার্যালয়ের এলাকার দৈনিক সংবাদপত্রে প্রকাশের বিধান রয়েছে। [E4]\n\nপরিচালকদের সভায় কোম্পানির বিষয়াদির অবস্থার পূর্ণ বিবরণ, পাওনাদারদের তালিকা এবং তাঁদের পাওনার আনুমানিক পরিমাণ পেশ করতে হবে। তাঁদের মধ্য থেকে একজন পরিচালককে সভার সভাপতি নিয়োগ করতে হবে, এবং ওই সভাপতির সভায় উপস্থিত থেকে সভাপতিত্ব করা কর্তব্য। [E1]\n\nকোম্পানির অবলুপ্তির প্রস্তাবের সভার সভাপতি অনুপস্থিত থাকায় সভা মুলতবি হলে এবং মুলতবি সভায় প্রস্তাব গৃহীত হলে, পাওনাদারদের সভায় গৃহীত প্রস্তাবটি কোম্পানির অবলুপ্তির প্রস্তাব গৃহীত হওয়ার অব্যবহিত পরে গৃহীত হয়েছে বলে কার্যকর হবে। [E1]\n\nএই বিধানগুলো ভঙ্গ হলে কোম্পানি, পরিচালক পরিষদের প্রত্যেক সদস্য বা সংশ্লিষ্ট পরিচালক অনধিক পাঁচ হাজার টাকা অর্থদণ্ডে দণ্ডনীয় হতে পারেন; কোম্পানির ভঙ্গের জন্য জ্ঞাতসারে ও ইচ্ছাকৃতভাবে দায়ী কর্মকর্তারাও একই অর্থদণ্ডে দণ্ডনীয় হতে পারেন। [E1]",
+   "standalone_query": "কোম্পানি আইনের ২৯৮ ধারায় স্বেচ্ছায় অবসায়নের সময় পাওনাদারদের সভা সম্পর্কে কী বলা আছে?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "COMPANIES"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "COMPANIES:298",
+     "label": "The Companies Act, 1994 — s.298 Creditors' meeting"
+    },
+    {
+     "eid": "E2",
+     "record_id": "COMPANIES:84",
+     "label": "The Companies Act, 1994 — s.84 Special General Meeting Called for Requisition (Extraordinary General Meeting)"
+    },
+    {
+     "eid": "E3",
+     "record_id": "COMPANIES:297",
+     "label": "The Companies Act, 1994 — s.297 Provisions applicable to voluntary liquidation by creditors"
+    },
+    {
+     "eid": "E4",
+     "record_id": "COMPANIES:289",
+     "label": "The Companies Act, 1994 — s.289 Notice of decision to voluntarily dissolve"
+    },
+    {
+     "eid": "E5",
+     "record_id": "COMPANIES:228",
+     "label": "The Companies Act, 1994 — s.228 Power to make compromises with creditor members"
+    },
+    {
+     "eid": "E6",
+     "record_id": "COMPANIES:336",
+     "label": "The Companies Act, 1994 — s.336 Calling a meeting to ascertain the intentions of the creditor or payer"
+    },
+    {
+     "eid": "E7",
+     "record_id": "COMPANIES:303",
+     "label": "The Companies Act, 1994 — s.303 Application of Section 294 in case of voluntary liquidation by creditors"
+    },
+    {
+     "eid": "E8",
+     "record_id": "COMPANIES:191",
+     "label": "The Companies Act, 1994 — s.191 Rights of members etc. regarding accounts and reports"
+    }
+   ],
+   "retrieved_rids": [
+    "COMPANIES:298",
+    "COMPANIES:228",
+    "COMPANIES:303",
+    "COMPANIES:83",
+    "COMPANIES:305",
+    "COMPANIES:297",
+    "COMPANIES:336",
+    "COMPANIES:294",
+    "COMPANIES:81",
+    "COMPANIES:300",
+    "COMPANIES:84",
+    "COMPANIES:85",
+    "COMPANIES:299",
+    "COMPANIES:82",
+    "COMPANIES:191",
+    "COMPANIES:211",
+    "COMPANIES:306",
+    "COMPANIES:291",
+    "COMPANIES:289",
+    "COMPANIES:2"
+   ],
+   "trust_score": 0.9833333333333334,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 2,
+   "latency_sec": 89.22,
+   "error": null
+  },
+  "N22": {
+   "ok": true,
+   "query": "When directors issue additional shares, must the shares first be offered to the existing members?",
+   "decision": "accept",
+   "answer_text": "Generally, yes. If directors resolve to increase subscribed capital by issuing additional shares within the company’s authorised capital, the shares must be offered to all existing members, as far as possible in proportion to the paid-up capital of their existing shares. [E1] The offer must be made by notice, allowing at least 15 days for acceptance. [E1] If a member rejects the offer or does not accept it within the stated period, the directors may then deal with those shares in the manner they consider most advantageous to the company. [E1] However, the Act also permits an offer to subscribe for the additional shares to be made in any manner to persons who are not covered by the existing-member offer. [E1] Therefore, the provided text supports a general requirement to offer the shares to existing members first, but it does not make that rule absolute in every situation. [E1]",
+   "standalone_query": "When directors issue additional shares, must the shares first be offered to the existing members under the Companies Act, 1994?",
+   "plan_lang": "en",
+   "target_acts": [
+    "COMPANIES"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "COMPANIES:155",
+     "label": "The Companies Act, 1994 — s.155 Issuance of additional capital"
+    },
+    {
+     "eid": "E2",
+     "record_id": "COMPANIES:388",
+     "label": "The Companies Act, 1994 — s.388 Restrictions on the sale or offer to sell shares"
+    },
+    {
+     "eid": "E3",
+     "record_id": "COMPANIES:148",
+     "label": "The Companies Act, 1994 — s.148 Restrictions on allocation"
+    },
+    {
+     "eid": "E4",
+     "record_id": "COMPANIES:153",
+     "label": "The Companies Act, 1994 — s.153 Power to issue shares"
+    },
+    {
+     "eid": "E5",
+     "record_id": "COMPANIES:107",
+     "label": "The Companies Act, 1994 — s.107 Restrictions on the validity of Director"
+    },
+    {
+     "eid": "E6",
+     "record_id": "COMPANIES:154",
+     "label": "The Companies Act, 1994 — s.154 Issuance of Redeemable Preference Shares"
+    },
+    {
+     "eid": "E7",
+     "record_id": "COMPANIES:389",
+     "label": "The Companies Act, 1994 — s.389 Matters to be observed in the case of prospectus"
+    },
+    {
+     "eid": "E8",
+     "record_id": "COMPANIES:142",
+     "label": "The Companies Act, 1994 — s.142 A document containing an offer to sell shares or debentures is considered a prospectus."
+    }
+   ],
+   "retrieved_rids": [
+    "COMPANIES:155",
+    "COMPANIES:148",
+    "COMPANIES:153",
+    "COMPANIES:154",
+    "COMPANIES:57",
+    "COMPANIES:36",
+    "COMPANIES:140",
+    "COMPANIES:56",
+    "COMPANIES:401",
+    "COMPANIES:388",
+    "COMPANIES:353",
+    "COMPANIES:365",
+    "COMPANIES:2",
+    "COMPANIES:221",
+    "COMPANIES:71",
+    "COMPANIES:52",
+    "COMPANIES:107",
+    "COMPANIES:141",
+    "COMPANIES:92",
+    "COMPANIES:103"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 2,
+   "latency_sec": 54.08,
+   "error": null
+  },
+  "N23": {
+   "ok": true,
+   "query": "Which court has jurisdiction under the Companies Act, 1994?",
+   "decision": "accept",
+   "answer_text": "The High Court Division is the competent court under the Act. The Government may, by Official Gazette notification and subject to stated restrictions and conditions, delegate some or all of its powers to a District Court; that court then has jurisdiction for companies with registered offices in the relevant district. [E1] For a company’s winding up, the High Court Division may also direct a District Court to handle further proceedings after making a winding-up order. [E2]",
+   "standalone_query": "Which court has jurisdiction under the Companies Act, 1994?",
+   "plan_lang": "en",
+   "target_acts": [
+    "COMPANIES"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "COMPANIES:3",
+     "label": "The Companies Act, 1994 — s.3 Court with jurisdiction"
+    },
+    {
+     "eid": "E2",
+     "record_id": "COMPANIES:243",
+     "label": "The Companies Act, 1994 — s.243 Company winding up matter sent to district court"
+    },
+    {
+     "eid": "E3",
+     "record_id": "COMPANIES:377",
+     "label": "The Companies Act, 1994 — s.377 The provisions of this Part are in addition to the preceding provisions."
+    },
+    {
+     "eid": "E4",
+     "record_id": "COMPANIES:2",
+     "label": "The Companies Act, 1994 — s.2 Definitions"
+    },
+    {
+     "eid": "E5",
+     "record_id": "COMPANIES:1",
+     "label": "The Companies Act, 1994 — s.1 Short title and introduction"
+    },
+    {
+     "eid": "E6",
+     "record_id": "COMPANIES:345",
+     "label": "The Companies Act, 1994 — s.345 Power of the Supreme Court to make rules"
+    },
+    {
+     "eid": "E7",
+     "record_id": "COMPANIES:227",
+     "label": "The Companies Act, 1994 — s.227 Power of the company to refer disputes to arbitration for the purpose of resolving them"
+    },
+    {
+     "eid": "E8",
+     "record_id": "COMPANIES:393",
+     "label": "The Companies Act, 1994 — s.393 Offence Cognizance"
+    }
+   ],
+   "retrieved_rids": [
+    "COMPANIES:3",
+    "COMPANIES:243",
+    "COMPANIES:1",
+    "COMPANIES:345",
+    "COMPANIES:227",
+    "COMPANIES:393",
+    "COMPANIES:283",
+    "COMPANIES:401",
+    "COMPANIES:317",
+    "COMPANIES:238",
+    "COMPANIES:377",
+    "COMPANIES:2",
+    "COMPANIES:32",
+    "COMPANIES:81",
+    "COMPANIES:84",
+    "COMPANIES:87",
+    "COMPANIES:88",
+    "COMPANIES:89",
+    "COMPANIES:136",
+    "COMPANIES:143"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 13.03,
+   "error": null
+  },
+  "N24": {
+   "ok": true,
+   "query": "A shareholder surrenders his share warrant to the company. How must the company update its register of members?",
+   "decision": "accept",
+   "answer_text": "The company must enter the date of surrender in its register of members as the date from which the person ceased to be a member. [E2] If the warrant is surrendered for cancellation, the bearer is also entitled, subject to the company’s articles, to have his name entered in the register as a member. [E1]",
+   "standalone_query": "A shareholder surrenders his share warrant to the company. How must the company update its register of members under the Companies Act?",
+   "plan_lang": "en",
+   "target_acts": [
+    "COMPANIES"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "COMPANIES:48",
+     "label": "The Companies Act, 1994 — s.48 Share-warrant bearer name registration"
+    },
+    {
+     "eid": "E2",
+     "record_id": "COMPANIES:51",
+     "label": "The Companies Act, 1994 — s.51 Surrender of share warrants"
+    },
+    {
+     "eid": "E3",
+     "record_id": "COMPANIES:50",
+     "label": "The Companies Act, 1994 — s.50 Changes in the member register in case of share warrant issue"
+    },
+    {
+     "eid": "E4",
+     "record_id": "COMPANIES:34",
+     "label": "The Companies Act, 1994 — s.34 সদস্য-বহি (Register of members)"
+    },
+    {
+     "eid": "E5",
+     "record_id": "COMPANIES:49",
+     "label": "The Companies Act, 1994 — s.49 Status of share-warrant bearer"
+    },
+    {
+     "eid": "E6",
+     "record_id": "COMPANIES:36",
+     "label": "The Companies Act, 1994 — s.36 Annual list and summary of members"
+    },
+    {
+     "eid": "E7",
+     "record_id": "COMPANIES:44",
+     "label": "The Companies Act, 1994 — s.44 Sending notice to the Registrar for correction of membership book"
+    },
+    {
+     "eid": "E8",
+     "record_id": "COMPANIES:65",
+     "label": "The Companies Act, 1994 — s.65 Registration of reduction orders and detailed minutes"
+    }
+   ],
+   "retrieved_rids": [
+    "COMPANIES:48",
+    "COMPANIES:50",
+    "COMPANIES:34",
+    "COMPANIES:36",
+    "COMPANIES:51",
+    "COMPANIES:44",
+    "COMPANIES:43",
+    "COMPANIES:15",
+    "COMPANIES:41",
+    "COMPANIES:35",
+    "COMPANIES:149",
+    "COMPANIES:252",
+    "COMPANIES:113",
+    "COMPANIES:46",
+    "COMPANIES:47",
+    "COMPANIES:277",
+    "COMPANIES:154",
+    "COMPANIES:65",
+    "COMPANIES:401",
+    "COMPANIES:393"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 28.5,
+   "error": null
+  },
+  "N25": {
+   "ok": true,
+   "query": "কোম্পানির শেয়ার মূলধন কমানোর পর সদস্যদের দায় কতটুকু থাকে, আর কোনো পাওনাদার বাদ পড়লে কী হয়?",
+   "decision": "accept",
+   "answer_text": "শেয়ার-মূলধন কমানোর পর কোনো বর্তমান বা সাবেক সদস্যকে শেয়ারের উপর তলবীকৃত অর্থ বা প্রদায়ক হিসাবে এমন অর্থ দিতে হবে না, যা শেয়ারের পরিশোধিত বা হ্রাসকৃত অর্থ এবং তথ্য-বিবরণীতে নির্ধারিত শেয়ার-মূল্যের অন্তরফলের বেশি। [E4]\n\nতবে কোনো আপত্তির অধিকারী পাওনাদার কার্যধারা সম্পর্কে অজ্ঞ থাকার কারণে পাওনাদারের তালিকায় বাদ পড়লে এবং মূলধন কমানোর পর কোম্পানি তার পাওনা বা দাবি পরিশোধে অসমর্থ হলে ব্যতিক্রম প্রযোজ্য হবে। [E4]\n\nসে ক্ষেত্রে মূলধন হ্রাসের আদেশ ও তথ্য-বিবরণী নিবন্ধনের তারিখে সদস্য থাকা প্রত্যেক ব্যক্তি এমন পরিমাণ অর্থ দিতে দায়ী থাকবেন, যতটা তিনি নিবন্ধনের আগের দিন কোম্পানির অবলুপ্তি শুরু হলে দিতে দায়ী থাকতেন। [E4]\n\nপাওনাদারের আবেদনে এবং তার অজ্ঞতার প্রমাণ পাওয়ার পর আদালত দায়ী ব্যক্তিদের তালিকা তৈরি করতে, তাদের কাছ থেকে অর্থ তলব করতে এবং তা আদায়ের জন্য প্রয়োজনীয় আদেশ দিতে পারে। [E4]",
+   "standalone_query": "কোম্পানির শেয়ার মূলধন কমানোর পর সদস্যদের দায় কতটুকু থাকে, আর কোনো পাওনাদার বাদ পড়লে কী হয়?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "COMPANIES"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "COMPANIES:63",
+     "label": "The Companies Act, 1994 — s.63 Power of the creditor to withhold consent if security for a loan etc. is given"
+    },
+    {
+     "eid": "E2",
+     "record_id": "COMPANIES:62",
+     "label": "The Companies Act, 1994 — s.62 Objections raised by creditors and preparation of a list of objecting creditors"
+    },
+    {
+     "eid": "E3",
+     "record_id": "COMPANIES:53",
+     "label": "The Companies Act, 1994 — s.53 Change in share capital of a company limited by shares"
+    },
+    {
+     "eid": "E4",
+     "record_id": "COMPANIES:67",
+     "label": "The Companies Act, 1994 — s.67 Liability of members in case of reduced shares"
+    },
+    {
+     "eid": "E5",
+     "record_id": "COMPANIES:235",
+     "label": "The Companies Act, 1994 — s.235 Responsibilities of current and former members as contributors"
+    },
+    {
+     "eid": "E6",
+     "record_id": "COMPANIES:59",
+     "label": "The Companies Act, 1994 — s.59 Reduction of share capital"
+    },
+    {
+     "eid": "E7",
+     "record_id": "COMPANIES:230",
+     "label": "The Companies Act, 1994 — s.230 The power of the majority to acquire the shares of shareholders who oppose a scheme or agreement approved by the majority."
+    },
+    {
+     "eid": "E8",
+     "record_id": "COMPANIES:36",
+     "label": "The Companies Act, 1994 — s.36 Annual list and summary of members"
+    }
+   ],
+   "retrieved_rids": [
+    "COMPANIES:67",
+    "COMPANIES:235",
+    "COMPANIES:63",
+    "COMPANIES:62",
+    "COMPANIES:59",
+    "COMPANIES:36",
+    "COMPANIES:154",
+    "COMPANIES:17",
+    "COMPANIES:322",
+    "COMPANIES:392C",
+    "COMPANIES:53",
+    "COMPANIES:230",
+    "COMPANIES:61",
+    "COMPANIES:5",
+    "COMPANIES:2",
+    "COMPANIES:32",
+    "COMPANIES:81",
+    "COMPANIES:84",
+    "COMPANIES:87",
+    "COMPANIES:88"
+   ],
+   "trust_score": 0.9791666666666666,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 41.02,
+   "error": null
+  },
+  "N26": {
+   "ok": true,
+   "query": "শ্রম আইনের ১৭৬ ধারা অনুযায়ী শ্রমিকদের ট্রেড ইউনিয়ন গঠনের অধিকার কী?",
+   "decision": "accept",
+   "answer_text": "ধারা ১৭৬ অনুযায়ী, অধ্যায়ের অন্যান্য বিধান সাপেক্ষে সকল শ্রমিক কোনো পার্থক্য ছাড়াই শ্রমিক-মালিক বা শ্রমিক-শ্রমিক সম্পর্ক নিয়ন্ত্রণের উদ্দেশ্যে ট্রেড ইউনিয়ন গঠন করতে পারেন এবং সংশ্লিষ্ট ইউনিয়নের গঠনতন্ত্র মেনে নিজেদের পছন্দের ইউনিয়নে যোগ দিতে পারেন। [E1] শ্রমিকদের ইউনিয়ন গঠন ও যোগদানের অধিকার সম্পর্কে এটাই প্রদত্ত প্রমাণে বলা হয়েছে। [E1]",
+   "standalone_query": "বাংলাদেশ শ্রম আইনের ১৭৬ ধারা অনুযায়ী শ্রমিকদের ট্রেড ইউনিয়ন গঠনের অধিকার কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "LABOUR"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "LABOUR:176",
+     "label": "Bangladesh Labour Act, 2006 — s.176 Trade Union of Employers and Workers 181 [Association or Society]"
+    },
+    {
+     "eid": "E2",
+     "record_id": "LABOUR:200",
+     "label": "Bangladesh Labour Act, 2006 — s.200 Registration of Trade Union Federation"
+    },
+    {
+     "eid": "E3",
+     "record_id": "LABOUR:225",
+     "label": "Bangladesh Labour Act, 2006 — s.225 224[***] Trade Union Registration with Port Authorities, etc."
+    },
+    {
+     "eid": "E4",
+     "record_id": "LABOUR:203",
+     "label": "Bangladesh Labour Act, 2006 — s.203 In some cases, trade union federations 260[or confederations] will act as collective bargaining representatives."
+    },
+    {
+     "eid": "E5",
+     "record_id": "LABOUR:190",
+     "label": "Bangladesh Labour Act, 2006 — s.190 Registry cancellation"
+    },
+    {
+     "eid": "E6",
+     "record_id": "LABOUR:196",
+     "label": "Bangladesh Labour Act, 2006 — s.196 Unfair labor practices on the part of workers"
+    },
+    {
+     "eid": "E7",
+     "record_id": "LABOUR:183",
+     "label": "Bangladesh Labour Act, 2006 — s.183 Trade union registration in the organization-pool"
+    },
+    {
+     "eid": "E8",
+     "record_id": "LABOUR:249",
+     "label": "Bangladesh Labour Act, 2006 — s.249 Resolving complaints of unfair labor practices and anti-trade union discrimination and providing remedies for unfair labor practices on the part of employers"
+    }
+   ],
+   "retrieved_rids": [
+    "LABOUR:176",
+    "LABOUR:225",
+    "LABOUR:183",
+    "LABOUR:179",
+    "LABOUR:178",
+    "LABOUR:200",
+    "LABOUR:196",
+    "LABOUR:180#2",
+    "LABOUR:247",
+    "LABOUR:195",
+    "LABOUR:249",
+    "LABOUR:180",
+    "LABOUR:120",
+    "LABOUR:291",
+    "LABOUR:346#2",
+    "LABOUR:2",
+    "LABOUR:108",
+    "LABOUR:364",
+    "LABOUR:203",
+    "LABOUR:262"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 15.68,
+   "error": null
+  },
+  "N27": {
+   "ok": true,
+   "query": "What does Section 60 of the Bangladesh Labour Act say about dustbins in an establishment?",
+   "decision": "accept",
+   "answer_text": "Section 60 requires every establishment to provide sufficient dustbins and spittoons at convenient places and keep them clean and hygienic. [E1] No person may throw rubbish or spit anywhere on the establishment’s premises except in those bins and spittoons. [E1] The establishment must also display clearly visible notices stating this requirement and that its violation is a punishable offence. [E1]",
+   "standalone_query": "What does Section 60 of the Bangladesh Labour Act say about dustbins in an establishment?",
+   "plan_lang": "en",
+   "target_acts": [
+    "LABOUR"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "LABOUR:60",
+     "label": "Bangladesh Labour Act, 2006 — s.60 Trash cans and bins"
+    },
+    {
+     "eid": "E2",
+     "record_id": "LABOUR:91",
+     "label": "Bangladesh Labour Act, 2006 — s.91 Laundry facilities"
+    },
+    {
+     "eid": "E3",
+     "record_id": "LABOUR:53",
+     "label": "Bangladesh Labour Act, 2006 — s.53 Dust, sand and smoke"
+    },
+    {
+     "eid": "E4",
+     "record_id": "LABOUR:51",
+     "label": "Bangladesh Labour Act, 2006 — s.51 Cleanliness"
+    },
+    {
+     "eid": "E5",
+     "record_id": "LABOUR:59",
+     "label": "Bangladesh Labour Act, 2006 — s.59 113[Toilet and washroom]"
+    },
+    {
+     "eid": "E6",
+     "record_id": "LABOUR:28",
+     "label": "Bangladesh Labour Act, 2006 — s.28 Worker's retirement"
+    },
+    {
+     "eid": "E7",
+     "record_id": "LABOUR:139",
+     "label": "Bangladesh Labour Act, 2006 — s.139 Dining room, etc."
+    },
+    {
+     "eid": "E8",
+     "record_id": "LABOUR:77",
+     "label": "Bangladesh Labour Act, 2006 — s.77 Precautions against hazardous fumes"
+    }
+   ],
+   "retrieved_rids": [
+    "LABOUR:60",
+    "LABOUR:53",
+    "LABOUR:51",
+    "LABOUR:28",
+    "LABOUR:139",
+    "LABOUR:89#2",
+    "LABOUR:59",
+    "LABOUR:56",
+    "LABOUR:91",
+    "LABOUR:353",
+    "LABOUR:77",
+    "LABOUR:2",
+    "LABOUR:120#2",
+    "LABOUR:180",
+    "LABOUR:231",
+    "LABOUR:233",
+    "LABOUR:275",
+    "LABOUR:305#2",
+    "LABOUR:344"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 18.18,
+   "error": null
+  },
+  "N28": {
+   "ok": true,
+   "query": "মালিক তিন মাসের বেশি সময় ধরে শ্রমিকদের মজুরি থেকে কাটা প্রভিডেন্ট ফান্ডের টাকা জমা দেননি। আইনে এটা কী অপরাধ এবং শাস্তি কী?",
+   "decision": "accept",
+   "answer_text": "মালিক শ্রমিকদের মজুরি থেকে কাটা প্রভিডেন্ট ফান্ডের চাঁদা তিন মাসের বেশি সময় ধরে, শ্রম পরিচালকের সন্তুষ্টিজনক যুক্তিসংগত কারণ ছাড়া, সময়মতো তহবিলে জমা না দিলে আইনে তা তহবিলের টাকা আত্মসাৎ করেছেন বলে গণ্য হবে [E3]\n\nএ অপরাধে সর্বোচ্চ তিন বছর কারাদণ্ড এবং অর্থদণ্ড—উভয়ই হতে পারে [E3]\n\nআদালত যে পরিমাণ টাকা আত্মসাৎ বা তছরুপ হয়েছে বলে প্রমাণ পাবে, সেই পরিমাণ পর্যন্ত অর্থদণ্ড দিতে পারে; অর্থদণ্ড আদায়ের পর তা সংশ্লিষ্ট তহবিলে জমা দেওয়া হবে [E3]\n\nতবে প্রদত্ত তথ্যের ভিত্তিতে, নির্দিষ্ট ঘটনায় শ্রম পরিচালকের সন্তুষ্টিজনক যুক্তিসংগত কারণ ছিল কি না বা আদালতে অপরাধ প্রমাণিত হবে কি না—এ বিষয়ে বলা যায় না [E3]",
+   "standalone_query": "মালিক তিন মাসের বেশি সময় ধরে শ্রমিকদের মজুরি থেকে কাটা প্রভিডেন্ট ফান্ডের টাকা জমা না দিলে তা কী অপরাধ এবং এর শাস্তি কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "LABOUR",
+    "PENAL"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "PENAL:405",
+     "label": "The Penal Code, 1860 — s.405 Criminal breach of trust"
+    },
+    {
+     "eid": "E2",
+     "record_id": "PENAL:406",
+     "label": "The Penal Code, 1860 — s.406 Punishment for criminal breach of trust"
+    },
+    {
+     "eid": "E3",
+     "record_id": "LABOUR:298",
+     "label": "Bangladesh Labour Act, 2006 — s.298 Penalty for embezzlement of provident fund and trade union funds"
+    },
+    {
+     "eid": "E4",
+     "record_id": "PENAL:409",
+     "label": "The Penal Code, 1860 — s.409 Criminal breach of trust by public servant, or by banker, merchant or agent"
+    },
+    {
+     "eid": "E5",
+     "record_id": "PENAL:407",
+     "label": "The Penal Code, 1860 — s.407 Criminal breach of trust by carrier, etc."
+    },
+    {
+     "eid": "E6",
+     "record_id": "PENAL:408",
+     "label": "The Penal Code, 1860 — s.408 Criminal breach of trust by clerk or servant"
+    },
+    {
+     "eid": "E7",
+     "record_id": "PENAL:410",
+     "label": "The Penal Code, 1860 — s.410 Stolen property"
+    },
+    {
+     "eid": "E8",
+     "record_id": "PENAL:462A",
+     "label": "The Penal Code, 1860 — s.462A Penalty for negligent conduct of bank officers and employees"
+    }
+   ],
+   "retrieved_rids": [
+    "LABOUR:298",
+    "LABOUR:291",
+    "LABOUR:293",
+    "LABOUR:286",
+    "LABOUR:288",
+    "LABOUR:234",
+    "LABOUR:164",
+    "LABOUR:204",
+    "LABOUR:27",
+    "LABOUR:32",
+    "LABOUR:23",
+    "LABOUR:155",
+    "LABOUR:48",
+    "LABOUR:270",
+    "LABOUR:334#2",
+    "LABOUR:206",
+    "LABOUR:309",
+    "LABOUR:338",
+    "LABOUR:396",
+    "LABOUR:277"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 37.31,
+   "error": null
+  },
+  "N29": {
+   "ok": true,
+   "query": "Under Section 8 of the Bangladesh Labour Act, who must record and sign the entries in a worker's service book?",
+   "decision": "accept",
+   "answer_text": "The employer must record the required entries in the worker’s service book at the start of employment and from time to time during employment. Both the employer and the worker must sign the entries. [E1]",
+   "standalone_query": "Under Section 8 of the Bangladesh Labour Act, who must record and sign the entries in a worker's service book?",
+   "plan_lang": "en",
+   "target_acts": [
+    "LABOUR"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "LABOUR:8",
+     "label": "Bangladesh Labour Act, 2006 — s.8 Inclusion in the service book"
+    },
+    {
+     "eid": "E2",
+     "record_id": "LABOUR:6",
+     "label": "Bangladesh Labour Act, 2006 — s.6 Service exterior"
+    },
+    {
+     "eid": "E3",
+     "record_id": "LABOUR:7",
+     "label": "Bangladesh Labour Act, 2006 — s.7 Service Book Form"
+    },
+    {
+     "eid": "E4",
+     "record_id": "LABOUR:90",
+     "label": "Bangladesh Labour Act, 2006 — s.90 Safety Record Book Maintenance"
+    },
+    {
+     "eid": "E5",
+     "record_id": "LABOUR:9",
+     "label": "Bangladesh Labour Act, 2006 — s.9 Worker register and ticket and card supply"
+    },
+    {
+     "eid": "E6",
+     "record_id": "LABOUR:2",
+     "label": "Bangladesh Labour Act, 2006 — s.2 Definitionss"
+    },
+    {
+     "eid": "E7",
+     "record_id": "LABOUR:120#2",
+     "label": "Bangladesh Labour Act, 2006 — s.120 Special Definitions of wages"
+    },
+    {
+     "eid": "E8",
+     "record_id": "LABOUR:180",
+     "label": "Bangladesh Labour Act, 2006 — s.180 Workers' special rights and the right to organize"
+    }
+   ],
+   "retrieved_rids": [
+    "LABOUR:8",
+    "LABOUR:6",
+    "LABOUR:7",
+    "LABOUR:90",
+    "LABOUR:9",
+    "LABOUR:128",
+    "LABOUR:66",
+    "LABOUR:47",
+    "LABOUR:181",
+    "LABOUR:353",
+    "LABOUR:82#2",
+    "LABOUR:293",
+    "LABOUR:396",
+    "LABOUR:2",
+    "LABOUR:120#2",
+    "LABOUR:180",
+    "LABOUR:231",
+    "LABOUR:233",
+    "LABOUR:275",
+    "LABOUR:305#2"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 13.09,
+   "error": null
+  },
+  "N30": {
+   "ok": true,
+   "query": "চা বাগান শ্রমিক ভবিষ্য তহবিলের নিয়ন্ত্রকের দায়িত্ব কী?",
+   "decision": "accept",
+   "answer_text": "চা-বাগান শ্রমিক ভবিষ্য তহবিলের নিয়ন্ত্রকের দায়িত্ব হলো—\n- তহবিলের প্রধান নির্বাহী কর্মকর্তা হিসেবে কাজ করা [E1]\n- ট্রাস্টি বোর্ডের সাধারণ তত্ত্বাবধান ও নিয়ন্ত্রণে দায়িত্ব পালন করা এবং বোর্ডের সচিবের দায়িত্ব পালন করা [E1]\n- বোর্ডের সভায় অংশ নেওয়া, তবে ভোট না দেওয়া [E1]\n- বোর্ডের চেয়ারম্যানের সঙ্গে পরামর্শ করে সভা আহ্বান করা এবং সভার কার্যবিবরণী লিপিবদ্ধ ও সংরক্ষণ করা [E1]\n- ট্রাস্টি বোর্ডের সিদ্ধান্ত বাস্তবায়ন করা [E1]\n- প্রয়োজনে চা-বাগান মালিকের কাছ থেকে ভবিষ্য তহবিল-সংক্রান্ত হিসাব তলব করা [E1]\n- যুক্তিসংগত সময়ে নোটিশ দিয়ে চা-বাগান বা সংশ্লিষ্ট বাড়িতে প্রবেশ করে শ্রমিকদের নিয়োগ বা মজুরি পরিশোধ-সংক্রান্ত হিসাবপত্র, রেজিস্টার ও অন্যান্য দলিল পরীক্ষা করার জন্য তলব করা [E1]\n- মালিক, কর্মকর্তা, কর্মচারী, প্রতিনিধি, সংশ্লিষ্ট দায়িত্বপ্রাপ্ত ব্যক্তি বা চা-বাগানের বর্তমান বা সাবেক শ্রমিককে এসব বিষয়ে পরীক্ষা করা [E1]\n- বিধি দ্বারা নির্ধারিত অন্যান্য ক্ষমতা প্রয়োগ করা [E1]",
+   "standalone_query": "চা বাগান শ্রমিক ভবিষ্য তহবিলের নিয়ন্ত্রকের দায়িত্ব কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "LABOUR"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "LABOUR:320",
+     "label": "Bangladesh Labour Act, 2006 — s.320 Tea Garden Workers Provident Fund Controller"
+    },
+    {
+     "eid": "E2",
+     "record_id": "LABOUR:265",
+     "label": "Bangladesh Labour Act, 2006 — s.265 Tea Garden Workers Provident Fund"
+    },
+    {
+     "eid": "E3",
+     "record_id": "LABOUR:268",
+     "label": "Bangladesh Labour Act, 2006 — s.268 Subscription"
+    },
+    {
+     "eid": "E4",
+     "record_id": "LABOUR:95",
+     "label": "Bangladesh Labour Act, 2006 — s.95 Recreational and educational facilities in tea gardens"
+    },
+    {
+     "eid": "E5",
+     "record_id": "LABOUR:264",
+     "label": "Bangladesh Labour Act, 2006 — s.264 307[Participation in provident fund or universal pension scheme for workers of private sector establishments]"
+    },
+    {
+     "eid": "E6",
+     "record_id": "LABOUR:266",
+     "label": "Bangladesh Labour Act, 2006 — s.266 Tea Garden Workers Provident Fund Board of Trustees"
+    },
+    {
+     "eid": "E7",
+     "record_id": "LABOUR:29",
+     "label": "Bangladesh Labour Act, 2006 — s.29 Provident fund payment"
+    },
+    {
+     "eid": "E8",
+     "record_id": "LABOUR:273",
+     "label": "Bangladesh Labour Act, 2006 — s.273 Provident Fund for Newspaper Workers"
+    }
+   ],
+   "retrieved_rids": [
+    "LABOUR:320",
+    "LABOUR:265",
+    "LABOUR:95",
+    "LABOUR:264",
+    "LABOUR:268",
+    "LABOUR:266",
+    "LABOUR:96",
+    "LABOUR:270",
+    "LABOUR:97",
+    "LABOUR:29",
+    "LABOUR:273",
+    "LABOUR:235",
+    "LABOUR:2",
+    "LABOUR:120#2",
+    "LABOUR:180",
+    "LABOUR:231",
+    "LABOUR:233",
+    "LABOUR:275",
+    "LABOUR:305#2",
+    "LABOUR:344"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 45.15,
+   "error": null
+  },
+  "N31": {
+   "ok": true,
+   "query": "Some workers started collecting extra money for a trade union that is not registered yet. Is that allowed?",
+   "decision": "accept",
+   "answer_text": "No. An unregistered trade union cannot operate as a trade union, and no person may collect any subscription for its fund other than membership subscriptions. [E1] Therefore, collecting “extra money” for that union is not legally permitted if it is money other than membership dues. [E1]",
+   "standalone_query": "Is it legally permitted under Bangladesh labour law for workers to collect subscriptions or funds for a trade union that is not yet registered?",
+   "plan_lang": "en",
+   "target_acts": [
+    "LABOUR"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "LABOUR:192",
+     "label": "Bangladesh Labour Act, 2006 — s.192 It is prohibited to operate any trade union without registration."
+    },
+    {
+     "eid": "E2",
+     "record_id": "LABOUR:335",
+     "label": "Bangladesh Labour Act, 2006 — s.335 Penalties for activities of unregistered trade unions"
+    },
+    {
+     "eid": "E3",
+     "record_id": "LABOUR:179",
+     "label": "Bangladesh Labour Act, 2006 — s.179 Required items for registration"
+    },
+    {
+     "eid": "E4",
+     "record_id": "LABOUR:196",
+     "label": "Bangladesh Labour Act, 2006 — s.196 Unfair labor practices on the part of workers"
+    },
+    {
+     "eid": "E5",
+     "record_id": "LABOUR:200",
+     "label": "Bangladesh Labour Act, 2006 — s.200 Registration of Trade Union Federation"
+    },
+    {
+     "eid": "E6",
+     "record_id": "LABOUR:194",
+     "label": "Bangladesh Labour Act, 2006 — s.194 Statutory incorporation of registered trade unions"
+    },
+    {
+     "eid": "E7",
+     "record_id": "LABOUR:176",
+     "label": "Bangladesh Labour Act, 2006 — s.176 Trade Union of Employers and Workers 181 [Association or Society]"
+    },
+    {
+     "eid": "E8",
+     "record_id": "LABOUR:178",
+     "label": "Bangladesh Labour Act, 2006 — s.178 Required information for application"
+    }
+   ],
+   "retrieved_rids": [
+    "LABOUR:192",
+    "LABOUR:179",
+    "LABOUR:194",
+    "LABOUR:200",
+    "LABOUR:176",
+    "LABOUR:229",
+    "LABOUR:196",
+    "LABOUR:353",
+    "LABOUR:335",
+    "LABOUR:298",
+    "LABOUR:349",
+    "LABOUR:198",
+    "LABOUR:195",
+    "LABOUR:178",
+    "LABOUR:225",
+    "LABOUR:186",
+    "LABOUR:190",
+    "LABOUR:336",
+    "LABOUR:291",
+    "LABOUR:191"
+   ],
+   "trust_score": 0.9166666666666666,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 22.97,
+   "error": null
+  },
+  "N32": {
+   "ok": true,
+   "query": "শ্রমিককে দেওয়া বাসস্থান বা সুবিধার জন্য কি মজুরি থেকে টাকা কাটা যায়?",
+   "decision": "accept",
+   "answer_text": "হ্যাঁ, তবে শর্তসাপেক্ষে। আইন অনুমোদিত কর্তন ছাড়া মজুরি থেকে টাকা কাটা যায় না; অনুমোদিত কর্তনের মধ্যে মালিকের দেওয়া বাসস্থান এবং সরকার-অনুমোদিত সুযোগ-সুবিধা বা সেবার জন্য কর্তন রয়েছে। [E4]\n\nবাসস্থান, সুবিধা বা সেবা শ্রমিক গ্রহণ না করলে এ ধরনের কর্তন করা যাবে না, এবং কর্তন তার মূল্যের বেশি হতে পারবে না। সুবিধা বা সেবার ক্ষেত্রে সরকারের আরোপিত শর্তও প্রযোজ্য। [E3]\n\nসুবিধা বা সেবা গ্রহণের সঙ্গে সম্পর্কিত কর্তনের নির্দিষ্ট পদ্ধতি বা সব প্রযোজ্য শর্তের বিস্তারিত দেওয়া প্রমাণে নেই। [E3][E4]",
+   "standalone_query": "শ্রমিককে দেওয়া বাসস্থান বা অন্যান্য সুবিধার জন্য কি মজুরি থেকে টাকা কাটা যায়?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "LABOUR"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "LABOUR:204",
+     "label": "Bangladesh Labour Act, 2006 — s.204 263[Deduction from wages (check-off)]"
+    },
+    {
+     "eid": "E2",
+     "record_id": "LABOUR:129",
+     "label": "Bangladesh Labour Act, 2006 — s.129 Deduction from wages to collect a loan or advance"
+    },
+    {
+     "eid": "E3",
+     "record_id": "LABOUR:128#2",
+     "label": "Bangladesh Labour Act, 2006 — s.128 Wage deduction for services rendered"
+    },
+    {
+     "eid": "E4",
+     "record_id": "LABOUR:125",
+     "label": "Bangladesh Labour Act, 2006 — s.125 Deductibles from wages"
+    },
+    {
+     "eid": "E5",
+     "record_id": "LABOUR:130#2",
+     "label": "Bangladesh Labour Act, 2006 — s.130 Other deductions from wages"
+    },
+    {
+     "eid": "E6",
+     "record_id": "LABOUR:32",
+     "label": "Bangladesh Labour Act, 2006 — s.32 Eviction from residence"
+    },
+    {
+     "eid": "E7",
+     "record_id": "LABOUR:127",
+     "label": "Bangladesh Labour Act, 2006 — s.127 Deduction of wages for loss or destruction"
+    },
+    {
+     "eid": "E8",
+     "record_id": "LABOUR:23",
+     "label": "Bangladesh Labour Act, 2006 — s.23 Punishment In case of misconduct and punishment"
+    }
+   ],
+   "retrieved_rids": [
+    "LABOUR:204",
+    "LABOUR:128#2",
+    "LABOUR:125",
+    "LABOUR:32",
+    "LABOUR:129",
+    "LABOUR:126",
+    "LABOUR:119",
+    "LABOUR:286",
+    "LABOUR:249#2",
+    "LABOUR:164",
+    "LABOUR:130#2",
+    "LABOUR:127",
+    "LABOUR:199",
+    "LABOUR:61",
+    "LABOUR:166",
+    "LABOUR:23",
+    "LABOUR:48",
+    "LABOUR:225",
+    "LABOUR:25",
+    "LABOUR:2"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 33.25,
+   "error": null
+  },
+  "N33": {
+   "ok": true,
+   "query": "How is the money from an execution sale shared when several decree-holders have applied against the same judgment-debtor?",
+   "decision": "accept",
+   "answer_text": "The sale proceeds are shared proportionally among all decree-holders who, before the Court received the assets, applied for execution of money decrees against the same judgment-debtor and had not obtained satisfaction. [E1]\n\nThe costs of realizing the assets are deducted first. [E1]\n\nIf immovable property is sold to discharge an encumbrance, the proceeds are applied first to sale costs, then to the decree amount, then to interest and principal due on later encumbrances, and only afterwards proportionally among the qualifying decree-holders. [E1]\n\nA mortgagee or other encumbrancer is not entitled to share in a surplus where property is sold subject to a mortgage or charge. [E1]\n\nThe evidence does not state the precise calculation method for each decree-holder’s proportional share. [E1]",
+   "standalone_query": "How is the money from an execution sale shared when several decree-holders have applied against the same judgment-debtor under the Code of Civil Procedure?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CPC:73",
+     "label": "The Code of Civil Procedure, 1908 — s.73 Proceeds of execution-sale to be rateably distributed among decree-holders."
+    },
+    {
+     "eid": "E2",
+     "record_id": "CPC:52",
+     "label": "The Code of Civil Procedure, 1908 — s.52 Enforcement of decree against legal representative."
+    },
+    {
+     "eid": "E3",
+     "record_id": "CPC:51",
+     "label": "The Code of Civil Procedure, 1908 — s.51 Powers of Court to enforce execution."
+    },
+    {
+     "eid": "E4",
+     "record_id": "CPC:49",
+     "label": "The Code of Civil Procedure, 1908 — s.49 Transferee"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CPC:60",
+     "label": "The Code of Civil Procedure, 1908 — s.60 Property liable to attachment and sale in execution of decree."
+    },
+    {
+     "eid": "E6",
+     "record_id": "CPC:54",
+     "label": "The Code of Civil Procedure, 1908 — s.54 Partition of estate or separation of share."
+    },
+    {
+     "eid": "E7",
+     "record_id": "CPC:50",
+     "label": "The Code of Civil Procedure, 1908 — s.50 Legal representative"
+    },
+    {
+     "eid": "E8",
+     "record_id": "CPC:46",
+     "label": "The Code of Civil Procedure, 1908 — s.46 Precepts"
+    }
+   ],
+   "retrieved_rids": [
+    "CPC:73",
+    "CPC:52",
+    "CPC:51",
+    "CPC:49",
+    "CPC:60",
+    "CPC:54",
+    "CPC:50",
+    "CPC:63",
+    "CPC:67",
+    "CPC:114",
+    "CPC:46",
+    "CPC:53",
+    "CPC:92",
+    "CPC:64",
+    "CPC:68",
+    "CPC:74",
+    "CPC:2",
+    "CPC:24",
+    "CPC:37",
+    "CPC:91"
+   ],
+   "trust_score": 0.9833333333333334,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 38.11,
+   "error": null
+  },
+  "N34": {
+   "ok": true,
+   "query": "দেওয়ানি কার্যবিধির ৪৮ ধারা অনুযায়ী ডিক্রি জারির আবেদনের সময়সীমা কত বছর?",
+   "decision": "accept",
+   "answer_text": "সাধারণভাবে, নিষেধাজ্ঞামূলক ডিক্রি নয় এমন ডিক্রি কার্যকরের নতুন আবেদন ডিক্রির তারিখ থেকে ১২ বছরের মধ্যে করতে হয়। [E1] ডিক্রিতে নির্দিষ্ট তারিখে বা পর্যায়ক্রমে অর্থ প্রদান বা সম্পত্তি হস্তান্তরের নির্দেশ থাকলে, সময় গণনা হয় সেই অর্থ প্রদান বা হস্তান্তরে ব্যর্থতার তারিখ থেকে। [E1] রায়-ঋণগ্রহীতা আবেদন করার ঠিক আগের ১২ বছরের মধ্যে প্রতারণা বা বলপ্রয়োগ করে ডিক্রি কার্যকর করা ঠেকিয়ে থাকলে ব্যতিক্রম প্রযোজ্য হতে পারে। [E1]",
+   "standalone_query": "দেওয়ানি কার্যবিধির ৪৮ ধারা অনুযায়ী ডিক্রি জারির আবেদনের সময়সীমা কত বছর?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "CPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CPC:48",
+     "label": "The Code of Civil Procedure, 1908 — s.48 Execution barred in certain cases."
+    },
+    {
+     "eid": "E2",
+     "record_id": "CPC:58",
+     "label": "The Code of Civil Procedure, 1908 — s.58 Detention and release."
+    },
+    {
+     "eid": "E3",
+     "record_id": "CPC:82",
+     "label": "The Code of Civil Procedure, 1908 — s.82 Execution of decree."
+    },
+    {
+     "eid": "E4",
+     "record_id": "CPC:80",
+     "label": "The Code of Civil Procedure, 1908 — s.80 Notice"
+    },
+    {
+     "eid": "E5",
+     "record_id": "CPC:46",
+     "label": "The Code of Civil Procedure, 1908 — s.46 Precepts"
+    },
+    {
+     "eid": "E6",
+     "record_id": "CPC:74",
+     "label": "The Code of Civil Procedure, 1908 — s.74 Resistance to execution."
+    },
+    {
+     "eid": "E7",
+     "record_id": "CPC:51",
+     "label": "The Code of Civil Procedure, 1908 — s.51 Powers of Court to enforce execution."
+    },
+    {
+     "eid": "E8",
+     "record_id": "CPC:50",
+     "label": "The Code of Civil Procedure, 1908 — s.50 Legal representative"
+    }
+   ],
+   "retrieved_rids": [
+    "CPC:48",
+    "CPC:58",
+    "CPC:82",
+    "CPC:80",
+    "CPC:46",
+    "CPC:74",
+    "CPC:50",
+    "CPC:43",
+    "CPC:152",
+    "CPC:145",
+    "CPC:51",
+    "CPC:42",
+    "CPC:63",
+    "CPC:60",
+    "CPC:2",
+    "CPC:24",
+    "CPC:37",
+    "CPC:91",
+    "CPC:153"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 16.94,
+   "error": null
+  },
+  "N35": {
+   "ok": true,
+   "query": "I paid for land bought at a court auction, but the sale certificate is in my brother's name. Can I sue him saying he bought it on my behalf?",
+   "decision": "accept",
+   "answer_text": "Generally, no. The Code says a suit cannot be maintained against someone claiming title under a court-certified purchase on the ground that the purchase was made on the plaintiff’s behalf. [E1]\n\nThere is a stated exception: a suit may seek a declaration that the certified purchaser’s name was put in the certificate fraudulently or without the real purchaser’s consent. [E1]\n\nSo, on the facts given, the Code bars a suit based only on your claim that your brother bought the land on your behalf; whether the exception applies depends on facts not provided. [E1]",
+   "standalone_query": "Can a person maintain a suit against a certified purchaser of land bought at a court auction on the ground that the purchase was made on their behalf under the Code of Civil Procedure, 1908?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CPC:66",
+     "label": "The Code of Civil Procedure, 1908 — s.66 Suit against purchaser not maintainable on ground of purchase being on behalf of plaintiff."
+    },
+    {
+     "eid": "E2",
+     "record_id": "CPC:60#2",
+     "label": "The Code of Civil Procedure, 1908 — s.60 Suits against Rulers."
+    },
+    {
+     "eid": "E3",
+     "record_id": "CPC:74",
+     "label": "The Code of Civil Procedure, 1908 — s.74 Resistance to execution."
+    },
+    {
+     "eid": "E4",
+     "record_id": "CPC:18",
+     "label": "The Code of Civil Procedure, 1908 — s.18 Place of institution of suit where local limits of jurisdiction of Courts are uncertain."
+    },
+    {
+     "eid": "E5",
+     "record_id": "CPC:72",
+     "label": "The Code of Civil Procedure, 1908 — s.72 Where Court may authorise Collector to stay public sale of land."
+    },
+    {
+     "eid": "E6",
+     "record_id": "CPC:3",
+     "label": "The Code of Civil Procedure, 1908 — s.3 Subordination of Courts."
+    },
+    {
+     "eid": "E7",
+     "record_id": "CPC:19",
+     "label": "The Code of Civil Procedure, 1908 — s.19 Suits for compensation for wrongs to person or movables."
+    },
+    {
+     "eid": "E8",
+     "record_id": "CPC:92",
+     "label": "The Code of Civil Procedure, 1908 — s.92 Public charities"
+    }
+   ],
+   "retrieved_rids": [
+    "CPC:66",
+    "CPC:18",
+    "CPC:72",
+    "CPC:19",
+    "CPC:16",
+    "CPC:60#2",
+    "CPC:17",
+    "CPC:114",
+    "CPC:74",
+    "CPC:1",
+    "CPC:60",
+    "CPC:65",
+    "CPC:83",
+    "CPC:12",
+    "CPC:95",
+    "CPC:61#2",
+    "CPC:92",
+    "CPC:9",
+    "CPC:14",
+    "CPC:86A"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 25.71,
+   "error": null
+  },
+  "N36": {
+   "ok": true,
+   "query": "What power does the Government have under Section 67 of the Code of Civil Procedure about sales of land in execution of decrees?",
+   "decision": "accept",
+   "answer_text": "The Government may, by notification in the official Gazette, make rules for a local area imposing conditions on the sale of any class of interests in land in execution of decrees for payment of money, where it considers those interests so uncertain or weak that their value cannot be fixed. [E1]\n\nIf special rules on such land sales were already in force when the Code began operating in a local area, the Government may, by Gazette notification, continue those rules or modify them, and the notification must state the rules continued or modified. [E1]",
+   "standalone_query": "What power does the Government have under Section 67 of the Code of Civil Procedure about sales of land in execution of decrees?",
+   "plan_lang": "en",
+   "target_acts": [
+    "CPC"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "CPC:67",
+     "label": "The Code of Civil Procedure, 1908 — s.67 Power for Government to make rules as to sales of land in execution of decrees for payment of money."
+    },
+    {
+     "eid": "E2",
+     "record_id": "CPC:68",
+     "label": "The Code of Civil Procedure, 1908 — s.68 Power to prescribe rules for transferring to Collector execution of certain decrees."
+    },
+    {
+     "eid": "E3",
+     "record_id": "CPC:72",
+     "label": "The Code of Civil Procedure, 1908 — s.72 Where Court may authorise Collector to stay public sale of land."
+    },
+    {
+     "eid": "E4",
+     "record_id": "CPC:73",
+     "label": "The Code of Civil Procedure, 1908 — s.73 Proceeds of execution-sale to be rateably distributed among decree-holders."
+    },
+    {
+     "eid": "E5",
+     "record_id": "CPC:60",
+     "label": "The Code of Civil Procedure, 1908 — s.60 Property liable to attachment and sale in execution of decree."
+    },
+    {
+     "eid": "E6",
+     "record_id": "CPC:70",
+     "label": "The Code of Civil Procedure, 1908 — s.70 Rules of procedure."
+    },
+    {
+     "eid": "E7",
+     "record_id": "CPC:61",
+     "label": "The Code of Civil Procedure, 1908 — s.61 Partial exemption of agricultural produce."
+    },
+    {
+     "eid": "E8",
+     "record_id": "CPC:51",
+     "label": "The Code of Civil Procedure, 1908 — s.51 Powers of Court to enforce execution."
+    }
+   ],
+   "retrieved_rids": [
+    "CPC:67",
+    "CPC:68",
+    "CPC:72",
+    "CPC:70",
+    "CPC:60",
+    "CPC:73",
+    "CPC:51",
+    "CPC:61",
+    "CPC:31#2",
+    "CPC:114",
+    "CPC:61#2",
+    "CPC:39",
+    "CPC:2",
+    "CPC:24",
+    "CPC:37",
+    "CPC:91",
+    "CPC:153"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 20.68,
+   "error": null
+  },
+  "N37": {
+   "ok": true,
+   "query": "মিথ্যা ইলেকট্রনিক স্বাক্ষর সার্টিফিকেট প্রকাশ করার শাস্তি কী?",
+   "decision": "accept",
+   "answer_text": "মিথ্যা ইলেকট্রনিক স্বাক্ষর সার্টিফিকেট ইচ্ছাকৃতভাবে প্রকাশ বা অন্যের প্রাপ্তিসাধ্য করা অপরাধ। এর শাস্তি অনধিক ২ বছর কারাদণ্ড, অথবা অনধিক ২ লক্ষ টাকা অর্থদণ্ড, অথবা উভয় দণ্ড। [E1]",
+   "standalone_query": "মিথ্যা ইলেকট্রনিক স্বাক্ষর সার্টিফিকেট প্রকাশ করার শাস্তি কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "ICT"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "ICT:64",
+     "label": "Information and Communication Technology Act, 2006 — s.64 Offence and penalties for publishing false electronic signature certificates"
+    },
+    {
+     "eid": "E2",
+     "record_id": "ICT:65",
+     "label": "Information and Communication Technology Act, 2006 — s.65 Offence regarding disclosure of electronic signature certificates for the purpose of fraud, etc. and its penalty."
+    },
+    {
+     "eid": "E3",
+     "record_id": "ICT:35",
+     "label": "Information and Communication Technology Act, 2006 — s.35 To reveal some things"
+    },
+    {
+     "eid": "E4",
+     "record_id": "ICT:62",
+     "label": "Information and Communication Technology Act, 2006 — s.62 Offence on false representation and concealment of information and its penalties"
+    },
+    {
+     "eid": "E5",
+     "record_id": "ICT:38",
+     "label": "Information and Communication Technology Act, 2006 — s.38 Electronic signature certificate cancellation"
+    },
+    {
+     "eid": "E6",
+     "record_id": "ICT:44",
+     "label": "Information and Communication Technology Act, 2006 — s.44 Customer security system control"
+    },
+    {
+     "eid": "E7",
+     "record_id": "ICT:63",
+     "label": "Information and Communication Technology Act, 2006 — s.63 Offence on disclosure of secrets and its penalties"
+    },
+    {
+     "eid": "E8",
+     "record_id": "ICT:5",
+     "label": "Information and Communication Technology Act, 2006 — s.5 Electronic record authentication by electronic signature"
+    }
+   ],
+   "retrieved_rids": [
+    "ICT:64",
+    "ICT:65",
+    "ICT:35",
+    "ICT:38",
+    "ICT:44",
+    "ICT:62",
+    "ICT:39",
+    "ICT:63",
+    "ICT:5",
+    "ICT:58",
+    "ICT:2",
+    "ICT:22",
+    "ICT:87"
+   ],
+   "trust_score": 0.9166666666666666,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 19.67,
+   "error": null
+  },
+  "N38": {
+   "ok": true,
+   "query": "সরল বিশ্বাসে নেওয়া কোনো পদক্ষেপের কারণে ক্ষতি হলে কি তথ্য ও যোগাযোগ প্রযুক্তি আইনের অধীনে নিয়ন্ত্রকের বিরুদ্ধে মামলা করা যায়?",
+   "decision": "accept",
+   "answer_text": "না—তথ্য ও যোগাযোগ প্রযুক্তি আইন বা এর অধীন প্রণীত বিধি/প্রবিধানের অধীন সরল বিশ্বাসে করা কোনো কার্যের ফলে ক্ষতি হলে বা হওয়ার সম্ভাবনা থাকলে, সেই কারণে নিয়ন্ত্রকের বিরুদ্ধে কোনো দেওয়ানী বা ফৌজদারী মামলা বা অন্য কোনো আইনগত কার্যক্রম গ্রহণ করা যায় না। [E1]\n\nএই সুরক্ষা সরল বিশ্বাসে এবং আইন, বিধি বা প্রবিধানের অধীন করা কার্যের ক্ষেত্রে প্রযোজ্য; এর বাইরে কোনো পরিস্থিতি সম্পর্কে প্রদত্ত প্রমাণ উত্তর দেয় না। [E1]",
+   "standalone_query": "সরল বিশ্বাসে নেওয়া কোনো পদক্ষেপের কারণে ক্ষতি হলে কি তথ্য ও যোগাযোগ প্রযুক্তি আইনের অধীনে নিয়ন্ত্রকের বিরুদ্ধে মামলা করা যায়?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "ICT"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "ICT:86",
+     "label": "Information and Communication Technology Act, 2006 — s.86 Protection of good faith actions"
+    },
+    {
+     "eid": "E2",
+     "record_id": "ICT:80",
+     "label": "Information and Communication Technology Act, 2006 — s.80 13 [***] Power of detention or arrest"
+    },
+    {
+     "eid": "E3",
+     "record_id": "ICT:76",
+     "label": "Information and Communication Technology Act, 2006 — s.76 Offence Power of investigation, etc."
+    },
+    {
+     "eid": "E4",
+     "record_id": "ICT:60",
+     "label": "Information and Communication Technology Act, 2006 — s.60 Penalty for disobeying the controller's instructions in an emergency situation"
+    },
+    {
+     "eid": "E5",
+     "record_id": "ICT:61",
+     "label": "Information and Communication Technology Act, 2006 — s.61 Offence and its penalties regarding access to protected systems"
+    },
+    {
+     "eid": "E6",
+     "record_id": "ICT:62",
+     "label": "Information and Communication Technology Act, 2006 — s.62 Offence on false representation and concealment of information and its penalties"
+    },
+    {
+     "eid": "E7",
+     "record_id": "ICT:2",
+     "label": "Information and Communication Technology Act, 2006 — s.2 Definitions"
+    },
+    {
+     "eid": "E8",
+     "record_id": "ICT:67",
+     "label": "Information and Communication Technology Act, 2006 — s.67 Offence Occurrence by company, etc."
+    }
+   ],
+   "retrieved_rids": [
+    "ICT:86",
+    "ICT:60",
+    "ICT:61",
+    "ICT:62",
+    "ICT:53",
+    "ICT:63",
+    "ICT:59",
+    "ICT:79",
+    "ICT:21",
+    "ICT:34",
+    "ICT:2",
+    "ICT:3",
+    "ICT:1",
+    "ICT:37",
+    "ICT:24",
+    "ICT:88",
+    "ICT:80",
+    "ICT:76",
+    "ICT:67",
+    "ICT:29"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 26.55,
+   "error": null
+  },
+  "N39": {
+   "ok": true,
+   "query": "Under the ICT Act, how can the receipt of an electronic record be acknowledged?",
+   "decision": "accept",
+   "answer_text": "If the sender and recipient have not agreed on a particular form or method, receipt may be acknowledged by an automatic or other communication from the recipient, or by any action that indicates to the sender that the record was received. [E2]\n\nIf the sender makes acknowledgment a condition of sending, the record is not treated as sent until the recipient acknowledges it as required. [E2] If no acknowledgment condition was imposed and none arrives within the specified time—or, if no time was specified, within a reasonable time—the sender may notify the recipient and set a reasonable further period; if acknowledgment still does not arrive, the sender may treat the record as never sent, after notifying the recipient. [E2]",
+   "standalone_query": "Under the Information and Communication Technology Act, 2006, how can the receipt of an electronic record be acknowledged?",
+   "plan_lang": "en",
+   "target_acts": [
+    "ICT"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "ICT:2",
+     "label": "Information and Communication Technology Act, 2006 — s.2 Definitions"
+    },
+    {
+     "eid": "E2",
+     "record_id": "ICT:14",
+     "label": "Information and Communication Technology Act, 2006 — s.14 Acknowledgement"
+    },
+    {
+     "eid": "E3",
+     "record_id": "ICT:15",
+     "label": "Information and Communication Technology Act, 2006 — s.15 Time and place of sending and receiving electronic records"
+    },
+    {
+     "eid": "E4",
+     "record_id": "ICT:13",
+     "label": "Information and Communication Technology Act, 2006 — s.13 Recognition"
+    },
+    {
+     "eid": "E5",
+     "record_id": "ICT:5",
+     "label": "Information and Communication Technology Act, 2006 — s.5 Electronic record authentication by electronic signature"
+    },
+    {
+     "eid": "E6",
+     "record_id": "ICT:42",
+     "label": "Information and Communication Technology Act, 2006 — s.42 Obtaining an electronic signature certificate"
+    },
+    {
+     "eid": "E7",
+     "record_id": "ICT:88",
+     "label": "Information and Communication Technology Act, 2006 — s.88 Power to make rules"
+    },
+    {
+     "eid": "E8",
+     "record_id": "ICT:6",
+     "label": "Information and Communication Technology Act, 2006 — s.6 Legal recognition of electronic records"
+    }
+   ],
+   "retrieved_rids": [
+    "ICT:14",
+    "ICT:15",
+    "ICT:5",
+    "ICT:42",
+    "ICT:6",
+    "ICT:9",
+    "ICT:13",
+    "ICT:16",
+    "ICT:12",
+    "ICT:8",
+    "ICT:2",
+    "ICT:88",
+    "ICT:53",
+    "ICT:20",
+    "ICT:82",
+    "ICT:68",
+    "ICT:22",
+    "ICT:17",
+    "ICT:36",
+    "ICT:87"
+   ],
+   "trust_score": 1.0,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 17.6,
+   "error": null
+  },
+  "N40": {
+   "ok": true,
+   "query": "তথ্য ও যোগাযোগ প্রযুক্তি আইনের ৫৯ ধারায় নিয়ন্ত্রকের নির্দেশ অমান্য করার শাস্তি কী?",
+   "decision": "accept",
+   "answer_text": "ধারা ৫৯ অনুযায়ী নিয়ন্ত্রকের নির্দেশ অমান্য করা অপরাধ। এর শাস্তি অনধিক ১ বছর কারাদণ্ড, বা অনধিক ১ লাখ টাকা অর্থদণ্ড, বা উভয় দণ্ড। [E2]",
+   "standalone_query": "তথ্য ও যোগাযোগ প্রযুক্তি আইনের ৫৯ ধারায় নিয়ন্ত্রকের নির্দেশ অমান্য করার শাস্তি কী?",
+   "plan_lang": "bn",
+   "target_acts": [
+    "ICT"
+   ],
+   "ledger": [
+    {
+     "eid": "E1",
+     "record_id": "ICT:60",
+     "label": "Information and Communication Technology Act, 2006 — s.60 Penalty for disobeying the controller's instructions in an emergency situation"
+    },
+    {
+     "eid": "E2",
+     "record_id": "ICT:59",
+     "label": "Information and Communication Technology Act, 2006 — s.59 Offence regarding violation of instructions and its penalties"
+    },
+    {
+     "eid": "E3",
+     "record_id": "ICT:53",
+     "label": "Information and Communication Technology Act, 2006 — s.53 Fine"
+    },
+    {
+     "eid": "E4",
+     "record_id": "ICT:45",
+     "label": "Information and Communication Technology Act, 2006 — s.45 Power of the controller to issue instructions"
+    },
+    {
+     "eid": "E5",
+     "record_id": "ICT:53#4",
+     "label": "Information and Communication Technology Act, 2006 — s.53 [Extinct]"
+    },
+    {
+     "eid": "E6",
+     "record_id": "ICT:49",
+     "label": "Information and Communication Technology Act, 2006 — s.49 Remedies for failure to submit information, books, etc."
+    },
+    {
+     "eid": "E7",
+     "record_id": "ICT:53#3",
+     "label": "Information and Communication Technology Act, 2006 — s.53 [Extinct]"
+    },
+    {
+     "eid": "E8",
+     "record_id": "ICT:52",
+     "label": "Information and Communication Technology Act, 2006 — s.52 The regulator's power to issue injunctive orders in cases of potential violations"
+    }
+   ],
+   "retrieved_rids": [
+    "ICT:60",
+    "ICT:59",
+    "ICT:45",
+    "ICT:61",
+    "ICT:52",
+    "ICT:58",
+    "ICT:51",
+    "ICT:46",
+    "ICT:49",
+    "ICT:63",
+    "ICT:53#4",
+    "ICT:53#3",
+    "ICT:87",
+    "ICT:2",
+    "ICT:53#5",
+    "ICT:53#2",
+    "ICT:3",
+    "ICT:1",
+    "ICT:53",
+    "ICT:50"
+   ],
+   "trust_score": 0.9166666666666666,
+   "verifier_decision": "accept",
+   "verifier_feedback": "",
+   "retrieval_iter": 0,
+   "regen_iter": 1,
+   "latency_sec": 19.86,
+   "error": null
+  }
+ }
+}

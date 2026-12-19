@@ -1,0 +1,11 @@
+﻿id,kind,turn2_query,rewritten_as,turn1_answered,turn1_gold_cited,turn2_answered,turn2_r5,turn2_gold_in_evidence,turn2_gold_cited,turn2_lang_match,turn2_trust,turn2_latency,judge
+F01,pronoun,What is the punishment for it?,What is the punishment for theft under the Penal Code?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,15.99,correct
+F02,pronoun,"What if it does not amount to murder, what is the punishment then?",What is the punishment for culpable homicide not amounting to murder under the Penal Code?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,24.41,correct
+F03,pronoun,And how long can someone go to jail for that?,What is the maximum term of imprisonment or punishment for the offence of cheating under the Penal Code of Bangladesh?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,19.78,correct
+F04,elliptical,আর উৎসব ছুটি কত দিন?,বাংলাদেশ শ্রম আইন অনুযায়ী একজন শ্রমিক বছরে কত দিনের উৎসব ছুটি পান?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,12.2,correct
+F05,pronoun,"After that arrest, how long can they keep the person before taking him to a magistrate?","After an arrest without a warrant, how long can the police detain the person before producing them before a magistrate under Bangladeshi law?",1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9166666666666666,24.24,correct
+F06,elliptical,সেই সুবিধার টাকা কীভাবে হিসাব করা হয়?,বাংলাদেশ শ্রম আইন অনুযায়ী নারী শ্রমিকের প্রসূতি কল্যাণ সুবিধার টাকা কীভাবে হিসাব করা হয়?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9791666666666666,55.28,correct
+F07,pronoun,Who can file the application for it?,"Who is entitled to file an application or petition for winding up of a company by the court under the Companies Act, 1994?",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,36.03,partial
+F08,language switch EN->BN,এর শাস্তি কী?,দণ্ডবিধির অধীনে চাঁদাবাজির (extortion) শাস্তি কী?,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.9791666666666666,47.23,correct
+F09,language switch BN->EN,Is the punishment higher if the theft happens inside a house?,"Under the Penal Code of Bangladesh, is the punishment higher if the theft is committed inside a dwelling house?",1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,23.53,correct
+F10,topic change (must not reuse old topic),What does the Labour Act say about annual leave with wages?,What does the Bangladesh Labour Act say about annual leave with wages?,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.9166666666666666,37.31,partial

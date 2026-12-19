@@ -42,6 +42,18 @@ DISCLAIMER = (
     "Consult a qualified lawyer for advice on your specific situation."
 )
 
+# Official page of each Act on the Laws of Bangladesh website, so a reader can
+# check a cited section against the government text.
+OFFICIAL_ACT_URLS = {
+    "PENAL": "https://bdlaws.minlaw.gov.bd/act-details-11.html",
+    "CRPC": "https://bdlaws.minlaw.gov.bd/act-details-75.html",
+    "CPC": "https://bdlaws.minlaw.gov.bd/act-details-86.html",
+    "ICT": "https://bdlaws.minlaw.gov.bd/act-details-950.html",
+    "LABOUR": "https://bdlaws.minlaw.gov.bd/act-952.html",
+    "COMPANIES": "https://bdlaws.minlaw.gov.bd/act-details-788.html",
+    "CONST": "https://bdlaws.minlaw.gov.bd/act-details-367.html",
+}
+
 
 # ---------------------------------------------------------------------------
 # Terminal nodes
@@ -120,6 +132,8 @@ def finalize(state: AgentState) -> dict[str, Any]:
             "text_trans": ev.text_trans,
             "orig_lang": ev.orig_lang,
             "translation_risk": ev.translation_risk,
+            "act_code": ev.act_code,
+            "source_url": OFFICIAL_ACT_URLS.get(ev.act_code),
         })
 
     # Mark statements relying on translated text

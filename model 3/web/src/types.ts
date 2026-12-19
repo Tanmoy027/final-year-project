@@ -22,6 +22,8 @@ export interface Citation {
   text_trans?: string;
   orig_lang?: string;
   translation_risk?: number;
+  act_code?: string;
+  source_url?: string | null;
 }
 
 export interface Stage {

@@ -1,6 +1,8 @@
 import os
+import re
 import json
 import pickle
+import unicodedata
 import faiss
 from sentence_transformers import SentenceTransformer
 from rank_bm25 import BM25Okapi
@@ -127,9 +129,65 @@ def _load_indexes():
         _EMBEDDER = SentenceTransformer(MODEL_NAME)
         _GRAPH = build_statute_graph(DEFAULT_DATASET_PATH)
 
+_BN_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+
+# Words that name each law in English and Bangla
+_ACT_KEYWORDS = {
+    "PC": ["penal code", "দণ্ডবিধি"],
+    "CrPC": ["criminal procedure", "crpc", "ফৌজদারি কার্যবিধি"],
+    "CPC": ["civil procedure", "দেওয়ানি কার্যবিধি", "দেওয়ানী কার্যবিধি"],
+    "CA": ["companies act", "company act", "কোম্পানি আইন", "কোম্পানী আইন"],
+    "BLA": ["labour act", "labor act", "শ্রম আইন"],
+    "ICT": ["ict act", "information and communication technology", "তথ্য ও যোগাযোগ প্রযুক্তি"],
+    "CONST": ["constitution", "সংবিধান"],
+}
+
+
+def _nfc(text: str) -> str:
+    return unicodedata.normalize("NFC", text)
+
+
+def _direct_section_ids(query: str) -> list[str]:
+    """Find sections the question names, such as 'Section 302 of the Penal Code'
+    or 'দণ্ডবিধির ৩০২ ধারা'. Bangla digits are changed to 0-9 first."""
+    q = _nfc(query).translate(_BN_DIGITS)
+    q_lower = q.lower()
+
+    acts = []
+    for act, words in _ACT_KEYWORDS.items():
+        for w in words:
+            w = _nfc(w)
+            if w.isascii():
+                found = re.search(r"\b" + re.escape(w) + r"\b", q_lower)
+            else:
+                found = w in q
+            if found:
+                acts.append(act)
+                break
+    if re.search(r"\bcpc\b", q_lower) and "CPC" not in acts:
+        acts.append("CPC")
+    if not acts:
+        return []
+
+    secs = []
+    patterns = [
+        r"\b(?:section|sec\.?|s\.|article|art\.)\s*(\d+[A-Za-z]?)\b",
+        r"(?:ধারা|অনুচ্ছেদ)\s*(\d+)",
+        r"(\d+)\s*(?:নং|নম্বর)?\s*(?:ধারা|অনুচ্ছেদ)",
+    ]
+    for pat in patterns:
+        for m in re.finditer(pat, q, re.IGNORECASE):
+            sec = m.group(1)
+            sec = sec[:-1] + sec[-1].upper() if sec[-1].isalpha() else sec
+            if sec not in secs:
+                secs.append(sec)
+
+    return [f"{act}_{sec}" for act in acts for sec in secs]
+
+
 def hybrid_retrieve(query: str, lang: str = 'en', top_k: int = 8) -> list[dict]:
     _load_indexes()
-    
+
     if not query.strip():
         return []
 
@@ -167,7 +225,17 @@ def hybrid_retrieve(query: str, lang: str = 'en', top_k: int = 8) -> list[dict]:
             score += 1.0 / (faiss_rank + 60)
         rrf_scores[node_id] = score
         
-    sorted_nodes = sorted(rrf_scores.keys(), key=lambda n: rrf_scores[n], reverse=True)[:top_k]
+    sorted_nodes = sorted(rrf_scores.keys(), key=lambda n: rrf_scores[n], reverse=True)
+
+    # A section named in the question goes first, ahead of the search results
+    direct = [n for n in _direct_section_ids(query) if n in _GRAPH]
+    if direct:
+        top_score = max(rrf_scores.values(), default=0.0)
+        for n in direct:
+            rrf_scores[n] = top_score + 0.01
+        sorted_nodes = direct + [n for n in sorted_nodes if n not in direct]
+
+    sorted_nodes = sorted_nodes[:top_k]
     
     # 4. Format results
     results = []

@@ -85,8 +85,8 @@ def xref_walker(state: AgentState) -> dict[str, Any]:
                         record_id=current_id,
                         chunk_idx=0,
                         act_code=rec.get("act_code", ""),
-                        text_en=rec.get("content_en", "")[:500],
-                        text_bn=rec.get("content_bn", "")[:500],
+                        text_en=rec.get("content_en", ""),
+                        text_bn=rec.get("content_bn", ""),
                         score=min_seed_score * 0.7,
                         retrieval_path=[f"xref:{source_id}"],
                     )
@@ -119,8 +119,8 @@ def xref_walker(state: AgentState) -> dict[str, Any]:
                         record_id=rid,
                         chunk_idx=0,
                         act_code=act_code,
-                        text_en=rec.get("content_en", "")[:500],
-                        text_bn=rec.get("content_bn", "")[:500],
+                        text_en=rec.get("content_en", ""),
+                        text_bn=rec.get("content_bn", ""),
                         score=min_seed_score * 0.5,
                         retrieval_path=["definitions"],
                     )

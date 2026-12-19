@@ -4,7 +4,8 @@ from tools.section_lookup import section_exists
 
 def verify_citations(judge_output: str, ledger: EvidenceLedger) -> dict:
     # 1. Parse all node_ids from judge_output
-    pattern = r'\b([A-Z]+_[\w]+)\b'
+    # Law codes are listed by name, so mixed-case codes such as CrPC are found too
+    pattern = r'\b((?:CONST|CPC|CrPC|CA|ICT|BLA|PC)_(?:[0-9]+[A-Za-z]*(?:-[A-Z]+)?|Preamble))\b'
     all_found_node_ids = re.findall(pattern, judge_output)
     
     # 2. Deduplicate the found node_ids

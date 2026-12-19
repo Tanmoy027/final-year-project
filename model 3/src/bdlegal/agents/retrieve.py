@@ -65,8 +65,8 @@ def _simple_search(query: str, records: list[dict], act_codes: list[str], top_k:
                 record_id=rec["record_id"],
                 chunk_idx=0,
                 act_code=rec.get("act_code", ""),
-                text_en=rec.get("content_en", "")[:500],
-                text_bn=rec.get("content_bn", "")[:500],
+                text_en=rec.get("content_en", ""),
+                text_bn=rec.get("content_bn", ""),
                 score=score,
                 retrieval_path=[f"hybrid:{rec.get('act_code', '')}"],
             )
@@ -127,8 +127,8 @@ def act_retriever(state: AgentState) -> dict[str, Any]:
                             record_id=candidate_id,
                             chunk_idx=0,
                             act_code=act_code,
-                            text_en=rec.get("content_en", "")[:500],
-                            text_bn=rec.get("content_bn", "")[:500],
+                            text_en=rec.get("content_en", ""),
+                            text_bn=rec.get("content_bn", ""),
                             score=0.1,  # higher than RRF scores (~0.016)
                             retrieval_path=[f"direct:{act_code}:{sec}"],
                         )

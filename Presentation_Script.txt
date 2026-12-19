@@ -1,0 +1,141 @@
+BDLegalRAG - EASY PRESENTATION SCRIPT
+=====================================================================================
+How to use:
+- Read the short lines under each slide. They tell you and the audience what is on that slide.
+- Then explain what YOU did in your own words. The (Your part) note gives you a small hint.
+- Reading the lines takes about 5 minutes, which leaves you about 3 minutes for your own words.
+=====================================================================================
+
+
+SLIDE 1 - Title
+Good morning. My name is Tanmoy Kumar Bairagi Likhon.
+My thesis is BDLegalRAG. It is an AI system that answers questions about Bangladesh law
+in Bangla and English. My supervisor is Shovan Kumar Paul sir, and my co-supervisor is Sayma Akter Rupa ma'am.
+
+SLIDE 2 - Outline
+This slide shows the plan of my talk: the problem, my system, the results and the conclusion.
+
+SLIDE 3 - Introduction
+This slide shows the problem. AI chatbots often give wrong legal answers and make up laws.
+Most of our laws are only in Bangla. So we need a system that shows the real law it used.
+(Your part: why you chose this topic.)
+
+SLIDE 4 - 69-88%
+This big number shows how bad the problem is. Normal AI gives wrong legal answers 69 to 88 percent of the time.
+
+SLIDE 5 - Objectives
+This slide shows my three goals: make a legal dataset, build a system that checks its answers,
+and compare two systems.
+
+SLIDE 6 - Related Works
+This table shows earlier research. Each study has a gap. The last row shows how my work fills those gaps.
+
+SLIDE 7 - Problem Definition
+This slide shows my problem in four boxes. The input is a legal question. The task is to find the right law.
+The challenges are fake citations and Bangla-only laws. The goal is a correct answer or a clear "I don't know".
+
+SLIDE 8 - Proposed System
+Now I will show my system.
+
+SLIDE 9 - Overall Research Workflow
+This diagram shows my full work, step by step. First the data, then the search,
+then two answering systems, System A and System B, and finally the testing.
+(Your part: walk through the diagram from left to right.)
+
+SLIDE 10 - Data Collection
+This slide shows the four steps I used to collect the law data from the government website.
+(Your part: how you scraped, stored and translated the data.)
+
+SLIDE 11 - 2,389
+This number is the size of my dataset: 2,389 law sections. Almost all of them were only in Bangla.
+
+SLIDE 12 - Corpus Composition
+This chart shows how many sections come from each law. The biggest are CrPC and the Penal Code.
+
+SLIDE 13 - Dataset Sample
+This is one real example from my dataset. It shows the same law section in Bangla and English.
+
+SLIDE 14 - Data Preprocessing
+This slide shows how I cleaned and prepared the data before searching.
+(Your part: chunking, Bangla digits, translation risk score, link graph.)
+
+SLIDE 15 - Hybrid Retrieval
+This slide shows how my system finds the right law. It uses two kinds of search together:
+one finds exact words, the other finds the same meaning. The best 8 sections are used as evidence.
+(Your part: why two searches are better than one.)
+
+SLIDE 16 - System A Activity Diagram
+This diagram shows how System A answers a question, step by step, from the question to the final answer.
+At the end it can accept, fix or refuse the answer.
+(Your part: explain each box in the diagram.)
+
+SLIDE 17 - Verifier and Trust Gate
+This slide shows how System A checks its own answer. The verifier checks the answer three ways,
+and the trust gate gives a score to decide: show it, fix it, or refuse.
+(Your part: the three checks and the 0.60 / 0.30 scores.)
+
+SLIDE 18 - System B Activity Diagram
+This diagram shows System B. It works like a small court: two AI lawyers argue, and an AI judge gives the answer.
+(Your part: explain the flow from question to final ruling.)
+
+SLIDE 19 - System B: The Agents
+This slide shows the roles in System B: the evidence, two advocates, the judge, the citation checker and the memory.
+
+SLIDE 20 - Experimental Setup
+This slide shows how I tested my systems: 50 questions for System A and 30 questions for System B,
+and the scores I measured.
+
+SLIDE 21 - Experimental Results
+Now I will show the results.
+
+SLIDE 22 - System A: Decision Performance
+These three numbers are System A's main results: 82 percent accuracy, 94 percent precision and 88 percent F1-score.
+(Your part: what these numbers mean.)
+
+SLIDE 23 - System A Results
+This table shows all the results of System A, in English and Bangla.
+The box on the right shows how many questions it answered and how many it refused.
+
+SLIDE 24 - English vs. Bangla and Question Types
+This slide compares English and Bangla questions. English works better. Questions that need two laws are the hardest.
+
+SLIDE 25 - System B vs. Baselines
+This slide compares System B with two simple systems. Normal AI made fake citations 40 percent of the time.
+My system made zero fake citations.
+(Your part: why the fake citations dropped to zero.)
+
+SLIDE 26 - System B Retrieval Quality
+This chart shows how well System B finds the right law. It is weaker for Bangla and for questions that need two laws.
+
+SLIDE 27 - Comparison of System A and System B
+This table compares my two systems side by side. Both make no fake citations,
+but System A finds the right law more often, so System A is the stronger system.
+(Your part: the strength and weakness of each system.)
+
+SLIDE 28 - System A Web App
+This is the web app I built for System A. It shows the answer, a "Verified" badge and the law it used.
+
+SLIDE 29 - System B Dashboard
+This is the dashboard for System B. It shows both lawyers' arguments and the judge's final answer.
+
+SLIDE 30 - Conclusion
+This slide shows my main findings. Fake citations dropped to zero, System A reached 82 percent accuracy,
+and Bangla still needs improvement.
+(Your part: what you learned from this work.)
+
+SLIDE 31 - Limitations
+This slide shows the limits of my work: small test sets, machine-translated English and outside AI models.
+
+SLIDE 32 - Future Work
+This slide shows what I want to do next: more test questions, better Bangla search and more laws.
+
+SLIDE 33 - References
+These are the main papers I used.
+
+SLIDE 34 - Thank You
+Thank you for listening. I am happy to answer your questions.
+
+
+=====================================================================================
+KEY NUMBERS: 2,389 sections - 99% Bangla only - 82% accuracy - 94% precision -
+0% fake citations - normal AI 40% fake citations.
